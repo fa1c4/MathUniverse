@@ -1,0 +1,25 @@
+# 概率与统计
+
+节点数: **21**
+
+- `section-article-i-1-what-is-mathematics-about-2-9-probability-d491093` — **概率论** (I.1 §2.9)
+- `concept-bayesian-analysis` — **贝叶斯分析** (III.3)
+- `concept-probability-distributions` — **概率分布** (III.71)
+- `section-concept-probability-distributions-1-discrete-distributions-bf41d00` — **离散分布** (III.71 §1)
+- `section-concept-probability-distributions-2-probability-spaces-de71a72` — **概率空间** (III.71 §2)
+- `section-concept-probability-distributions-3-continuous-probability-distributions-e38f592` — **连续型概率分布** (III.71 §3)
+- `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0` — **随机变量、均值与方差** (III.71 §4)
+- `section-concept-probability-distributions-5-the-normal-distribution-and-the-central-limit-th-f28336a` — **正态分布与中心极限定理** (III.71 §5)
+- `field-stochastic-processes` — **随机过程** (IV.24)
+- `section-field-stochastic-processes-1-historical-introduction-d1039de` — **历史引言** (IV.24 §1)
+- `section-field-stochastic-processes-2-coin-tossing-and-random-walks-10c931c` — **抛硬币与随机游走** (IV.24 §2)
+- `section-field-stochastic-processes-3-from-random-walks-to-brownian-motion-960d52b` — **从随机游走到布朗运动** (IV.24 §3)
+- `section-field-stochastic-processes-4-ito-s-formula-and-martingales-8688c12` — **Itô 公式与鞅** (IV.24 §4)
+- `section-field-stochastic-processes-5-brownian-motion-and-analysis-7d7b3fc` — **布朗运动与分析** (IV.24 §5)
+- `section-field-stochastic-processes-5-1-harmonic-functions-c02ddc1` — **调和函数** (IV.24 §5.1)
+- `section-field-stochastic-processes-5-2-the-heat-equation-0fa8982` — **热方程** (IV.24 §5.2)
+- `section-field-stochastic-processes-5-3-holomorphic-functions-e8075fc` — **全纯函数** (IV.24 §5.3)
+- `section-field-stochastic-processes-6-stochastic-differential-equations-6f01184` — **随机微分方程** (IV.24 §6)
+- `section-field-stochastic-processes-7-random-trees-d8272a9` — **随机树** (IV.24 §7)
+- `result-central-limit` — **中心极限定理** (V.6)
+- `branch-probability` — **概率与统计** (branch)

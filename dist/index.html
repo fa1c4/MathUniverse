@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050816" />
+    <meta name="description" content="Interactive 3D mathematics knowledge graph generated from bilingual Markdown." />
+    <title>Math Universe · 3D Knowledge Graph</title>
+    <script type="module" crossorigin src="./assets/index-BTitQ6Na.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DNvnoflB.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="graph" aria-label="3D mathematics knowledge graph"></div>
+
+      <header class="topbar glass">
+        <button id="toggle-filters" class="icon-btn" title="Filters" aria-label="Filters">☰</button>
+        <div class="brand">
+          <div class="brand-mark">∑</div>
+          <div>
+            <div id="brand-title" class="brand-title">数学宇宙</div>
+            <div class="brand-subtitle">3D Knowledge Atlas</div>
+          </div>
+        </div>
+
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input id="search-input" type="search" autocomplete="off" placeholder="" aria-label="Search" />
+          <kbd>/</kbd>
+          <div id="search-results" class="search-results glass" hidden></div>
+        </div>
+
+        <div class="top-actions">
+          <button id="reset-view" class="toolbar-btn"></button>
+          <button id="toggle-rotate" class="toolbar-btn"></button>
+          <button id="cycle-labels" class="toolbar-btn"></button>
+          <button id="export-json" class="toolbar-btn"></button>
+          <button id="switch-language" class="toolbar-btn language-switch" aria-label="Switch language"></button>
+          <button id="open-help" class="icon-btn" aria-label="Help">?</button>
+        </div>
+      </header>
+
+      <aside id="filters-panel" class="side-panel left-panel glass">
+        <div class="panel-heading">
+          <div>
+            <h2 id="filters-title"></h2>
+            <p id="visible-stats"></p>
+          </div>
+          <button id="close-filters" class="icon-btn small" aria-label="Close">×</button>
+        </div>
+
+        <section class="control-section">
+          <div class="section-title-row">
+            <h3 id="branches-title"></h3>
+            <div class="mini-actions">
+              <button id="branches-all" class="text-btn"></button>
+              <button id="branches-none" class="text-btn"></button>
+            </div>
+          </div>
+          <div id="branch-filters" class="branch-filters"></div>
+        </section>
+
+        <section class="control-section">
+          <h3 id="kinds-title"></h3>
+          <div id="kind-filters" class="kind-filters"></div>
+        </section>
+
+        <section class="control-section">
+          <h3 id="relations-title"></h3>
+          <div id="relation-filters" class="kind-filters"></div>
+        </section>
+
+        <section class="control-section">
+          <h3 id="local-title"></h3>
+          <div class="button-grid">
+            <button id="neighborhood-one" class="secondary-btn" disabled></button>
+            <button id="neighborhood-two" class="secondary-btn" disabled></button>
+            <button id="clear-neighborhood" class="secondary-btn" disabled></button>
+            <button id="focus-selection" class="secondary-btn" disabled></button>
+          </div>
+          <p id="local-hint" class="hint"></p>
+        </section>
+
+        <section class="control-section compact">
+          <h3 id="mouse-title"></h3>
+          <div id="gesture-list" class="gesture-list"></div>
+        </section>
+      </aside>
+
+      <aside id="detail-panel" class="side-panel right-panel glass">
+        <div class="panel-heading sticky-heading">
+          <div>
+            <span id="detail-eyebrow" class="eyebrow"></span>
+            <h2 id="detail-title"></h2>
+          </div>
+          <button id="close-detail" class="icon-btn small" aria-label="Close">×</button>
+        </div>
+        <div id="detail-content" class="detail-content"></div>
+      </aside>
+
+      <div id="legend" class="legend glass"></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+      <dialog id="help-dialog" class="help-dialog glass">
+        <form method="dialog">
+          <div class="modal-heading">
+            <div>
+              <span id="help-eyebrow" class="eyebrow"></span>
+              <h2 id="help-title"></h2>
+            </div>
+            <button class="icon-btn small" value="cancel" aria-label="Close">×</button>
+          </div>
+          <div id="help-body" class="help-body"></div>
+          <div class="modal-footer">
+            <button id="help-start" class="primary-btn" value="default"></button>
+          </div>
+        </form>
+      </dialog>
+    </div>
+
+  </body>
+</html>

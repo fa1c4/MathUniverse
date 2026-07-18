@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "version": "0.4.0",
+    "scope_note": "Example only. Copy reviewed entries into content_enrichment.user.json."
+  },
+  "entries": {
+    "concept-fourier-transform": {
+      "summary_en": "A reviewed original English synopsis.",
+      "summary_cn": "经人工复核的原创中文概述。",
+      "intuition_en": "An intuitive explanation.",
+      "intuition_cn": "直观解释。",
+      "objects_en": [
+        "functions",
+        "frequencies"
+      ],
+      "objects_cn": [
+        "函数",
+        "频率"
+      ],
+      "key_ideas_en": [
+        "frequency decomposition"
+      ],
+      "key_ideas_cn": [
+        "频率分解"
+      ],
+      "questions_en": [
+        "When does inversion hold?"
+      ],
+      "questions_cn": [
+        "何时可以反演？"
+      ],
+      "content_status": "reviewed-bilingual-paraphrase"
+    }
+  }
+}

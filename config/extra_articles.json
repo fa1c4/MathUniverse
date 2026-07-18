@@ -1,0 +1,122 @@
+{
+  "I.1": {
+    "id": "overview-what-is-mathematics",
+    "title_cn": "数学研究什么？",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "从研究对象和问题类型两条轴线概览数学，并说明代数、几何、分析、数论、逻辑、组合、概率和理论计算机科学之间的交叉。",
+    "title_en": "What Is Mathematics About?"
+  },
+  "I.2": {
+    "id": "overview-language-grammar",
+    "title_cn": "数学的语言与语法",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "介绍集合、函数、关系、二元运算、逻辑联结词、量词、否定、自由变量与形式化层级，建立阅读现代数学所需的基本语法。",
+    "title_en": "The Language and Grammar of Mathematics"
+  },
+  "I.3": {
+    "id": "overview-fundamental-definitions",
+    "title_cn": "若干基础数学定义",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "集中介绍主要数系、群域向量空间与环、子结构和商、同态与矩阵、极限与微积分、几何、流形及黎曼度量。",
+    "title_en": "Some Fundamental Mathematical Definitions"
+  },
+  "I.4": {
+    "id": "overview-research-goals",
+    "title_cn": "数学研究的一般目标",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "梳理解方程、分类、推广、发现模式、解释巧合、计数估计、研究性质相容性以及寻找显式证明和算法等研究活动。",
+    "title_en": "The General Goals of Mathematical Research"
+  },
+  "II.1": {
+    "id": "history-number-systems",
+    "title_cn": "从数到数系",
+    "kind": "method",
+    "branch": "number-theory",
+    "summary_cn": "追踪自然数、零、负数、有理数、实数与复数如何从具体计数和测量对象发展为具有运算结构的数系。",
+    "title_en": "From Numbers to Number Systems"
+  },
+  "II.2": {
+    "id": "history-geometry",
+    "title_cn": "几何学的发展",
+    "kind": "method",
+    "branch": "geometry",
+    "summary_cn": "回顾从古典欧氏几何到非欧几何、变换观点和现代空间观念的发展，说明公理与模型如何改变几何。",
+    "title_en": "Geometry"
+  },
+  "II.3": {
+    "id": "history-abstract-algebra",
+    "title_cn": "抽象代数的发展",
+    "kind": "method",
+    "branch": "algebra",
+    "summary_cn": "说明代数如何从求解具体方程与符号运算发展为研究群、环、域和其他抽象结构的理论。",
+    "title_en": "The Development of Abstract Algebra"
+  },
+  "II.4": {
+    "id": "history-algorithms",
+    "title_cn": "算法的发展",
+    "kind": "method",
+    "branch": "computation",
+    "summary_cn": "从历史算法实例出发讨论算法的定义、存在性、终止性、正确性、效率以及现代计算中的角色。",
+    "title_en": "Algorithms"
+  },
+  "II.5": {
+    "id": "history-rigor-analysis",
+    "title_cn": "数学分析严谨性的发展",
+    "kind": "method",
+    "branch": "analysis",
+    "summary_cn": "回顾微积分中的无穷小、极限、连续和收敛概念如何逐步获得严格定义与证明标准。",
+    "title_en": "The Development of Rigor in Mathematical Analysis"
+  },
+  "II.6": {
+    "id": "history-proof",
+    "title_cn": "证明观念的发展",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "考察不同历史时期对证明、演绎、图形论证、代数推导和严格性的理解如何演变。",
+    "title_en": "The Development of the Idea of Proof"
+  },
+  "II.7": {
+    "id": "history-foundations-crisis",
+    "title_cn": "数学基础危机",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "介绍集合论悖论、逻辑主义、形式主义、直觉主义以及哥德尔不完备性定理对数学基础的影响。",
+    "title_en": "The Crisis in the Foundations of Mathematics"
+  },
+  "VIII.2": {
+    "id": "method-why-mathematics",
+    "title_cn": "为什么研究数学？",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "从真理、知识、文化和创造性的角度反思数学为何值得研究，以及数学思想如何超越直接应用。",
+    "title_en": "Why Mathematics? You Might Ask"
+  },
+  "VIII.3": {
+    "id": "method-ubiquity",
+    "title_cn": "数学的无处不在",
+    "kind": "method",
+    "branch": "applications",
+    "summary_cn": "通过几何、尺度、手性、信息和社会实例展示数学结构在自然与人类活动中的广泛出现。",
+    "title_en": "The Ubiquity of Mathematics"
+  },
+  "VIII.4": {
+    "id": "method-numeracy",
+    "title_cn": "数感与计算素养",
+    "kind": "method",
+    "branch": "applications",
+    "summary_cn": "讨论计数、测量、计算、社会价值和教育中的数感，强调理解数量而不仅是机械运算。",
+    "title_en": "Numeracy"
+  },
+  "VIII.7": {
+    "id": "method-chronology",
+    "title_cn": "数学事件年表",
+    "kind": "method",
+    "branch": "foundations",
+    "summary_cn": "按时间排列重要数学事件，为概念、理论、人物和历史背景提供纵向导航。",
+    "title_en": "A Chronology of Mathematical Events"
+  }
+}

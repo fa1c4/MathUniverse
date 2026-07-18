@@ -1,0 +1,33 @@
+{
+  "name": "math-universe-3d",
+  "version": "0.4.0",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "vite preview --host 0.0.0.0"
+  },
+  "keywords": [
+    "mathematics",
+    "knowledge-graph",
+    "3d",
+    "threejs",
+    "visualization"
+  ],
+  "author": "MathUniverse contributors",
+  "license": "MIT",
+  "description": "Bilingual Markdown-driven interactive 3D mathematics knowledge graph based on The Princeton Companion to Mathematics",
+  "dependencies": {
+    "3d-force-graph": "^1.80.0",
+    "d3-force-3d": "^3.0.6",
+    "three": "^0.185.1",
+    "three-spritetext": "^1.10.0"
+  },
+  "devDependencies": {
+    "vite": "^8.1.5"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
