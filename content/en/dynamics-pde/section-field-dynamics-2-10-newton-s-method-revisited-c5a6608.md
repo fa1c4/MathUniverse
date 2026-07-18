@@ -17,7 +17,9 @@ summary_en: Within “Dynamics,” this section develops the topic's definitions
   for “Newton’s Method Revisited.” It is indexed as part of Differential Equations & Dynamics and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- quasi-
+- conformal mappings
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -41,11 +43,13 @@ keywords:
 - IV.14 §2.10
 - 动力系统
 - Dynamics
+- quasi-
+- conformal mappings
 source_synopsis_en: ''
 outline: []
 parent: section-field-dynamics-2-holomorphic-dynamics-0289c56
 parent_article: field-dynamics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: e144cd50dce63874861242480a012ab9f82a4cfd3b2e655391485596d75e3918
@@ -60,6 +64,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-dynamics-2-10-newton-s-method-revisited-c5a6608
+definition_count: 0
+theory_statement_count: 0
+formula_count: 6
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  low: 4
+  high: 2
 ---
 
 # Newton’s Method Revisited
@@ -93,3 +107,107 @@ Within “Dynamics,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Newton’s Method Revisited：complete mathematical theory card
+
+> 中文: **Newton’s Method Revisited**
+
+## Source and coverage
+
+- **Source location:** IV.14 §2.10
+- **Branch:** dynamics-pde
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 6
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.532 · `low`
+
+$$
+-_{2}\lambda )(z -\frac{1}{2}+ \lambda )
+$$
+
+- **Source transcription:** `2-λ)(z -12+ λ)`
+- **Context:** onto ∞, provides a change of variables that turns duced into holomorphic dynamics in the early 1980s by 2+λ, 1 2-λ. We can then color the
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F2. mathematical-expression · PDF p.532 · `high`
+
+$$
++_{2}\lambda , 1
+$$
+
+- **Source transcription:** `2+λ, 1`
+- **Context:** 2-λ)(z -1 2+ λ). The extra 2-λ. We can then color the Concluding Remarks
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.532 · `high`
+
+$$
+d -2 = 2
+$$
+
+- **Source transcription:** `d -2 = 2`
+- **Context:** the number of critical points of NP (since 2d -2 = 2
+- **Transcription note:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.532 · `low`
+
+$$
+P(z) = (z-r_{1})(z-
+$$
+
+- **Source transcription:** `P(z) = (z-r1)(z-`
+- **Context:** polynomials with two distinct roots P(z) = (z-r1)(z-
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F5. equation-or-identity · PDF p.532 · `low`
+
+$$
+\mu (z) = (z -r_{1})/(z -
+$$
+
+- **Source transcription:** `μ(z) = (z -r1)/(z -`
+- **Context:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F6. mathematical-expression · PDF p.532 · `low`
+
+$$
+r_{2})
+$$
+
+- **Source transcription:** `r2)`
+- **Context:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **quasi- — quasi** · PDF p.532
+- **conformal mappings — conformal mappings** · PDF p.532
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

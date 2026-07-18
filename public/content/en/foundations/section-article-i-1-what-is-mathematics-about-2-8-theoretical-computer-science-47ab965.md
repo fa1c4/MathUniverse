@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-article-i-1-what-is-mathematics-about-2-the-main-branches-of-mathematics-7fe5385
 parent_article: overview-what-is-mathematics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 432dbc762dd2ec430444a0f1d6e8bd0acf20f7e27b0f1657e1c2b7c383eaf0c2
@@ -63,7 +63,8 @@ relations:
 - target: application-cryptography
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Theoretical Computer Science to Mathematics and Cryptography (1 aggregated occurrence).
+  note: The source explicitly points from Theoretical Computer Science to Mathematics and Cryptography (VII.7); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +72,16 @@ relations:
   pdf_pages:
   - 30
   count: 1
+  evidence_en:
+  - applications as well, especially to cryptography (see mathematics and cryptography [VII.7] for more on this).
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-1-what-is-mathematics-about-2-8-theoretical-computer-science-47ab965
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Theoretical Computer Science
@@ -104,3 +115,52 @@ Within “What Is Mathematics About?,” this section develops the topic's defin
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Theoretical Computer Science：complete mathematical theory card
+
+> 中文: **Theoretical Computer Science**
+
+## Source and coverage
+
+- **Source location:** I.1 §2.8
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Mathematics and Cryptography (VII.7)
+
+- **Chinese title:** 数学与密码学
+- **Graph node:** `application-cryptography`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 30
+> applications as well, especially to cryptography (see mathematics and cryptography [VII.7] for more on this).
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

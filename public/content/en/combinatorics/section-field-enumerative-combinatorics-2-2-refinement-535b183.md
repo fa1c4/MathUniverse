@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-enumerative-combinatorics-2-methods-b478496
 parent_article: field-enumerative-combinatorics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ad8f7b8c803c82deefad4a565a6dab4e6dd71c89dcaf3668b5b201b9d4c7e3ba
@@ -60,6 +60,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-enumerative-combinatorics-2-2-refinement-535b183
+definition_count: 1
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  low: 2
+  medium: 2
 ---
 
 # Refinement
@@ -93,3 +103,92 @@ Within “Enumerative and Algebraic Combinatorics,” this section develops the 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Refinement：complete mathematical theory card
+
+> 中文: **Refinement**
+
+## Source and coverage
+
+- **Source location:** IV.18 §2.2
+- **Branch:** combinatorics
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.574-575; confidence `medium`
+
+This can be split into a disjoint union of subsets B nk , where each B nk consists of the sequences in A n that have exactly k 2s.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.574 · `low`
+
+$$
+A_{n} =
+$$
+
+- **Source transcription:** `An =`
+- **Context:** Refinement . Bnk (disjoint union),
+- **Transcription note:** expression appears truncated
+
+### F2. mathematical-expression · PDF p.575 · `medium`
+
+$$
+n-k
+$$
+
+- **Source transcription:** `n-k`
+- **Context:** . This 2s, then there must be n -2k 1s, so bnk =
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F3. mathematical-expression · PDF p.575 · `medium`
+
+$$
+n -2k
+$$
+
+- **Source transcription:** `n -2k`
+- **Context:** 2s, then there must be n -2k 1s, so bnk =
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F4. equation-or-identity · PDF p.575 · `low`
+
+$$
+b_{nk} =
+$$
+
+- **Source transcription:** `bnk =`
+- **Context:** 2s, then there must be n -2k 1s, so bnk =
+- **Transcription note:** expression appears truncated
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

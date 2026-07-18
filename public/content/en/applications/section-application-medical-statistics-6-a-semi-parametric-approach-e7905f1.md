@@ -17,7 +17,8 @@ summary_en: Within “Mathematics and Medical Statistics,” this section develo
   and conceptual relationships for “A Semi-Parametric Approach.” It is indexed as part of Applications & Interdisciplinary
   Mathematics and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- the “proportional hazards” regression model
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +42,12 @@ keywords:
 - VII.11 §6
 - 医学统计
 - Mathematics and Medical Statistics
+- the “proportional hazards” regression model
 source_synopsis_en: ''
 outline: []
 parent: application-medical-statistics
 parent_article: application-medical-statistics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 2f4db03d3b23a6a2bf7d109ec2dc53b6c35e1e45eb716c3faa43cdb440fdc4d8
@@ -60,6 +62,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-medical-statistics-6-a-semi-parametric-approach-e7905f1
+definition_count: 2
+theory_statement_count: 0
+formula_count: 3
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence:
+  high: 3
 ---
 
 # A Semi-Parametric Approach
@@ -93,3 +104,89 @@ Within “Mathematics and Medical Statistics,” this section develops the topic
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# A Semi-Parametric Approach：complete mathematical theory card
+
+> 中文: **A Semi-Parametric Approach**
+
+## Source and coverage
+
+- **Source location:** VII.11 §6
+- **Branch:** applications
+- **Definition statements:** 2
+- **Theory statements:** 0
+- **Formulae:** 3
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. the “proportional hazards” regression model
+
+- **Chinese term:** “proportional hazards” regression 模型
+- **Evidence:** PDF p.948-949; confidence `medium`
+
+More generally, we see that an increase of one unit in a factor x j will multiply the hazard by a factor e β j , for which reason this is known as the “proportional hazards” regression model.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.948-949; confidence `medium`
+
+This is known as a “partial” likelihood since it ignores any possible information in the times between failures.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.948 · `high`
+
+$$
+h(t|\theta ) = h_{0}(t)e^{\beta \cdot x} .
+$$
+
+- **Source transcription:** `h(t|θ) = h0(t)eβ·x.`
+- **Context:** curves for lymphoma patients. A Semi-Parametric Approach
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.949 · `high`
+
+$$
+h_{0}(t)
+$$
+
+- **Source transcription:** `h0(t)`
+- **Context:** form for h0(t), but remarkably it turns out to be pos-
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.949 · `high`
+
+$$
+=^{1 . 2} 3.3,
+$$
+
+- **Source transcription:** `1.2= 3.3,`
+- **Context:** is 1.2: easier to interpret is its exponent e1.2= 3.3,
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **the “proportional hazards” regression model — “proportional hazards” regression 模型** · PDF p.948
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

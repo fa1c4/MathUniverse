@@ -1,19 +1,40 @@
-# MathUniverse: a bilingual 3D mathematics knowledge universe
+# MathUniverse v0.5.0: a bilingual 3D mathematics knowledge universe
 
-MathUniverse converts the article hierarchy, numbered subsections, page locations, authors, and explicit internal references of *The Princeton Companion to Mathematics* into editable Chinese/English Markdown and compiles that corpus into an interactive 3D knowledge graph.
+MathUniverse turns the hierarchy, numbered sections, mathematical definitions, expressions, theory statements, explicit cross-references, and printed index of *The Princeton Companion to Mathematics* into editable Chinese/English Markdown and compiles it into an interactive 3D knowledge graph.
 
-## Included release corpus
+Release identifiers are stored in `VERSION`:
 
-For each language, the release contains:
+```text
+app_version=0.5.0
+schema_version=0.2.0
+corpus_version=pcm-2008-bilingual-r2
+```
 
-- **1,036 graph nodes**: 242 primary knowledge nodes plus 794 numbered source-section nodes;
-- **4,251 relations**: 711 curated semantic links, 809 source-hierarchy links, 49 source-to-concept alignments, and 2,682 explicit book cross-references;
-- **12 branch regions**;
-- **1,050 Markdown files**;
-- complete dedicated-entry coverage of **192 non-biographical articles** in Parts I–V and VII–VIII;
-- a prebuilt `dist/`, so Node.js is not required merely to run the application.
+## Release scale
 
-“Complete” means complete coverage of the selected formal articles, every reliably detected numbered subsection, and explicit bracketed references such as `[III.27]` and `[IV.11 §3]`. It does not reproduce the book, translate it paragraph by paragraph, or turn every noun phrase into a node. The knowledge cards are original structural synopses with source coordinates.
+Per language:
+
+| Metric | Count |
+|---|---:|
+| Graph nodes | 3,309 |
+| Primary knowledge nodes | 242 |
+| Numbered source-section nodes | 794 |
+| Printed-index nodes | 2,273 |
+| Graph relations | 10,893 |
+| Curated semantic relations | 711 |
+| Source-hierarchy relations | 809 |
+| Source-to-primary alignment relations | 49 |
+| Book cross-reference relations | 2,717 |
+| Printed-index location relations | 6,607 |
+| Markdown files | 3,324 |
+
+The deep mathematical corpus covers all 192 selected non-biographical articles and all 794 numbered sections. It contains 3,614 definitional statements, 4,532 theory/result statements, 12,343 mathematical concept markers, 9,259 unique formula candidates, 2,661 expanded reference records, and 2,273 printed-index entries. Formula confidence is recorded as 6,492 high, 1,091 medium, and 1,676 low.
+
+## Verification boundary
+
+The deep cards are source-grounded rather than model-invented, but PDF formula transcription is not infallible. Stacked fractions, matrices, scripts, radicals, and multi-line expressions may be split by the source text layer. Every formula therefore carries a PDF page, Unicode transcription, surrounding context, Markdown-LaTeX, and a confidence level. Compare medium/low expressions with the cited page before formal use.
+
+Chinese cards provide Chinese structure and mapped terminology while retaining the full English mathematical statement so that quantifiers and formulas are not silently altered. They are not claimed to be expert-reviewed sentence-by-sentence translations of every extracted passage.
 
 ## Run on Windows 11
 
@@ -23,11 +44,30 @@ python start.py --cn
 python start.py --en
 ```
 
-You can also double-click `start_cn.bat` or `start_en.bat`. `--cn` is the default. Useful options include `--port 8765`, `--no-browser`, and `--host 0.0.0.0`.
+You may also double-click `start_cn.bat` or `start_en.bat`. Useful options include `--port 8765`, `--port 0`, `--no-browser`, and `--host 0.0.0.0`.
 
-The 3D view supports orbit rotation, wheel zoom, right-drag pan, node dragging, node details, link details, one/two-hop neighborhoods, branch filters, and separate toggles for the dense source-section and book-reference layers.
+The prebuilt release needs only the Python standard library. Formula output is native MathML and is rendered directly by current Edge/Chrome on Windows 11.
 
-## Rebuild from your PDF
+## 3D controls
+
+- drag empty space to orbit;
+- use the wheel to zoom;
+- right-drag to pan;
+- drag a node to reposition/pin it;
+- right-click a node to release it;
+- click a node for the full card, definitions, formulae, theory, and references;
+- click a link for direction, explanation, evidence pages, and occurrence counts;
+- use one/two-hop views and branch/layer filters to reduce density.
+
+The numbered-section, printed-index, and book-cross-reference layers are off by default.
+
+## Full rebuild from your own PDF
+
+The release archive does not include the source book. Put a lawfully obtained copy at:
+
+```text
+source/The-Princeton-Companion-to-Mathematics.pdf
+```
 
 Create a Python 3.10+ environment:
 
@@ -38,123 +78,61 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-Place your legally obtained PDF at:
-
-```text
-source/The-Princeton-Companion-to-Mathematics.pdf
-```
-
-Python-only corpus rebuild:
-
-```powershell
-python tools\pipeline.py --pdf source\The-Princeton-Companion-to-Mathematics.pdf
-```
-
-This extracts the source hierarchy, regenerates both Markdown corpora, compiles both graph JSON files, updates the prebuilt `dist/` data, and runs validation.
-
-To rebuild the front-end bundle as well, install a Node.js version compatible with `package.json` and run:
+Run the complete deep-math pipeline:
 
 ```powershell
 python tools\pipeline.py `
-  --pdf source\The-Princeton-Companion-to-Mathematics.pdf `
-  --build-site `
-  --install-js
+  --pdf source\The-Princeton-Companion-to-Mathematics.pdf
 ```
+
+The pipeline extracts article/section/index structure, definitions, theory statements, formula candidates, and references; reruns formula extraction in parallel; repairs abbreviated printed page ranges; generates both Markdown corpora; fills the 986 deep theory cards and 2,273 index cards; compiles graph JSON; and validates the release.
 
 Equivalent individual commands:
 
 ```powershell
-python tools\extract_book.py --pdf source\The-Princeton-Companion-to-Mathematics.pdf --level sections
+python tools\extract_book.py --pdf source\The-Princeton-Companion-to-Mathematics.pdf --output build\book_catalog.full.json --level index
+python tools\extract_math_content.py --pdf source\The-Princeton-Companion-to-Mathematics.pdf --catalog build\book_catalog.full.json --output build\math_content_catalog.json --no-include-index
+python tools\reextract_formulas_parallel.py --pdf source\The-Princeton-Companion-to-Mathematics.pdf --book-catalog build\book_catalog.full.json --math-catalog build\math_content_catalog.json --workers 8
+python tools\repair_index_entries.py
+python tools\sanitize_catalog.py --input build\book_catalog.full.json --output build\book_catalog.json
 python tools\generate_markdown.py --clean
+python tools\enrich_math_markdown.py
 python tools\build_graph.py --all
+python tools\validate.py
+```
+
+## Rebuild the front end
+
+After changing `src/main.js`, `src/styles.css`, `index.html`, or JavaScript dependencies:
+
+```powershell
 npm install
 npm run build
 python tools\validate.py
 ```
 
-The extractor uses the PDF text layer, coordinates, and typography. OCR is not used by default.
+Or:
 
-## Rebuild after editing Markdown only
+```powershell
+python tools\pipeline.py --skip-extract --build-site --install-js
+```
+
+## Edit Markdown only
 
 ```powershell
 python tools\build_graph.py --all
 python tools\validate.py
 ```
 
-Run `npm run build` only when front-end source files have changed. You can also execute `python tools\pipeline.py --skip-extract`.
+Do not run `generate_markdown.py --clean` without subsequently running `enrich_math_markdown.py`; the clean structural generation pass intentionally recreates the generated cards before the deep layer is appended.
 
-## Optional local title enrichment
+## Important outputs
 
-The shipped source headings have reviewed Chinese translations. For newly extracted headings, a local Ollama model can create a reviewable user mapping:
+- `build/math_content_catalog.json`: machine-readable definitions, theory, formulae, references, and printed index;
+- `content/{cn,en}/**/*.md`: complete knowledge cards;
+- `content/{cn,en}/index/*.md`: printed-index cards;
+- `public/data/mathGraph.{cn,en}.json` and `dist/data/mathGraph.{cn,en}.json`: runtime graph data;
+- `reports/validation_report.json`: coverage and parity validation;
+- `reports/REPOSITORY_UPDATE.md` and `reports/changed_files.json`: grouped and exact repository update records.
 
-```powershell
-python tools\enrich_ollama.py --model YOUR_INSTALLED_MODEL
-python tools\generate_markdown.py --clean
-python tools\build_graph.py --all
-```
-
-Only short headings are sent to the local Ollama endpoint; the full source text is not sent by this tool.
-
-## Optional private bilingual content enrichment
-
-The release corpus is a complete **structural layer**: articles, numbered sections, page coordinates, authors, branches, explicit book references, and original structural synopses. It does not reproduce or translate the book paragraph by paragraph. With your own legally obtained PDF, an optional local Ollama workflow can add richer bilingual summaries, intuition, main objects, key ideas, and guiding questions.
-
-First create private text caches on your own machine:
-
-```powershell
-python tools\extract_book.py `
-  --pdf source\The-Princeton-Companion-to-Mathematics.pdf `
-  --output build\book_catalog.json `
-  --level sections `
-  --cache-text
-```
-
-Inspect a small batch before generating it:
-
-```powershell
-python tools\enrich_content_ollama.py `
-  --model YOUR_INSTALLED_MODEL `
-  --scope sections `
-  --branch analysis `
-  --limit 10 `
-  --dry-run
-```
-
-Then generate and compile the reviewed result:
-
-```powershell
-python tools\enrich_content_ollama.py `
-  --model YOUR_INSTALLED_MODEL `
-  --scope sections `
-  --branch analysis `
-  --limit 10
-
-python tools\generate_markdown.py --clean
-python tools\build_graph.py --all
-python tools\validate.py
-```
-
-The resumable output is `config/content_enrichment.user.json`; its schema is demonstrated in `config/content_enrichment.example.json`. Use `--overwrite` to regenerate existing records and process the book branch by branch or part by part. Enriching all 794 source sections normally requires about 794 local model calls. Treat model output as a draft and review mathematical terminology. Private caches and user enrichment files remain local and are excluded by `.gitignore`.
-
-Before creating a copyright-conscious distributable copy, run:
-
-```powershell
-python tools\sanitize_catalog.py
-```
-
-This removes source prose and cache paths from the release catalogue while preserving headings, hierarchy, page metadata, hashes, and relation counts.
-
-## Data model
-
-Every graph node has one Chinese and one English Markdown file with the same stable `id`. Relations live in the source node's YAML front matter. The Markdown body is rendered when a node is selected.
-
-Relation layers are:
-
-- `curated` — human-authored mathematical semantics;
-- `source-structure` — article/subsection hierarchy;
-- `source-alignment` — source subsection to primary concept alignment;
-- `book-crossref` — an explicit reference made by the book.
-
-A `book-crossref` edge is evidence of a source reference, not automatically a prerequisite, implication, or generalization.
-
-See [docs/MARKDOWN_SCHEMA.md](docs/MARKDOWN_SCHEMA.md), [docs/WIN11_QUICKSTART_CN.md](docs/WIN11_QUICKSTART_CN.md), and [CORPUS_REPORT.md](CORPUS_REPORT.md).
+Do not redistribute the source PDF, private source-text caches, `.venv`, `node_modules`, or `config/*.user.json`.

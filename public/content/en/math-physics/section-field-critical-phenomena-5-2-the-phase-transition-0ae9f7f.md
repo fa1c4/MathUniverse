@@ -17,7 +17,8 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “The Phase Transition.” It is indexed as part of Mathematical Physics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- magnetization M(h, T
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +42,12 @@ keywords:
 - IV.25 §5.2
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- magnetization M(h, T
 source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-5-the-ising-model-a7cdf25
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 3f25eef4bc4ebe379b1149d2e6fd749fc4443495ec35debfc1cb6a30b08174c4
@@ -60,6 +62,17 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-5-2-the-phase-transition-0ae9f7f
+definition_count: 1
+theory_statement_count: 1
+formula_count: 6
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence:
+  high: 4
+  medium: 1
+  low: 1
 ---
 
 # The Phase Transition
@@ -93,3 +106,115 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Phase Transition：complete mathematical theory card
+
+> 中文: **The Phase Transition**
+
+## Source and coverage
+
+- **Source location:** IV.25 §5.2
+- **Branch:** math-physics
+- **Definition statements:** 1
+- **Theory statements:** 1
+- **Formulae:** 6
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. magnetization M(h, T
+
+- **Chinese term:** magnetization M(h，T
+- **Evidence:** PDF p.690-691; confidence `high`
+
+The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.690 · `high`
+
+$$
+h < 0,
+$$
+
+- **Source transcription:** `h < 0,`
+- **Context:** ⎪⎪⎪⎨ < 0 M(h, T) = 0
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.690 · `medium`
+
+$$
+M(h, T)
+$$
+
+- **Source transcription:** `M(h, T)`
+- **Context:** < 0 if h < 0, = 0 if h = 0,
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F3. inequality · PDF p.690 · `high`
+
+$$
+if h h > = 0 0,.
+$$
+
+- **Source transcription:** `if h h > = 0 0,.`
+- **Context:** M(h, T) = 0 M+(T) = lim h→0+ M(h, T),
+- **Transcription note:** clean mathematical typography
+
+### F4. limit · PDF p.690 · `high`
+
+$$
+M_{+}(T) = \lim_{h \to 0 +} M(h, T),
+$$
+
+- **Source transcription:** `M+(T) = limh→0+ M(h, T),`
+- **Context:** > 0 if h > 0.
+- **Transcription note:** clean mathematical typography
+
+### F5. mathematical-expression · PDF p.691 · `high`
+
+$$
+M_{+}(T)
+$$
+
+- **Source transcription:** `M+(T)`
+- **Context:** For dimensions d ⩾2, the behavior of M+(T) when T
+- **Transcription note:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.691 · `low`
+
+$$
+M_{+}(T
+$$
+
+- **Source transcription:** `M+(T`
+- **Context:** ature, which is to say that M+(Tc) = 0. It is believed that
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.690-691 · `medium`
+
+The symmetry between up and down implies that M( - h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T .
+
+
+## Mathematical concept inventory
+
+- **magnetization M(h, T — magnetization M(h，T** · PDF p.690
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

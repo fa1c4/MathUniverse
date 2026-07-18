@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: application-cryptography
 parent_article: application-cryptography
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-cryptography-3-block-ciphers-and-the-computer-age-a8c282d
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Block Ciphers and the Computer Age
@@ -93,3 +101,45 @@ Within “Mathematics and Cryptography,” this section develops the topic's def
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Block Ciphers and the Computer Age：complete mathematical theory card
+
+> 中文: **Block Ciphers and the Computer Age**
+
+## Source and coverage
+
+- **Source location:** VII.7 §3
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

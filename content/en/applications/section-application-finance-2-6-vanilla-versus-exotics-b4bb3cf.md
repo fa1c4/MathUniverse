@@ -17,7 +17,11 @@ summary_en: Within “The Mathematics of Money,” this section develops the top
   relationships for “Vanilla versus Exotics.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- vanilla option
+- exotic option
+- local volatility models
+- Dupire models
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +45,15 @@ keywords:
 - VII.9 §2.6
 - 货币与金融数学
 - The Mathematics of Money
+- vanilla option
+- exotic option
+- local volatility models
+- Dupire models
 source_synopsis_en: ''
 outline: []
 parent: section-application-finance-2-derivatives-pricing-1553829
 parent_article: application-finance
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: f65b90d6070600cd9e8f7b7356092ea669d0076faa9acd23a92c3d7e5ce5fae5
@@ -60,6 +68,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-finance-2-6-vanilla-versus-exotics-b4bb3cf
+definition_count: 3
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 4
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Vanilla versus Exotics
@@ -93,3 +109,68 @@ Within “The Mathematics of Money,” this section develops the topic's definit
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Vanilla versus Exotics：complete mathematical theory card
+
+> 中文: **Vanilla versus Exotics**
+
+## Source and coverage
+
+- **Source location:** VII.9 §2.6
+- **Branch:** applications
+- **Definition statements:** 3
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 4
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. vanilla option
+
+- **Chinese term:** vanilla option
+- **Evidence:** PDF p.937; confidence `medium`
+
+2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option , whereas a more complicated derivative is known as an exotic option .
+
+### D2. vanilla option
+
+- **Chinese term:** vanilla option
+- **Evidence:** PDF p.937; confidence `medium`
+
+This means that when one prices exotic options, one wishes not just to capture the dynamics of the underlying asset accurately but also to price all the vanilla options on that asset correctly.
+
+### D3. local volatility models
+
+- **Chinese term:** 局部 volatility 模型
+- **Evidence:** PDF p.937; confidence `medium`
+
+Such models are known as local volatility models or Dupire models .
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **vanilla option — vanilla option** · PDF p.937
+- **exotic option — exotic option** · PDF p.937
+- **local volatility models — 局部 volatility 模型** · PDF p.937
+- **Dupire models — Dupire 模型** · PDF p.937
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

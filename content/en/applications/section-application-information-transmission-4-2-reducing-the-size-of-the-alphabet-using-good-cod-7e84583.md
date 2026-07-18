@@ -47,7 +47,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-application-information-transmission-4-efficient-encoding-and-decoding-33cc60a
 parent_article: application-information-transmission
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: cde9b038456f8173b8e1d941ac887416a95c77f6631582990e6e4aa9d524c4d0
@@ -62,6 +62,17 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-information-transmission-4-2-reducing-the-size-of-the-alphabet-using-good-cod-7e84583
+definition_count: 0
+theory_statement_count: 1
+formula_count: 7
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  medium: 1
+  high: 5
+  low: 1
 ---
 
 # Reducing the Size of the Alphabet Using Good Codes
@@ -95,3 +106,119 @@ Within “Reliable Transmission of Information,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Reducing the Size of the Alphabet Using Good Codes：complete mathematical theory card
+
+> 中文: **Reducing the Size of the Alphabet Using Good Codes**
+
+## Source and coverage
+
+- **Source location:** VII.6 §4.2
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 7
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.907 · `medium`
+
+$$
+{0, 1}
+$$
+
+- **Source transcription:** `{0, 1}`
+- **Context:** over the binary alphabet {0, 1}. For simplicity, assume
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F2. mathematical-expression · PDF p.907 · `high`
+
+$$
+{0, 1}^{lk}
+$$
+
+- **Source transcription:** `{0, 1}lk`
+- **Context:** tion, which maps Σkto Σn, as a function from {0, 1}lk
+- **Transcription note:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.908 · `high`
+
+$$
+{0, 1}^{\ln}
+$$
+
+- **Source transcription:** `{0, 1}ln`
+- **Context:** to {0, 1}ln. (For instance, an element of Σkis a sequence
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.908 · `low`
+
+$$
+n -k +
+$$
+
+- **Source transcription:** `n -k +`
+- **Context:** tinct messages differ for at least n -k + 1 elements of
+- **Transcription note:** expression appears truncated
+
+### F5. mathematical-expression · PDF p.908 · `high`
+
+$$
+(n -k + 1)/\ln
+$$
+
+- **Source transcription:** `(n -k + 1)/ln`
+- **Context:** fraction of ln: the ratio (n -k + 1)/ln is less than 1/l,
+- **Transcription note:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.908 · `high`
+
+$$
+cL(n -k + 1)
+$$
+
+- **Source transcription:** `cL(n -k + 1)`
+- **Context:** differ on at least cL(n -k + 1) bits rather than just
+- **Transcription note:** clean mathematical typography
+
+### F7. inequality · PDF p.908 · `high`
+
+$$
+L \le 10l
+$$
+
+- **Source transcription:** `L ⩽10l`
+- **Context:** find an encoding function that works with L ⩽10l and
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.907-908 · `medium`
+
+This is a useful principle: one can afford procedures of exponential complexity provided that one only ever applies them to very short strings.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

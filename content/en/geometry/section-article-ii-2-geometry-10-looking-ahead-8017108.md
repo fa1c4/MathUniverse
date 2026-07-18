@@ -17,7 +17,23 @@ summary_en: Within “Geometry,” this section develops the topic's definitions
   for “Looking Ahead.” It is indexed as part of Geometry and connected to the source hierarchy and every explicit cross-reference
   detected in the book.
 intuition: ''
-objects: []
+objects:
+- History of Non-Euclidean Geometry
+- The Thirteen Books of Euclid’s Elements
+- 'Ideas of Space: Euclidean, Non-Euclidean'
+- and Relativistic
+- Janos Bolyai, non-Euclidean Geometry and
+- modern
+- the Nature of Space
+- Grundlagen der Geometrie
+- Foundations of Geometry
+- Revue
+- Générales des Sciences Pures et Appliquées
+- Science and Hypothesis
+- La Science et
+- l’Hypothèse
+- Science and
+- Hypothesis
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -41,11 +57,27 @@ keywords:
 - II.2 §10
 - 几何学的发展
 - Geometry
+- History of Non-Euclidean Geometry
+- The Thirteen Books of Euclid’s Elements
+- 'Ideas of Space: Euclidean, Non-Euclidean'
+- and Relativistic
+- Janos Bolyai, non-Euclidean Geometry and
+- modern
+- the Nature of Space
+- Grundlagen der Geometrie
+- Foundations of Geometry
+- Revue
+- Générales des Sciences Pures et Appliquées
+- Science and Hypothesis
+- La Science et
+- l’Hypothèse
+- Science and
+- Hypothesis
 source_synopsis_en: ''
 outline: []
 parent: article-ii-2-geometry
 parent_article: history-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 25fa6fe4008a93de765eb928db776c991c6d6bf20df2344dc7b9b4788562284b
@@ -63,7 +95,8 @@ relations:
 - target: field-general-relativity
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Looking Ahead to General Relativity and the Einstein Equations (1 aggregated occurrence).
+  note: The source explicitly points from Looking Ahead to General Relativity and the Einstein Equations (IV.13); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +104,18 @@ relations:
   pdf_pages:
   - 118
   count: 1
+  evidence_en:
+  - four-dimensional manifold of spacetime (see general relativity and the einstein equations [IV.13]). His work led to new
+    ways of thinking about the large-scale
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-2-geometry-10-looking-ahead-8017108
+definition_count: 0
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 16
+expanded_reference_count: 1
+formula_confidence:
+  high: 4
 ---
 
 # Looking Ahead
@@ -105,3 +150,108 @@ Within “Geometry,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Looking Ahead：complete mathematical theory card
+
+> 中文: **Looking Ahead**
+
+## Source and coverage
+
+- **Source location:** II.2 §10
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 16
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.118 · `high`
+
+$$
+ax +b
+$$
+
+- **Source transcription:** `ax +b`
+- **Context:** ax +b, which can be graphed and thereby visualized in
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.118 · `high`
+
+$$
+y = ax^{2} + bx + c
+$$
+
+- **Source transcription:** `y = ax2+ bx + c`
+- **Context:** curves like quadratics, y = ax2+ bx + c, and even
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.118 · `high`
+
+$$
+y = ax^{3} + bx^{2} + cx + d
+$$
+
+- **Source transcription:** `y = ax3+ bx2+ cx + d`
+- **Context:** curves like quadratics, y = ax2+ bx + c, and even work led to new ways of thinking about the large-scale structure of the universe and its ultimate fate, and to ax4+ bx3+ cx2+ dx + e, enter the picture, but the
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.118 · `high`
+
+$$
+ax^{4} + bx^{3} + cx^{2} + dx + e
+$$
+
+- **Source transcription:** `ax4+ bx3+ cx2+ dx + e`
+- **Context:** ax4+ bx3+ cx2+ dx + e, enter the picture, but the
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **History of Non-Euclidean Geometry — Non-欧氏几何的历史** · PDF p.118
+- **The Thirteen Books of Euclid’s Elements — 欧几里得的 Elements的Thirteen Books** · PDF p.118
+- **Ideas of Space: Euclidean, Non-Euclidean — 空间：Euclidean，Non-Euclidean的思想** · PDF p.118
+- **and Relativistic — 与Relativistic** · PDF p.118
+- **Janos Bolyai, non-Euclidean Geometry and — Janos Bolyai，non-欧氏几何与** · PDF p.118
+- **modern — 现代** · PDF p.118
+- **the Nature of Space — 空间的Nature** · PDF p.118
+- **Grundlagen der Geometrie — Grundlagen der Geometrie** · PDF p.118
+- **Foundations of Geometry — 几何的Foundations** · PDF p.118
+- **Revue — Revue** · PDF p.118
+- **Générales des Sciences Pures et Appliquées — GéNérales des Sciences Pures et Appliquées** · PDF p.118
+- **Science and Hypothesis — Science与Hypothesis** · PDF p.118
+- **La Science et — La Science et** · PDF p.118
+- **l’Hypothèse — l’Hypothèse** · PDF p.118
+- **Science and — Science与** · PDF p.118
+- **Hypothesis — Hypothesis** · PDF p.118
+
+## Expanded source cross-references
+
+### R1. General Relativity and the Einstein Equations (IV.13)
+
+- **Chinese title:** 广义相对论与爱因斯坦方程
+- **Graph node:** `field-general-relativity`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 118
+> four-dimensional manifold of spacetime (see general relativity and the einstein equations [IV.13]). His work led to new ways of thinking about the large-scale
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

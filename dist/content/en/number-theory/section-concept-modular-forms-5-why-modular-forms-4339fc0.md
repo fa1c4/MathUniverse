@@ -17,7 +17,8 @@ summary_en: Within “Modular Forms,” this section develops the topic's defini
   for “Why Modular Forms?.” It is indexed as part of Number Theory and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- precisely
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -41,11 +42,12 @@ keywords:
 - III.59 §5
 - 模形式
 - Modular Forms
+- precisely
 source_synopsis_en: ''
 outline: []
 parent: concept-modular-forms
 parent_article: concept-modular-forms
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: a971eb599024f3d979c6cff8b4e55cfed1d86e74a7b8a7b79d093f0d6789f763
@@ -63,7 +65,7 @@ relations:
 - target: concept-elliptic-curves
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Why Modular Forms? to Elliptic Curves (1 aggregated occurrence).
+  note: The source explicitly points from Why Modular Forms? to Elliptic Curves (III.21); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +73,13 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - 'Lattices in the complex plane are related to elliptic curves [III.21]: the quotient of the complex numbers by a lattice
+    is an elliptic curve, and every elliptic curve'
 - target: result-fermat-last
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Why Modular Forms? to Fermat's Last Theorem (1 aggregated occurrence).
+  note: The source explicitly points from Why Modular Forms? to Fermat’s Last Theorem (V.10); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,6 +87,17 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - ular forms also played a key role in the Taylor-Wiles proof of fermat’s last theorem [V.10]. Why is this? One general
+    reason is that there are links between mod-
+math_content_version: 0.5.0
+source_catalog_id: section-concept-modular-forms-5-why-modular-forms-4339fc0
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 2
+formula_confidence: {}
 ---
 
 # Why Modular Forms?
@@ -117,3 +133,63 @@ Within “Modular Forms,” this section develops the topic's definitions, quest
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Why Modular Forms?：complete mathematical theory card
+
+> 中文: **Why Modular Forms?**
+
+## Source and coverage
+
+- **Source location:** III.59 §5
+- **Branch:** number-theory
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.275 · `high`
+
+Modular forms also played a key role in the Taylor-Wiles proof of fermat’s last theorem [V.10].
+
+
+## Mathematical concept inventory
+
+- **precisely — precisely** · PDF p.275
+
+## Expanded source cross-references
+
+### R1. Elliptic Curves (III.21)
+
+- **Chinese title:** 椭圆曲线
+- **Graph node:** `concept-elliptic-curves`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> Lattices in the complex plane are related to elliptic curves [III.21]: the quotient of the complex numbers by a lattice is an elliptic curve, and every elliptic curve
+
+### R2. Fermat’s Last Theorem (V.10)
+
+- **Chinese title:** 费马大定理
+- **Graph node:** `result-fermat-last`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> ular forms also played a key role in the Taylor-Wiles proof of fermat’s last theorem [V.10]. Why is this? One general reason is that there are links between mod-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

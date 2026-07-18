@@ -15,7 +15,10 @@ summary_en: Within “The Language and Grammar of Mathematics,” this section d
   and conceptual relationships for “Free and Bound Variables.” It is indexed as part of Foundations, Logic & Set Theory and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- 变量
+- 自由变量
+- 约束变量
 key_ideas: []
 questions:
 - 哪些命题能够被证明？
@@ -39,11 +42,14 @@ keywords:
 - I.2 §3.4
 - 数学的语言与语法
 - The Language and Grammar of Mathematics
+- 变量
+- 自由变量
+- 约束变量
 source_synopsis_en: ''
 outline: []
 parent: section-core-axiom-3-some-elementary-logic-ed46639
 parent_article: overview-language-grammar
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: e31f89036d0bc75c4dffdd150417223ac7cb28a0e1397e6dab1aa7b3d961a13c
@@ -58,6 +64,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-core-axiom-3-4-free-and-bound-variables-c1732b1
+definition_count: 3
+theory_statement_count: 1
+formula_count: 2
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence:
+  high: 2
 ---
 
 # 自由变量与约束变量
@@ -90,3 +105,105 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Free and Bound Variables：完整数学理论卡
+
+> English: **Free and Bound Variables**
+
+## 来源与覆盖
+
+- **原书位置:** I.2 §3.4
+- **数学分支:** foundations
+- **定义陈述:** 3
+- **理论陈述:** 1
+- **公式:** 2
+- **概念标记:** 3
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. 变量
+
+- **英文术语:** variables
+- **证据位置:** PDF p.38-39; confidence `medium`
+
+**中文结构化表述：** “变量”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> 3.4 Free and Bound Variables Suppose we say something like, “At time t the speed of the projectile is v .” The letters t and v stand for real numbers, and they are called variables , because in the back of our mind is the idea that they are changing.
+
+### D2. 自由变量
+
+- **英文术语:** a free variable
+- **证据位置:** PDF p.38-39; confidence `high`
+
+**中文结构化表述：** 原文将该对象命名为“自由变量”；严格条件见英文陈述。
+
+**原文严谨表述：**
+
+> A variable such as m , which denotes a specific object, is called a free variable.
+
+### D3. 约束变量
+
+- **英文术语:** a bound variable
+- **证据位置:** PDF p.38-39; confidence `high`
+
+**中文结构化表述：** 原文将该对象命名为“约束变量”；严格条件见英文陈述。
+
+**原文严谨表述：**
+
+> A variable like a and b , of the kind that does not denote a specific object, is called a bound variable, or sometimes a dummy variable.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.38 · `high`
+
+$$
+ab = m \Rightarrow ((a = 1) ∨(b = 1)).
+$$
+
+- **原始转写:** `ab = m ⇒((a = 1) ∨(b = 1)).`
+- **英文上下文:** element of A.” Free and Bound Variables cd = m ⇒((c = 1) ∨(d = 1)).
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.38 · `high`
+
+$$
+cd = m \Rightarrow ((c = 1) ∨(d = 1)).
+$$
+
+- **原始转写:** `cd = m ⇒((c = 1) ∨(d = 1)).`
+- **英文上下文:** Free and Bound Variables ab = m ⇒((a = 1) ∨(b = 1)).
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.38-39 · `medium`
+
+**中文导读：** 这是“Free and Bound Variables”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Sometimes, actual elimination is not possible, but one feels it could be done in principle.
+
+
+## 数学概念清单
+
+- **变量 — variables** · PDF p.38
+- **自由变量 — a free variable** · PDF p.38
+- **约束变量 — a bound variable** · PDF p.38
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

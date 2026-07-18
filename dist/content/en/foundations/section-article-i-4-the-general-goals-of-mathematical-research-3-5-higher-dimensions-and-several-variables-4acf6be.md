@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-article-i-4-the-general-goals-of-mathematical-research-3-generalizing-fc38d3e
 parent_article: overview-research-goals
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 76ede5e0a7c17fe5df37d9e077bac8834e4627480f9c42020b0c14873ef08a50
@@ -63,8 +63,8 @@ relations:
 - target: section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Higher Dimensions and Several Variables to Partial Differential Equations (1 aggregated
-    occurrence).
+  note: The source explicitly points from Higher Dimensions and Several Variables to Partial Differential Equations (I.3 §5.4);
+    1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -72,6 +72,17 @@ relations:
   pdf_pages:
   - 81
   count: 1
+  evidence_en:
+  - ilarly, we have seen that partial differential equations [I.3 §5.4], which can be thought of as differential equations
+    involving several variables, are typically
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-4-the-general-goals-of-mathematical-research-3-5-higher-dimensions-and-several-variables-4acf6be
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Higher Dimensions and Several Variables
@@ -105,3 +116,52 @@ Within “The General Goals of Mathematical Research,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Higher Dimensions and Several Variables：complete mathematical theory card
+
+> 中文: **Higher Dimensions and Several Variables**
+
+## Source and coverage
+
+- **Source location:** I.4 §3.5
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Partial Differential Equations (I.3 §5.4)
+
+- **Chinese title:** 偏微分方程
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 81
+> ilarly, we have seen that partial differential equations [I.3 §5.4], which can be thought of as differential equations involving several variables, are typically
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

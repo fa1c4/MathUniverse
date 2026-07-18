@@ -17,7 +17,8 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
   examples, and conceptual relationships for “Numerical Evidence.” It is indexed as part of Computation, Algorithms & Numerics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- how
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -41,11 +42,12 @@ keywords:
 - I.4 §8.2
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
+- how
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-4-the-general-goals-of-mathematical-research-8-working-with-arguments-that-are-not-fully-rigoro-7c33949
 parent_article: overview-research-goals
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ba5d70d122f3137f0d5d7d04f28818314dfce6fec0bbe3eb7e8187a05e8f3d6a
@@ -63,8 +65,8 @@ relations:
 - target: result-additive-number-theory
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Numerical Evidence to Problems and Results in Additive Number Theory (1 aggregated
-    occurrence).
+  note: The source explicitly points from Numerical Evidence to Problems and Results in Additive Number Theory (V.27); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -72,6 +74,17 @@ relations:
   pdf_pages:
   - 92
   count: 1
+  evidence_en:
+  - Numerical Evidence The goldbach conjecture [V.27] states that every even number greater than or equal to 4 is the sum
+    of
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-4-the-general-goals-of-mathematical-research-8-2-numerical-evidence-de816a3
+definition_count: 0
+theory_statement_count: 5
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Numerical Evidence
@@ -105,3 +118,71 @@ Within “The General Goals of Mathematical Research,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Numerical Evidence：complete mathematical theory card
+
+> 中文: **Numerical Evidence**
+
+## Source and coverage
+
+- **Source location:** I.4 §8.2
+- **Branch:** computation
+- **Definition statements:** 0
+- **Theory statements:** 5
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Conjecture · PDF p.92-93 · `high`
+
+8.2 Numerical Evidence The goldbach conjecture [V.27] states that every even number greater than or equal to 4 is the sum of two primes.
+
+### T2. Conjecture · PDF p.92-93 · `high`
+
+There are two principal reasons for believing Goldbach’s conjecture.
+
+### T3. Conjecture · PDF p.92-93 · `high`
+
+If one makes more precise the idea that the primes appear to be randomly distributed, one can formulate a stronger version of Goldbach’s conjecture that says not only that every even number can be written as a sum or two primes, but also roughly how many ways there are of doing this.
+
+### T4. Conjecture · PDF p.92-93 · `high`
+
+This makes the numerical evidence much more convincing, since it is evidence not just for Goldbach’s conjecture itself, but also for the more general principles that led us to believe it.
+
+### T5. Conjecture · PDF p.92-93 · `high`
+
+This illustrates a general phenomenon: the more precise the predictions that follow from a conjecture, the more impressive it is when they are confirmed by later numerical evidence.
+
+
+## Mathematical concept inventory
+
+- **how — 如何** · PDF p.93
+
+## Expanded source cross-references
+
+### R1. Problems and Results in Additive Number Theory (V.27)
+
+- **Chinese title:** 加法数论中的问题与结果
+- **Graph node:** `result-additive-number-theory`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 92
+> Numerical Evidence The goldbach conjecture [V.27] states that every even number greater than or equal to 4 is the sum of
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

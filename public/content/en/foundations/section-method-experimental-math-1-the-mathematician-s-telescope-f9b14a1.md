@@ -17,7 +17,8 @@ summary_en: 'Within “Mathematics: An Experimental Science,” this section dev
   and conceptual relationships for “The Mathematician’s Telescope.” It is indexed as part of Foundations, Logic & Set Theory
   and connected to the source hierarchy and every explicit cross-reference detected in the book.'
 intuition: ''
-objects: []
+objects:
+- Experimental Mathematics
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +42,12 @@ keywords:
 - VIII.5 §1
 - 实验数学
 - 'Mathematics: An Experimental Science'
+- Experimental Mathematics
 source_synopsis_en: ''
 outline: []
 parent: method-experimental-math
 parent_article: method-experimental-math
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 66ce33ddc0d04bc22c81f5b0313734a6b957e0ea64b73b268d910a5305108179
@@ -60,6 +62,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-method-experimental-math-1-the-mathematician-s-telescope-f9b14a1
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # The Mathematician’s Telescope
@@ -93,3 +103,48 @@ Within “Mathematics: An Experimental Science,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Mathematician’s Telescope：complete mathematical theory card
+
+> 中文: **The Mathematician’s Telescope**
+
+## Source and coverage
+
+- **Source location:** VIII.5 §1
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.1014-1015 · `high`
+
+The examples have been chosen subject to fairly severe restrictions: (i) the use of computer exploration was vital to the success of the project; and (ii) the outcome of the effort was the discovery of a new theorem in pure mathematics.
+
+
+## Mathematical concept inventory
+
+- **Experimental Mathematics — Experimental 数学** · PDF p.1015
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

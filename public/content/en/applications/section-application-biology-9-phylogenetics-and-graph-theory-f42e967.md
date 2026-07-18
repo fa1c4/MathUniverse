@@ -17,7 +17,19 @@ summary_en: Within “Mathematical Biology,” this section develops the topic's
   relationships for “Phylogenetics and Graph Theory.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- tree
+- root
+- rooted
+- leaves
+- rooted phylogenetic
+- -tree
+- character
+- convex
+- compatible
+- perfect phylogeny problem
+- Screening for
+- 'Cancer: Theory, Analysis and Design'
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +53,23 @@ keywords:
 - VII.2 §9
 - 数学生物学
 - Mathematical Biology
+- tree
+- root
+- rooted
+- leaves
+- rooted phylogenetic
+- -tree
+- character
+- convex
+- compatible
+- perfect phylogeny problem
+- Screening for
+- 'Cancer: Theory, Analysis and Design'
 source_synopsis_en: ''
 outline: []
 parent: application-biology
 parent_article: application-biology
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 4bf3e7469dc004f3cdc8743dac27aa9d88fb853a4392ebdf3c84c201ab4e4576
@@ -63,7 +87,7 @@ relations:
 - target: concept-graphs
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Phylogenetics and Graph Theory to Graphs (1 aggregated occurrence).
+  note: The source explicitly points from Phylogenetics and Graph Theory to Graphs (III.34); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +95,18 @@ relations:
   pdf_pages:
   - 869
   count: 1
+  evidence_en:
+  - natural when thinking about such questions to draw directed graphs [III.34] in which the vertices, V , are species (past
+    or present) and an edge from species ν 1
+math_content_version: 0.5.0
+source_catalog_id: section-application-biology-9-phylogenetics-and-graph-theory-f42e967
+definition_count: 8
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 12
+expanded_reference_count: 1
+formula_confidence:
+  high: 4
 ---
 
 # Phylogenetics and Graph Theory
@@ -105,3 +141,159 @@ Within “Mathematical Biology,” this section develops the topic's definitions
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Phylogenetics and Graph Theory：complete mathematical theory card
+
+> 中文: **Phylogenetics and Graph Theory**
+
+## Source and coverage
+
+- **Source location:** VII.2 §9
+- **Branch:** applications
+- **Definition statements:** 8
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 12
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. tree
+
+- **Chinese term:** tree
+- **Evidence:** PDF p.869-870; confidence `high`
+
+A connected graph with no cycles is called a tree .
+
+### D2. rooted
+
+- **Chinese term:** rooted
+- **Evidence:** PDF p.869-870; confidence `high`
+
+If we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted .
+
+### D3. leaves
+
+- **Chinese term:** leaves
+- **Evidence:** PDF p.869-870; confidence `medium`
+
+The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves .
+
+### D4. Definition 4
+
+- **Chinese term:** Definition 4
+- **Evidence:** PDF p.869-870; confidence `medium`
+
+We say that ν 1 ⩽ ν 2 if the path from ρ to ν 2 contains ν 1 (see figure 2).
+
+### D5. rooted phylogenetic
+
+- **Chinese term:** rooted phylogenetic
+- **Evidence:** PDF p.869-870; confidence `high`
+
+Such a tree is called a rooted phylogenetic X -tree .
+
+### D6. character
+
+- **Chinese term:** character
+- **Evidence:** PDF p.869-870; confidence `high`
+
+A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
+
+### D7. compatible
+
+- **Chinese term:** 相容
+- **Evidence:** PDF p.869-870; confidence `high`
+
+A collection of characters is called compatible if there exists a phylogenetic tree on which they are all convex.
+
+### D8. perfect phylogeny problem
+
+- **Chinese term:** perfect phylogeny 问题
+- **Evidence:** PDF p.869-870; confidence `high`
+
+Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.869 · `high`
+
+$$
+(c)^{- 1}
+$$
+
+- **Source transcription:** `-1(c)`
+- **Context:** subset f¯-1(c) of V is a connected subgraph of the tree.
+- **Transcription note:** clean mathematical typography
+
+### F2. inequality · PDF p.869 · `high`
+
+$$
+\nu _{1} \le \nu _{2}
+$$
+
+- **Source transcription:** `ν1 ⩽ν2`
+- **Context:** tex ν. We say that ν1 ⩽ν2 if the path from ρ to ν2
+- **Transcription note:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.870 · `high`
+
+$$
+x, y \in X
+$$
+
+- **Source transcription:** `x, y ∈X`
+- **Context:** VII.2. Mathematical Biology on the discussion with the surgical team with immedilike an algorithm to construct the tree and the weights.
+- **Transcription note:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.870 · `high`
+
+$$
+\delta (x, y) = d_{w} (x, y)
+$$
+
+- **Source transcription:** `δ(x, y) = dw(x, y)`
+- **Context:** VII.2. Mathematical Biology on the discussion with the surgical team with immedilike an algorithm to construct the tree and the weights.
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **tree — tree** · PDF p.869
+- **root — 根** · PDF p.869
+- **rooted — rooted** · PDF p.869
+- **leaves — leaves** · PDF p.869
+- **rooted phylogenetic — rooted phylogenetic** · PDF p.869
+- **-tree — tree** · PDF p.869
+- **character — character** · PDF p.869
+- **convex — convex** · PDF p.869
+- **compatible — 相容** · PDF p.869
+- **perfect phylogeny problem — perfect phylogeny 问题** · PDF p.869
+- **Screening for — Screening** · PDF p.870
+- **Cancer: Theory, Analysis and Design — Cancer：理论，分析与设计** · PDF p.870
+
+## Expanded source cross-references
+
+### R1. Graphs (III.34)
+
+- **Chinese title:** 图
+- **Graph node:** `concept-graphs`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 869
+> natural when thinking about such questions to draw directed graphs [III.34] in which the vertices, V , are species (past or present) and an edge from species ν 1
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

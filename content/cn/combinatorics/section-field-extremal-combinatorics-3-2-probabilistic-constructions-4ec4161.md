@@ -43,7 +43,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-extremal-combinatorics-3-probabilistic-combinatorics-234d8d1
 parent_article: field-extremal-combinatorics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 5982059b190e16ca488874743d2a9babb2ef2408f588c3462f4f056896c2549c
@@ -58,6 +58,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-extremal-combinatorics-3-2-probabilistic-constructions-4ec4161
+definition_count: 0
+theory_statement_count: 0
+formula_count: 6
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 6
 ---
 
 # 概率构造
@@ -91,3 +100,106 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Probabilistic Constructions：完整数学理论卡
+
+> English: **Probabilistic Constructions**
+
+## 来源与覆盖
+
+- **原书位置:** IV.19 §3.2
+- **数学分支:** combinatorics
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 6
+- **概念标记:** 0
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. inequality · PDF p.596 · `high`
+
+$$
+2^{1 -} (^{2}) < 1,
+$$
+
+- **原始转写:** `21-(2) < 1,`
+- **英文上下文:** n k
+- **转写说明:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.596 · `high`
+
+$$
+2^{1 -} (_{2}).
+$$
+
+- **原始转写:** `21-(2).`
+- **英文上下文:** n k
+- **转写说明:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.597 · `high`
+
+$$
+(1 -(1/2^{k}))^{n - k}
+$$
+
+- **原始转写:** `(1 -(1/2k))n-k`
+- **英文上下文:** all is (1 -(1/2k))n-k. From this it follows that if
+- **转写说明:** clean mathematical typography
+
+### F4. inequality · PDF p.597 · `high`
+
+$$
+<^{n - k} 1,
+$$
+
+- **原始转写:** `n-k< 1,`
+- **英文上下文:** 2k k
+- **转写说明:** clean mathematical typography
+
+### F5. inequality · PDF p.597 · `high`
+
+$$
+R(3, k) \ge
+$$
+
+- **原始转写:** `R(3, k) ⩾`
+- **英文上下文:** a subtle probabilistic proof, due to Kim, that R(3, k) ⩾
+- **转写说明:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.597 · `high`
+
+$$
+ck^{2}/
+$$
+
+- **原始转写:** `ck2/`
+- **英文上下文:** ck2/ log k, for some c > 0. This is known to be tight up
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+未检测到独立的斜体定义标记。
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

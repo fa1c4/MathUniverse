@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: field-set-theory
 parent_article: field-set-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: conjecture
 source_sha256: f26c06e3252f1328ac1c0b1f26e73152f8056d5ef5cac2931c02e8a5720f1021
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-set-theory-5-the-continuum-hypothesis-b3eca48
+definition_count: 0
+theory_statement_count: 2
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # The Continuum Hypothesis
@@ -93,3 +101,52 @@ Within “Set Theory,” this section develops the topic's definitions, question
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Continuum Hypothesis：complete mathematical theory card
+
+> 中文: **The Continuum Hypothesis**
+
+## Source and coverage
+
+- **Source location:** IV.22 §5
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 2
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Formula / identity · PDF p.646 · `medium`
+
+Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R .
+
+### T2. Theory statement · PDF p.646 · `medium`
+
+In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1 , or equivalently, that 2 ℵ 0 = ℵ 1 , the version of the statement that we mentioned earlier.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

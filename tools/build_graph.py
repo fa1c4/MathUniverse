@@ -29,6 +29,7 @@ KIND_LABELS = {
         "method": "方法与视角",
         "application": "应用领域",
         "section": "原文章节",
+        "index_term": "原书索引词",
     },
     "en": {
         "root": "Mathematics map",
@@ -45,6 +46,7 @@ KIND_LABELS = {
         "method": "Method and perspective",
         "application": "Application area",
         "section": "Source section",
+        "index_term": "Printed index term",
     },
 }
 
@@ -158,6 +160,16 @@ def build_language(lang: str, content_root: Path, public_root: Path, dist_root: 
             "sourceKind": metadata.get("source_kind"),
             "sourceSha256": metadata.get("source_sha256"),
             "sourceCharacterCount": metadata.get("source_character_count"),
+            "mathContentVersion": metadata.get("math_content_version"),
+            "sourceCatalogId": metadata.get("source_catalog_id"),
+            "definitionCount": metadata.get("definition_count", 0),
+            "theoryStatementCount": metadata.get("theory_statement_count", 0),
+            "formulaCount": metadata.get("formula_count", 0),
+            "conceptMarkerCount": metadata.get("concept_marker_count", 0),
+            "expandedReferenceCount": metadata.get("expanded_reference_count", 0),
+            "formulaConfidence": metadata.get("formula_confidence", {}) or {},
+            "indexPages": metadata.get("index_pages", []) or [],
+            "indexContextCount": metadata.get("index_context_count", 0),
             "contentPath": normalized_content_path(metadata.get("content_path")),
             "contentHtml": markdown_to_html(body),
         }
@@ -206,10 +218,18 @@ def build_language(lang: str, content_root: Path, public_root: Path, dist_root: 
             serial += 1
 
     branch_meta = language_branch_meta(lang)
+    unique_formula_count = None
+    math_catalog_path = ROOT / "build" / "math_content_catalog.json"
+    if math_catalog_path.is_file():
+        try:
+            unique_formula_count = int(load_json(math_catalog_path).get("meta", {}).get("formula_count") or 0)
+        except (OSError, ValueError, TypeError):
+            unique_formula_count = None
+    formula_card_placements = sum(int(node.get("formulaCount") or 0) for node in nodes)
     payload = {
         "meta": {
             "title": "数学宇宙 3D 知识图谱" if lang == "cn" else "Math Universe - 3D Knowledge Graph",
-            "version": "0.4.0",
+            "version": "0.5.0",
             "language": lang,
             "source": "The Princeton Companion to Mathematics",
             "description": (
@@ -224,6 +244,12 @@ def build_language(lang: str, content_root: Path, public_root: Path, dist_root: 
             "sourceAlignmentCount": sum(link["layer"] == "source-alignment" for link in links),
             "bookCrossReferenceCount": sum(link["layer"] == "book-crossref" for link in links),
             "sectionNodeCount": sum(node["kind"] == "section" for node in nodes),
+            "indexNodeCount": sum(node["kind"] == "index_term" for node in nodes),
+            "definitionStatementCount": sum(int(node.get("definitionCount") or 0) for node in nodes),
+            "theoryStatementCount": sum(int(node.get("theoryStatementCount") or 0) for node in nodes),
+            "formulaCount": unique_formula_count if unique_formula_count is not None else formula_card_placements,
+            "formulaCardPlacementCount": formula_card_placements,
+            "sourceIndexLinkCount": sum(link["layer"] == "source-index" for link in links),
             "branches": branch_meta,
         },
         "nodes": nodes,
@@ -232,13 +258,12 @@ def build_language(lang: str, content_root: Path, public_root: Path, dist_root: 
 
     public_data = public_root / "data" / f"mathGraph.{lang}.json"
     dump_json(public_data, payload)
-    if dist_root.is_dir():
-        dump_json(dist_root / "data" / f"mathGraph.{lang}.json", payload)
+    dist_root.mkdir(parents=True, exist_ok=True)
+    dump_json(dist_root / "data" / f"mathGraph.{lang}.json", payload)
 
     public_content = public_root / "content" / lang
     copy_tree_contents(lang_root, public_content)
-    if dist_root.is_dir():
-        copy_tree_contents(lang_root, dist_root / "content" / lang)
+    copy_tree_contents(lang_root, dist_root / "content" / lang)
 
     print(f"[{lang}] {len(nodes)} nodes, {len(links)} links -> {public_data}")
     return payload

@@ -17,7 +17,13 @@ summary_en: Within “The Language and Grammar of Mathematics,” this section d
   and conceptual relationships for “Sets.” It is indexed as part of Foundations, Logic & Set Theory and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- set
+- is
+- elements
+- mathematical structure
+- meta-
+- mathematics
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +47,17 @@ keywords:
 - I.2 §2.1
 - 数学的语言与语法
 - The Language and Grammar of Mathematics
+- set
+- is
+- elements
+- mathematical structure
+- meta-
+- mathematics
 source_synopsis_en: ''
 outline: []
 parent: section-core-axiom-2-four-basic-concepts-a2bb7b7
 parent_article: overview-language-grammar
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 9944f2fde1298d1c706cd50eb79e5f245aec9b1a807fba59675426e4489d810c
@@ -71,7 +83,7 @@ relations:
 - target: overview-fundamental-definitions
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Sets to Some Fundamental Mathematical Definitions (1 aggregated occurrence).
+  note: The source explicitly points from Sets to Some Fundamental Mathematical Definitions (I.3); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -79,6 +91,20 @@ relations:
   pdf_pages:
   - 33
   count: 1
+  evidence_en:
+  - braic structures, respectively, in some fundamental mathematical definitions [I.3]. Sets are also very useful if one is
+    trying to do meta-
+math_content_version: 0.5.0
+source_catalog_id: section-core-axiom-2-1-sets-a97ce93
+definition_count: 0
+theory_statement_count: 2
+formula_count: 6
+concept_marker_count: 6
+expanded_reference_count: 1
+formula_confidence:
+  high: 2
+  medium: 3
+  low: 1
 ---
 
 # Sets
@@ -113,3 +139,125 @@ Within “The Language and Grammar of Mathematics,” this section develops the 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Sets：complete mathematical theory card
+
+> 中文: **Sets**
+
+## Source and coverage
+
+- **Source location:** I.2 §2.1
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 2
+- **Formulae:** 6
+- **Concept markers:** 6
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.32 · `high`
+
+$$
+{(x, y) : x^{2} + y^{2} = 1}
+$$
+
+- **Source transcription:** `{(x, y) : x2+ y2= 1}`
+- **Context:** ple, the set {(x, y) : x2+ y2= 1} is (or represents)
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.32 · `medium`
+
+$$
+(0, 0).
+$$
+
+- **Source transcription:** `(0, 0).`
+- **Context:** a circle of radius 1 with its center at the origin (0, 0).
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F3. mathematical-expression · PDF p.32 · `high`
+
+$$
+x^{2} + y^{2}
+$$
+
+- **Source transcription:** `x2+ y2`
+- **Context:** then set-theoretic language is indispensable. \int
+- **Transcription note:** clean mathematical typography
+
+### F4. definition · PDF p.32 · `medium`
+
+$$
+(0, 0) to (x, y)
+$$
+
+- **Source transcription:** `(0, 0) to (x, y)`
+- **Context:** That is because, by the Pythagorean theorem, the dissets. If we wish to rewrite sentence (3) symbolically, another way to do it is to define P to be the collection, “x2+y2= 1” can be reexpressed geometrically as “the
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F5. equation-or-identity · PDF p.32 · `low`
+
+$$
+x^{2} +y^{2} =
+$$
+
+- **Source transcription:** `x2+y2=`
+- **Context:** “x2+y2= 1” can be reexpressed geometrically as “the
+- **Transcription note:** expression appears truncated
+
+### F6. mathematical-expression · PDF p.32 · `medium`
+
+$$
+(0, 0)
+$$
+
+- **Source transcription:** `(0, 0)`
+- **Context:** distance from (0, 0) to (x, y) is 1.” If all we ever cared
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.32-33 · `high`
+
+That is because, by the Pythagorean theorem, the dis- ∫ x 2 + y 2 , so the sentence tance from ( 0 , 0 ) to (x, y) is “ x 2 + y 2 = 1” can be reexpressed geometrically as “the distance from ( 0 , 0 ) to (x, y) is 1.” If all we ever cared about was which points were in the circle, then we could make do with sentences such as “ x 2 + y 2 = 1,” but in geometry one often wants to consider the entire circle as a single object (rather than as a multiplicity of points, or as a property that points might have), and then set-theoretic language is indispensable.
+
+### T2. Theory statement · PDF p.32-33 · `medium`
+
+For this it helps a lot if one can devise a very simple language—with a small vocabulary and an uncomplicated grammar—into which it is in principle possible to translate all mathematical arguments.
+
+
+## Mathematical concept inventory
+
+- **set — 集合** · PDF p.32
+- **is — 是** · PDF p.32
+- **elements — elements** · PDF p.32
+- **mathematical structure — 数学结构** · PDF p.33
+- **meta- — meta** · PDF p.33
+- **mathematics — 数学** · PDF p.33
+
+## Expanded source cross-references
+
+### R1. Some Fundamental Mathematical Definitions (I.3)
+
+- **Chinese title:** Some Fundamental Mathematical Definitions
+- **Graph node:** `overview-fundamental-definitions`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 33
+> braic structures, respectively, in some fundamental mathematical definitions [I.3]. Sets are also very useful if one is trying to do meta-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

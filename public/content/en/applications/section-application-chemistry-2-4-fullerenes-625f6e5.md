@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-application-chemistry-2-structure-64cb47c
 parent_article: application-chemistry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ab0a81f2918afc7e76a435daad3ac2c80cd0e5eeaac6152eb3a3130d058fb849
@@ -63,7 +63,7 @@ relations:
 - target: section-concept-variational-methods-3-1-least-area-1b0277d
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Fullerenes to Least Area (1 aggregated occurrence).
+  note: The source explicitly points from Fullerenes to Least Area (III.94 §3.1); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +71,13 @@ relations:
   pdf_pages:
   - 855
   count: 1
+  evidence_en:
+  - from graphite and related to fullerenes, with topologies of triply periodic minimal surfaces [III.94 §3.1]. These new
+    structures, which are of great practical inter-
 - target: concept-ricci-flow
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Fullerenes to Ricci Flow (1 aggregated occurrence).
+  note: The source explicitly points from Fullerenes to Ricci Flow (III.78); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,6 +85,18 @@ relations:
   pdf_pages:
   - 855
   count: 1
+  evidence_en:
+  - This gives rise to saddle-shaped surfaces of negative gaussian curvature [III.78], unlike the fullerenes, which have positive
+    curvature. Thus, to model them
+math_content_version: 0.5.0
+source_catalog_id: section-application-chemistry-2-4-fullerenes-625f6e5
+definition_count: 0
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 0
+expanded_reference_count: 2
+formula_confidence:
+  low: 1
 ---
 
 # Fullerenes
@@ -117,3 +132,71 @@ Within “Mathematics and Chemistry,” this section develops the topic's defini
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Fullerenes：complete mathematical theory card
+
+> 中文: **Fullerenes**
+
+## Source and coverage
+
+- **Source location:** VII.1 §2.4
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 0
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.855 · `low`
+
+$$
+(_{n}6 -n)f_{n} =
+$$
+
+- **Source transcription:** `n(6 -n)fn=`
+- **Context:** n(6 -n)fn= 12, where fnis the number of
+- **Transcription note:** expression appears truncated
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Ricci Flow (III.78)
+
+- **Chinese title:** 里奇流
+- **Graph node:** `concept-ricci-flow`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 855
+> This gives rise to saddle-shaped surfaces of negative gaussian curvature [III.78], unlike the fullerenes, which have positive curvature. Thus, to model them
+
+### R2. Least Area (III.94 §3.1)
+
+- **Chinese title:** Least Area
+- **Graph node:** `section-concept-variational-methods-3-1-least-area-1b0277d`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 855
+> from graphite and related to fullerenes, with topologies of triply periodic minimal surfaces [III.94 §3.1]. These new structures, which are of great practical inter-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -15,7 +15,37 @@ summary_cn: 描述量子态随时间演化或定态能级的线性偏微分方�
 summary_en: Schrödinger Equation is presented as a central concept associated with Mathematical Physics. The knowledge card
   records its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
-objects: []
+objects:
+- Terence Tao
+- phase space
+- energy
+- Hamilton’s equa-
+- tions of motion
+- Poisson’s equation of
+- motion
+- classical observable
+- Poisson bracket
+- conservation-of-energy law
+- Planck’s constant
+- wave function
+- average position
+- position operator
+- average momentum
+- momentum operator
+- Planck’s
+- law
+- quantum observable
+- average value
+- time-dependent Schrödinger equation
+- classical action
+- correspondence principle
+- microlocal analysis
+- semi-classical analy-
+- sis
+- Laplacian
+- Heisenberg equation
+- commutator
+- Lie bracket
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -39,12 +69,59 @@ keywords:
 - III.83
 - 数学物理
 - Mathematical Physics
+- Terence Tao
+- phase space
+- energy
+- Hamilton’s equa-
+- tions of motion
+- Poisson’s equation of
+- motion
+- classical observable
+- Poisson bracket
+- conservation-of-energy law
+- Planck’s constant
+- wave function
+- average position
+- position operator
+- average momentum
+- momentum operator
+- Planck’s
+- law
+- quantum observable
+- average value
+- time-dependent Schrödinger equation
+- classical action
+- correspondence principle
+- microlocal analysis
+- semi-classical analy-
+- sis
+- Laplacian
+- Heisenberg equation
+- commutator
+- Lie bracket
+- quantum chaos
+- quantum ergodicity
+- quantum
+- scattering theory
+- energy level
+- eigen-
+- value
+- time-independent Schrödinger
+- equation
+- spectral theory
+- scattering amplitude function
+- superposition
+- linear combination
+- approximate
+- scattering transform
+- integrable
+- systems
 source_synopsis_en: Schrödinger Equation is presented as a central concept associated with Mathematical Physics. The knowledge
   card records its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
 parent: null
 parent_article: null
-content_status: curated-article-synopsis
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: null
 source_sha256: 07c72a1bd87a1fea2c8a5855f36cc7466b9ec291f69f9d585467da104a652ff4
@@ -70,7 +147,7 @@ relations:
 - target: section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Differentiation (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to Differentiation (I.3 §5.3); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -78,10 +155,13 @@ relations:
   pdf_pages:
   - 309
   count: 1
+  evidence_en:
+  - where we keep in mind that p and q are vectors, so that these derivatives are gradients [I.3 §5.3]. Hamilton’s equations
+    of motion are valid for any classical system,
 - target: section-field-general-relativity-1-1-einstein-1905-f34c6a2
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Einstein, 1905 (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to Einstein, 1905 (IV.13 §1.1); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -89,10 +169,13 @@ relations:
   pdf_pages:
   - 311
   count: 1
+  evidence_en:
+  - couple this equation to other physical equations such as maxwell’s equations [IV.13 §1.1] of electromagnetism, or replace
+    the domain R n by another space
 - target: concept-fourier-transform
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Fourier Transform (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to The Fourier Transform (III.27); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -100,10 +183,13 @@ relations:
   pdf_pages:
   - 311
   count: 1
+  evidence_en:
+  - be viewed as a nonlinear variant of the fourier transform [III.27]; it is connected to many areas of partial differential
+    equations, such as the theory of integrable
 - target: concept-hamiltonians
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Hamiltonians (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to Hamiltonians (III.35); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -111,10 +197,14 @@ relations:
   pdf_pages:
   - 309
   count: 1
+  evidence_en:
+  - 'phase space . The energy of this state is described by the hamiltonian function [III.35] H : R n × R n → R on phase space,
+    defined in this case by'
 - target: section-concept-linear-operators-3-2-hermitian-and-self-adjoint-maps-9c21180
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Hermitian and Self-Adjoint Maps (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to Hermitian and Self-Adjoint Maps (III.50 §3.2); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -122,10 +212,14 @@ relations:
   pdf_pages:
   - 309
   count: 1
+  evidence_en:
+  - Note that the vector ⟨ p(t) ⟩ is real-valued because all the components of P are self-adjoint [III.50 §3.2]. More generally,
+    given any quantum observable , by which
 - target: concept-linear-operators
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Linear Operators and Their Properties (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to Linear Operators and Their Properties (III.50); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -133,10 +227,14 @@ relations:
   pdf_pages:
   - 309
   count: 1
+  evidence_en:
+  - generally, given any quantum observable , by which we mean a self-adjoint operator [III.50] A acting on the space L 2
+    ( R n ) of complex-valued square integrable
 - target: field-partial-differential-equations
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Schrödinger Equation to Partial Differential Equations (1 aggregated occurrence).
+  note: The source explicitly points from Schrödinger Equation to Partial Differential Equations (IV.12); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -144,6 +242,20 @@ relations:
   pdf_pages:
   - 309
   count: 1
+  evidence_en:
+  - equations studied in the field of partial differential equations [IV.12], and has applications to geometry, to spectral
+    and scattering theory, and to integrable
+math_content_version: 0.5.0
+source_catalog_id: concept-schrodinger-equation
+definition_count: 5
+theory_statement_count: 9
+formula_count: 60
+concept_marker_count: 47
+expanded_reference_count: 7
+formula_confidence:
+  high: 43
+  medium: 12
+  low: 5
 ---
 
 # Schrödinger Equation
@@ -184,3 +296,816 @@ Schrödinger Equation is presented as a central concept associated with Mathemat
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Schrödinger Equation：complete mathematical theory card
+
+> 中文: **薛定谔方程**
+
+## Source and coverage
+
+- **Source location:** III.83
+- **Branch:** math-physics
+- **Definition statements:** 5
+- **Theory statements:** 9
+- **Formulae:** 60
+- **Concept markers:** 47
+- **Explicit references:** 7
+
+## Rigorous definitions and definitional statements
+
+### D1. phase space
+
+- **Chinese term:** 相空间
+- **Evidence:** PDF p.308-311; confidence `medium`
+
+(Eventually we shall observe the familiar law p(t) = mv(t) , where v(t) = q ′ (t) is the velocity of the particle.) Thus, the state of this system at any given time t is described by the element (q(t), p(t)) of the space R n × R n , which is known as phase space .
+
+### D2. quantum observable
+
+- **Chinese term:** 量子 observable
+- **Evidence:** PDF p.308-311; confidence `medium`
+
+More generally, given any quantum observable , by which we mean a self-adjoint operator [III.50] A acting on the space L 2 ( R n ) of complex-valued square integrable (2) functions, we can define the average value ⟨ A(t) ⟩ of A 1.
+
+### D3. quantum ergodicity
+
+- **Chinese term:** 量子 ergodicity
+- **Evidence:** PDF p.308-311; confidence `medium`
+
+For example, if the classical equations of motion have periodic solutions, then the Schrödinger equation often has nearly periodic solutions, whereas if the classical equations have very chaotic solutions, then the Schrödinger equation typically does as well (this phenomenon is known as quantum chaos or quantum ergodicity ).
+
+### D4. scattering amplitude function
+
+- **Chinese term:** scattering amplitude 函数
+- **Evidence:** PDF p.308-311; confidence `medium`
+
+If the potential function V decays sufficiently quickly at infinity, and k ∈ R n is a nonzero frequency vector, then, setting the energy level as E = ℏ 2 | k | 2 / 2 m , the timeindependent Schrödinger equation Hψ = Eψ admits solutions ψ(q) that behave asymptotically (as | q | →∞ ) as e i | k || q | q ψ(q) ≈ e i k · q + f | q | , k r (n - 1 )/ 2 for some canonical function f : S n - 1 × R n → C , which is known as the scattering amplitude function .
+
+### D5. scattering transform
+
+- **Chinese term:** scattering transform
+- **Evidence:** PDF p.308-311; confidence `high`
+
+Such a localized function, exhibiting such “particle-like” behavior as having a reasonably well-defined position and velocity, is sometimes known as a “wave packet.” A typical solution of the Schrödinger equation does not behave like a wave packet, but can be decomposed as a superposition or linear combination of wave packets; such decompositions are a useful tool in analyzing general solutions of such equations. the potential V , and the map from V to f is known as the scattering transform .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.309 · `high`
+
+$$
+t A(q(t), p(t)) = {H, A}(q(t), p(t))
+$$
+
+- **Source transcription:** `t A(q(t), p(t)) = {H, A}(q(t), p(t))`
+- **Context:** motion d (3) for any classical observable A : Rn× Rn→R, where
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.309 · `high`
+
+$$
+A :\mathbb{R}^{n} \times \mathbb{R}^{n} \to \mathbb{R}
+$$
+
+- **Source transcription:** `A : Rn× Rn→R`
+- **Context:** for any classical observable A : Rn× Rn→R, where
+- **Transcription note:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.309 · `medium`
+
+$$
+\partial A \partial H
+$$
+
+- **Source transcription:** `∂A∂H`
+- **Context:** for any classical observable A : Rn× Rn→R, where ∂q-∂A {H, A} =∂H ∂p
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F4. mathematical-expression · PDF p.309 · `medium`
+
+$$
+\partial q-\partial A
+$$
+
+- **Source transcription:** `∂q-∂A`
+- **Context:** (3) for any classical observable A : Rn× Rn→R, where ∂A ∂H
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F5. equation-or-identity · PDF p.309 · `high`
+
+$$
+{H, A} =\partial H\partial p \partial p\partial q
+$$
+
+- **Source transcription:** `{H, A} =∂H∂p∂p∂q`
+- **Context:** ∂A ∂H is the Poisson bracket of H and A. Setting A = H, we have in particular the conservation-of-energy law:
+- **Transcription note:** clean mathematical typography
+
+### F6. equation-or-identity · PDF p.309 · `high`
+
+$$
+H(q(t), p(t)) = E
+$$
+
+- **Source transcription:** `H(q(t), p(t)) = E`
+- **Context:** is the Poisson bracket of H and A. Setting A = H, we have in particular the conservation-of-energy law: (4) for all t ∈R and some quantity E independent of t.
+- **Transcription note:** clean mathematical typography
+
+### F7. mathematical-expression · PDF p.309 · `high`
+
+$$
+V :\mathbb{R}^{n} \to \mathbb{R}
+$$
+
+- **Source transcription:** `V : Rn→R`
+- **Context:** V : Rn→R. To avoid technicalities we shall assume that
+- **Transcription note:** clean mathematical typography
+
+### F8. equation-or-identity · PDF p.309 · `high`
+
+$$
+⟨\psi (t), \psi (t)⟩= 1,
+$$
+
+- **Source transcription:** `⟨ψ(t), ψ(t)⟩= 1,`
+- **Context:** to obey the normalization condition ⟨ψ(t), ψ(t)⟩= 1,
+- **Transcription note:** clean mathematical typography
+
+### F9. mathematical-expression · PDF p.309 · `medium`
+
+$$
+⟨\cdot , \cdot ⟩
+$$
+
+- **Source transcription:** `⟨· , ·⟩`
+- **Context:** where ⟨· , ·⟩denotes the inner product
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F10. mathematical-expression · PDF p.309 · `high`
+
+$$
+q(t) \in \mathbb{R}^{n}
+$$
+
+- **Source transcription:** `q(t) ∈Rn`
+- **Context:** specific position q(t) ∈Rnand a specific momentum
+- **Transcription note:** clean mathematical typography
+
+### F11. equation-or-identity · PDF p.309 · `high`
+
+$$
+⟨\phi , \psi ⟩=_{\mathbb{R} n} \phi (q)\psi (q) dq.
+$$
+
+- **Source transcription:** `⟨φ, ψ⟩=Rn φ(q)ψ(q) dq.`
+- **Context:** to obey the normalization condition ⟨ψ(t), ψ(t)⟩= 1, where ⟨· , ·⟩denotes the inner product Unlike a classical particle, a wave function ψ(t) does not necessarily have a specific position q(t). However,
+- **Transcription note:** clean mathematical typography
+
+### F12. mathematical-expression · PDF p.309 · `high`
+
+$$
+p(t) \in \mathbb{R}^{n}
+$$
+
+- **Source transcription:** `p(t) ∈Rn`
+- **Context:** p(t) ∈Rnfor each time t. (Eventually we shall observe
+- **Transcription note:** clean mathematical typography
+
+### F13. equation-or-identity · PDF p.309 · `high`
+
+$$
+p(t) = mv(t), where v(t) = q^{′}(t)
+$$
+
+- **Source transcription:** `p(t) = mv(t), where v(t) = q′(t)`
+- **Context:** specific position q(t) ∈Rnand a specific momentum p(t) ∈Rnfor each time t. (Eventually we shall observe the velocity of the particle.) Thus, the state of this system at any given time t is described by the element
+- **Transcription note:** clean mathematical typography
+
+### F14. definition · PDF p.309 · `medium`
+
+$$
+⟨q(t)⟩
+$$
+
+- **Source transcription:** `⟨q(t)⟩`
+- **Context:** it does have an average position ⟨q(t)⟩, defined as
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F15. mathematical-expression · PDF p.309 · `high`
+
+$$
+\mathbb{R}^{n} \times \mathbb{R}^{n}
+$$
+
+- **Source transcription:** `Rn× Rn`
+- **Context:** the velocity of the particle.) Thus, the state of this system at any given time t is described by the element phase space. The energy of this state is described by the hamiltonian function [III.35] H : Rn× Rn→R
+- **Transcription note:** clean mathematical typography
+
+### F16. mathematical-expression · PDF p.309 · `medium`
+
+$$
+(q(t), p(t))
+$$
+
+- **Source transcription:** `(q(t), p(t))`
+- **Context:** the velocity of the particle.) Thus, the state of this system at any given time t is described by the element phase space. The energy of this state is described by the hamiltonian function [III.35] H : Rn× Rn→R
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F17. definition · PDF p.309 · `high`
+
+$$
+q_{\mathbb{R} n}|\psi (t, q)|^{2} dq.
+$$
+
+- **Source transcription:** `Rn q|ψ(t, q)|2 dq.`
+- **Context:** not necessarily have a specific position q(t). However, it does have an average position ⟨q(t)⟩, defined as ⟨q(t)⟩= ⟨Qψ(t), ψ(t)⟩= Here, we have written ψ(t, q) for the value of ψ(t) at
+- **Transcription note:** clean mathematical typography
+
+### F18. definition · PDF p.309 · `low`
+
+$$
+⟨q(t)⟩= ⟨Q\psi (t), \psi (t)⟩=
+$$
+
+- **Source transcription:** `⟨q(t)⟩= ⟨Qψ(t), ψ(t)⟩=`
+- **Context:** it does have an average position ⟨q(t)⟩, defined as Rn q|ψ(t, q)|2 dq. Here, we have written ψ(t, q) for the value of ψ(t) at the point q, and Q is the position operator, defined
+- **Transcription note:** expression appears truncated
+
+### F19. mathematical-expression · PDF p.309 · `high`
+
+$$
+H :\mathbb{R}^{n} \times \mathbb{R}^{n} \to \mathbb{R}
+$$
+
+- **Source transcription:** `H : Rn× Rn→R`
+- **Context:** the hamiltonian function [III.35] H : Rn× Rn→R
+- **Transcription note:** clean mathematical typography
+
+### F20. definition · PDF p.309 · `high`
+
+$$
+(Q\psi )(t, q) = q\psi (t, q)
+$$
+
+- **Source transcription:** `(Qψ)(t, q) = qψ(t, q)`
+- **Context:** Here, we have written ψ(t, q) for the value of ψ(t) at the point q, and Q is the position operator, defined that multiplies pointwise by q. Similarly, while ψ does not have a specific momentum p(t), it does have an
+- **Transcription note:** clean mathematical typography
+
+### F21. definition · PDF p.309 · `high`
+
+$$
+H(q, p) = |2pm|^{2} + V(q)._{2}m|v|_{2}
+$$
+
+- **Source transcription:** `H(q, p) = |2pm|2+ V(q).2m|v|2`
+- **Context:** the hamiltonian function [III.35] H : Rn× Rn→R on phase space, defined in this case by (Physically, the quantity |p|2/2m =1 kinetic energy, while V(q) represents potential energy.)
+- **Transcription note:** clean mathematical typography
+
+### F22. definition · PDF p.309 · `medium`
+
+$$
+⟨p(t)⟩
+$$
+
+- **Source transcription:** `⟨p(t)⟩`
+- **Context:** average momentum ⟨p(t)⟩, defined as
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F23. definition · PDF p.309 · `high`
+
+$$
+⟨p(t)⟩= ⟨P\psi (t), \psi (t)⟩=ℏ
+$$
+
+- **Source transcription:** `⟨p(t)⟩= ⟨Pψ(t), ψ(t)⟩=ℏ`
+- **Context:** not have a specific momentum p(t), it does have an average momentum ⟨p(t)⟩, defined as Rn(∇qψ(t, q))ψ(t, q) dq, i
+- **Transcription note:** clean mathematical typography
+
+### F24. definition · PDF p.309 · `high`
+
+$$
+(_{\mathbb{R} n}\nabla _{q}\psi (t, q))\psi (t, q) dq,
+$$
+
+- **Source transcription:** `Rn(∇qψ(t, q))ψ(t, q) dq,`
+- **Context:** average momentum ⟨p(t)⟩, defined as ⟨p(t)⟩= ⟨Pψ(t), ψ(t)⟩=ℏ i where the momentum operator P is defined by Planck’s
+- **Transcription note:** clean mathematical typography
+
+### F25. equation-or-identity · PDF p.309 · `high`
+
+$$
+q^{′}(t) =\partial H
+$$
+
+- **Source transcription:** `q′(t) =∂H`
+- **Context:** The system then evolves according to Hamilton’s equations of motion: p′(t) = -∂H ∂p ,
+- **Transcription note:** clean mathematical typography
+
+### F26. equation-or-identity · PDF p.309 · `high`
+
+$$
+\partial p , p^{′}(t) = -\partial H
+$$
+
+- **Source transcription:** `∂p ,p′(t) = -∂H`
+- **Context:** tions of motion: q′(t) =∂H ∂q , where we keep in mind that p and q are vectors, so that
+- **Transcription note:** clean mathematical typography
+
+### F27. mathematical-expression · PDF p.309 · `medium`
+
+$$
+\partial q ,
+$$
+
+- **Source transcription:** `∂q ,`
+- **Context:** p′(t) = -∂H ∂p , where we keep in mind that p and q are vectors, so that these derivatives are gradients [I.3 §5.3]. Hamilton’s
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F28. equation-or-identity · PDF p.309 · `high`
+
+$$
+P\psi (t, q) =ℏi\nabla _{q}\psi (t, q).
+$$
+
+- **Source transcription:** `Pψ(t, q) =ℏi∇qψ(t, q).`
+- **Context:** (1) law Note that the vector ⟨p(t)⟩is real-valued because all the components of P are self-adjoint [III.50 §3.2]. More
+- **Transcription note:** clean mathematical typography
+
+### F29. mathematical-expression · PDF p.309 · `high`
+
+$$
+L^{2}(\mathbb{R}^{n})
+$$
+
+- **Source transcription:** `L2(Rn)`
+- **Context:** the space L2(Rn) of complex-valued square integrable
+- **Transcription note:** clean mathematical typography
+
+### F30. equation-or-identity · PDF p.309 · `high`
+
+$$
+q^{′}(t) =1
+$$
+
+- **Source transcription:** `q′(t) =1`
+- **Context:** but in our specific case of a particle in a “potential well,” they become p′(t) = -∇V(q). m p(t),
+- **Transcription note:** clean mathematical typography
+
+### F31. equation-or-identity · PDF p.309 · `high`
+
+$$
+m p(t), p^{′}(t) = -\nabla V(q).
+$$
+
+- **Source transcription:** `m p(t),p′(t) = -∇V(q).`
+- **Context:** they become q′(t) =1 The first equation is asserting that p = mv, while the second equation is basically Newton’s second law of
+- **Transcription note:** clean mathematical typography
+
+### F32. definition · PDF p.309 · `medium`
+
+$$
+⟨A(t)⟩
+$$
+
+- **Source transcription:** `⟨A(t)⟩`
+- **Context:** functions, we can define the average value ⟨A(t)⟩of A
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F33. equation-or-identity · PDF p.309 · `high`
+
+$$
+p = mv
+$$
+
+- **Source transcription:** `p = mv`
+- **Context:** The first equation is asserting that p = mv, while the
+- **Transcription note:** clean mathematical typography
+
+### F34. equation-or-identity · PDF p.310 · `high`
+
+$$
+\psi (t, q) = e^{( i / ℏ )L(t)} e^{( i / ℏ )p(t) \cdot (q - q(t))} \varphi (q -q(t)),
+$$
+
+- **Source transcription:** `ψ(t, q) = e(i/ℏ)L(t)e(i/ℏ)p(t)·(q-q(t))ϕ(q -q(t)),`
+- **Context:** family of approximate solutions ψ(t) to Schrödinger’s general solutions of such equations. t p(s)2
+- **Transcription note:** clean mathematical typography
+
+### F35. equation-or-identity · PDF p.310 · `high`
+
+$$
+⟨A(t)⟩= ⟨A\psi (t), \psi (t)⟩.
+$$
+
+- **Source transcription:** `⟨A(t)⟩= ⟨Aψ(t), ψ(t)⟩.`
+- **Context:** equation, for instance by the formula2 at time t by the formula where The analogue of Hamilton’s equations of motion (1) is
+- **Transcription note:** clean mathematical typography
+
+### F36. mathematical-expression · PDF p.310 · `high`
+
+$$
+p(s)^{2} -V(q(s)) ds
+$$
+
+- **Source transcription:** `p(s)2-V(q(s)) ds`
+- **Context:** ψ(t, q) = e(i/ℏ)L(t)e(i/ℏ)p(t)·(q-q(t))ϕ(q -q(t)), t L(t) = 2m
+- **Transcription note:** clean mathematical typography
+
+### F37. equation-or-identity · PDF p.310 · `low`
+
+$$
+L(t) =
+$$
+
+- **Source transcription:** `L(t) =`
+- **Context:** p(s)2 -V(q(s)) ds 2m Rn |ϕ(q)|2 dq = 1.
+- **Transcription note:** expression appears truncated
+
+### F38. equation-or-identity · PDF p.310 · `high`
+
+$$
+ℏ\partial \psi \partial t= H\psi ,
+$$
+
+- **Source transcription:** `ℏ∂ψ∂t= Hψ,`
+- **Context:** The analogue of Hamilton’s equations of motion (1) is now the time-dependent Schrödinger equation: (5) function that is normalized in the sense that
+- **Transcription note:** clean mathematical typography
+
+### F39. equation-or-identity · PDF p.310 · `high`
+
+$$
+|_{\mathbb{R} n}\varphi (q)|^{2} dq = 1.
+$$
+
+- **Source transcription:** `Rn |ϕ(q)|2 dq = 1.`
+- **Context:** L(t) = 2m ei|k||q| q
+- **Transcription note:** clean mathematical typography
+
+### F40. equation-or-identity · PDF p.310 · `high`
+
+$$
+H = |2Pm|^{2} + V(Q).
+$$
+
+- **Source transcription:** `H = |2Pm|2+ V(Q).`
+- **Context:** classical one. More precisely, One can verify that ψ solves (5) except for some errors that are small when ℏis small. In physics, this fact is an example of the correspondence principle, which
+- **Transcription note:** clean mathematical typography
+
+### F41. equation-or-identity · PDF p.310 · `high`
+
+$$
+ℏ\partial \psi \partial t (t, q) == - H\psi (t, q)2ℏm^{2}\Delta _{q}\psi (t, q) + V(q)\psi (t, q),
+$$
+
+- **Source transcription:** `ℏ∂ψ∂t (t, q) == - Hψ(t, q)2ℏm2Δqψ(t, q) + V(q)ψ(t, q),`
+- **Context:** In other words, we have asserts that classical mechanics can be used to approxtions ϕ). In mathematics (and more precisely in the where
+- **Transcription note:** clean mathematical typography
+
+### F42. equation-or-identity · PDF p.310 · `high`
+
+$$
+\Delta _{q}\psi =_{j = 1} \partial \partial q^{2}\psi _{2}
+$$
+
+- **Source transcription:** `Δqψ =j=1∂∂q2ψ2`
+- **Context:** n \sum ior of Hamilton’s equations of motion in order to is the Laplacian of ψ. The analogue of Poisson’s equa-
+- **Transcription note:** clean mathematical typography
+
+### F43. mathematical-expression · PDF p.310 · `medium`
+
+$$
+ℏ[H(t), A(t)]
+$$
+
+- **Source transcription:** `ℏ[H(t), A(t)]`
+- **Context:** then the Schrödinger equation often has nearly peridt⟨A(t)⟩= (6) odic solutions, whereas if the classical equations have
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F44. equation-or-identity · PDF p.310 · `low`
+
+$$
+t⟨A(t)⟩=
+$$
+
+- **Source transcription:** `t⟨A(t)⟩=`
+- **Context:** d then the Schrödinger equation often has nearly peri- ℏ[H(t), A(t)] (6)
+- **Transcription note:** expression appears truncated
+
+### F45. equation-or-identity · PDF p.310 · `high`
+
+$$
+[A, B] = AB -BA
+$$
+
+- **Source transcription:** `[A, B] = AB -BA`
+- **Context:** for any observable A, where [A, B] = AB -BA is the
+- **Transcription note:** clean mathematical typography
+
+### F46. mathematical-expression · PDF p.310 · `low`
+
+$$
+/ℏ)[A, B]
+$$
+
+- **Source transcription:** `/ℏ)[A, B]`
+- **Context:** (i/ℏ)[A, B] is occasionally referred to as the quantum
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F47. equation-or-identity · PDF p.310 · `high`
+
+$$
+\psi (t, q) = e^{(E/ i ℏ )t} \psi (0, q)
+$$
+
+- **Source transcription:** `ψ(t, q) = e(E/iℏ)tψ(0, q)`
+- **Context:** If the quantum state ψ oscillates in time accordfor illustration, namely that of scattering theory. If the potential function V decays sufficiently quickly at infinreal number E (known as the energy level or eigen-
+- **Transcription note:** clean mathematical typography
+
+### F48. mathematical-expression · PDF p.310 · `high`
+
+$$
+k \in \mathbb{R}^{n}
+$$
+
+- **Source transcription:** `k ∈Rn`
+- **Context:** ity, and k ∈Rnis a nonzero frequency vector, then,
+- **Transcription note:** clean mathematical typography
+
+### F49. equation-or-identity · PDF p.310 · `high`
+
+$$
+E = ℏ^{2}|k|^{2}/2m
+$$
+
+- **Source transcription:** `E = ℏ2|k|2/2m`
+- **Context:** setting the energy level as E = ℏ2|k|2/2m, the time-
+- **Transcription note:** clean mathematical typography
+
+### F50. equation-or-identity · PDF p.310 · `high`
+
+$$
+H\psi = E\psi
+$$
+
+- **Source transcription:** `Hψ = Eψ`
+- **Context:** independent Schrödinger equation Hψ = Eψ admits
+- **Transcription note:** clean mathematical typography
+
+### F51. equation-or-identity · PDF p.310 · `high`
+
+$$
+H\psi (t) = E\psi (t)
+$$
+
+- **Source transcription:** `Hψ(t) = Eψ(t)`
+- **Context:** equation: independent Schrödinger equation Hψ = Eψ admits for all times t (7)
+- **Transcription note:** clean mathematical typography
+
+### F52. mathematical-expression · PDF p.310 · `low`
+
+$$
+|q| \to \infty )
+$$
+
+- **Source transcription:** `|q| →∞)`
+- **Context:** solutions ψ(q) that behave asymptotically (as |q| →∞)
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F53. mathematical-expression · PDF p.310 · `medium`
+
+$$
+|k||q|
+$$
+
+- **Source transcription:** `|k||q|`
+- **Context:** 2m Rn |ϕ(q)|2 dq = 1. q ψ(q) ≈eik·q+ f
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F54. mathematical-expression · PDF p.310 · `high`
+
+$$
+\psi (q) \approx e^{i k \cdot q} + f
+$$
+
+- **Source transcription:** `ψ(q) ≈eik·q+ f`
+- **Context:** ei|k||q| q |q|, k r(n-1)/2
+- **Transcription note:** clean mathematical typography
+
+### F55. mathematical-expression · PDF p.310 · `high`
+
+$$
+|q|, k r^{(n - 1 )/ 2}
+$$
+
+- **Source transcription:** `|q|, kr(n-1)/2`
+- **Context:** q ψ(q) ≈eik·q+ f
+- **Transcription note:** clean mathematical typography
+
+### F56. mathematical-expression · PDF p.310 · `high`
+
+$$
+f : S^{n - 1} \times \mathbb{R}^{n} \to \mathbb{C}
+$$
+
+- **Source transcription:** `f : Sn-1×Rn→C`
+- **Context:** for some canonical function f : Sn-1×Rn→C, which is
+- **Transcription note:** clean mathematical typography
+
+### F57. equation-or-identity · PDF p.310 · `high`
+
+$$
+t⟨q(t)⟩= 1
+$$
+
+- **Source transcription:** `t⟨q(t)⟩= 1`
+- **Context:** 2. Intuitively, this function ψ(t, q) is localized in position near q(t) d and localized in momentum near p(t), and is thus localized near
+- **Transcription note:** clean mathematical typography
+
+### F58. mathematical-expression · PDF p.310 · `medium`
+
+$$
+m⟨p(t)⟩,
+$$
+
+- **Source transcription:** `m⟨p(t)⟩,`
+- **Context:** d and localized in momentum near p(t), and is thus localized near dt⟨p(t)⟩= -⟨∇qV(q)(t)⟩, (q(t), p(t)) in phase space. Such a localized function, exhibiting such
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F59. definition · PDF p.310 · `high`
+
+$$
+t⟨p(t)⟩= -⟨\nabla _{q}V(q)(t)⟩,
+$$
+
+- **Source transcription:** `t⟨p(t)⟩= -⟨∇qV(q)(t)⟩,`
+- **Context:** and localized in momentum near p(t), and is thus localized near m⟨p(t)⟩, (q(t), p(t)) in phase space. Such a localized function, exhibiting such “particle-like” behavior as having a reasonably well-defined position
+- **Transcription note:** clean mathematical typography
+
+### F60. mathematical-expression · PDF p.310 · `medium`
+
+$$
+t \mapsto (q(t), p(t))
+$$
+
+- **Source transcription:** `t ↦(q(t), p(t))`
+- **Context:** classical solution t ↦(q(t), p(t)) to Hamilton’s equa-
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.308-311 · `high`
+
+(Eventually we shall observe the familiar law p(t) = mv(t) , where v(t) = q ′ (t) is the velocity of the particle.) Thus, the state of this system at any given time t is described by the element (q(t), p(t)) of the space R n × R n , which is known as phase space .
+
+### T2. Theory statement · PDF p.308-311 · `high`
+
+Hamilton’s equations of motion are valid for any classical system, but in our specific case of a particle in a “potential well,” they become q ′ (t) = 1 p ′ (t) = -∇ V(q). m p(t), The first equation is asserting that p = mv , while the second equation is basically Newton’s second law of motion.
+
+### T3. Theory statement · PDF p.308-311 · `high`
+
+Setting A = H , we have in particular the conservation-of-energy law : H(q(t), p(t)) = E (4) for all t ∈ R and some quantity E independent of t .
+
+### T4. Theory statement · PDF p.308-311 · `high`
+
+Similarly, while ψ does not have a specific momentum p(t) , it does have an average momentum ⟨ p(t) ⟩ , defined as ⟨ p(t) ⟩= ⟨ Pψ(t), ψ(t) ⟩= ℏ R n ( ∇ q ψ(t, q))ψ(t, q) d q, i where the momentum operator P is defined by Planck’s (1) law Pψ(t, q) = ℏ i ∇ q ψ(t, q).
+
+### T5. Formula / identity · PDF p.308-311 · `medium`
+
+The Schrödinger Equation at time t by the formula ⟨ A(t) ⟩= ⟨ Aψ(t), ψ(t) ⟩ .
+
+### T6. Formula / identity · PDF p.308-311 · `medium`
+
+(The quantity ( i / ℏ )[A, B] is occasionally referred to as the quantum Poisson bracket of A and B .) If the quantum state ψ oscillates in time according to the formula ψ(t, q) = e (E/ i ℏ )t ψ( 0 , q) for some real number E (known as the energy level or eigenvalue ), then one has the time-independent Schrödinger equation : Hψ(t) = Eψ(t) for all times t (7) (compare this with (4)).
+
+### T7. Formula / identity · PDF p.308-311 · `medium`
+
+Also, given any classical solution t ↦ (q(t), p(t)) to Hamilton’s equation of motion, one can construct a corresponding family of approximate solutions ψ(t) to Schrödinger’s equation, for instance by the formula 2 ψ(t, q) = e ( i / ℏ )L(t) e ( i / ℏ )p(t) · (q - q(t)) ϕ(q - q(t)), where t p(s) 2 - V(q(s)) d s L(t) = 2 m is the classical action and ϕ is any slowly varying function that is normalized in the sense that R n | ϕ(q) | 2 d q = 1 .
+
+### T8. Theory statement · PDF p.308-311 · `medium`
+
+In physics, this fact is an example of the correspondence principle , which asserts that classical mechanics can be used to approximate quantum mechanics accurately if Planck’s constant is small and one is working at macroscopic scales (which is what allows us to use slowly varying functions ϕ ).
+
+### T9. Theory statement · PDF p.308-311 · `medium`
+
+In mathematics (and more precisely in the fields of microlocal analysis and semi-classical analysis ), there are a number of formalizations of this principle that allow us to use knowledge about the behavior of Hamilton’s equations of motion in order to analyze the Schrödinger equation.
+
+
+## Mathematical concept inventory
+
+- **Terence Tao — Terence Tao** · PDF p.308
+- **phase space — 相空间** · PDF p.309
+- **energy — 能量** · PDF p.309
+- **Hamilton’s equa- — Hamilton’s equa** · PDF p.309
+- **tions of motion — motion的tions** · PDF p.309
+- **Poisson’s equation of — Poisson’s 方程** · PDF p.309
+- **motion — motion** · PDF p.309
+- **classical observable — 经典 observable** · PDF p.309
+- **Poisson bracket — Poisson bracket** · PDF p.309
+- **conservation-of-energy law — conservation-of-energy law** · PDF p.309
+- **Planck’s constant — Planck’s constant** · PDF p.309
+- **wave function — wave 函数** · PDF p.309
+- **average position — average position** · PDF p.309
+- **position operator — position 算子** · PDF p.309
+- **average momentum — average momentum** · PDF p.309
+- **momentum operator — momentum 算子** · PDF p.309
+- **Planck’s — Planck’s** · PDF p.309
+- **law — law** · PDF p.309
+- **quantum observable — 量子 observable** · PDF p.309
+- **average value — average 值** · PDF p.309
+- **time-dependent Schrödinger equation — time-dependent 薛定谔方程** · PDF p.310
+- **classical action — 经典 action** · PDF p.310
+- **correspondence principle — correspondence 原理** · PDF p.310
+- **microlocal analysis — microlocal 分析** · PDF p.310
+- **semi-classical analy- — semi-classical analy** · PDF p.310
+- **sis — sis** · PDF p.310
+- **Laplacian — Laplacian** · PDF p.310
+- **Heisenberg equation — Heisenberg 方程** · PDF p.310
+- **commutator — commutator** · PDF p.310
+- **Lie bracket — Lie bracket** · PDF p.310
+- **quantum chaos — 量子 chaos** · PDF p.310
+- **quantum ergodicity — 量子 ergodicity** · PDF p.310
+- **quantum — 量子** · PDF p.310
+- **scattering theory — scattering 理论** · PDF p.310
+- **energy level — 能量 level** · PDF p.310
+- **eigen- — eigen** · PDF p.310
+- **value — 值** · PDF p.310
+- **time-independent Schrödinger — time-independent Schrödinger** · PDF p.310
+- **equation — 方程** · PDF p.310
+- **spectral theory — spectral 理论** · PDF p.310
+- **scattering amplitude function — scattering amplitude 函数** · PDF p.310
+- **superposition — superposition** · PDF p.310
+- **linear combination — 线性 combination** · PDF p.310
+- **approximate — approximate** · PDF p.310
+- **scattering transform — scattering transform** · PDF p.311
+- **integrable — integrable** · PDF p.311
+- **systems — 系统** · PDF p.311
+
+## Expanded source cross-references
+
+### R1. Differentiation (I.3 §5.3)
+
+- **Chinese title:** Differentiation
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 309
+> where we keep in mind that p and q are vectors, so that these derivatives are gradients [I.3 §5.3]. Hamilton’s equations of motion are valid for any classical system,
+
+### R2. The Fourier Transform (III.27)
+
+- **Chinese title:** 傅里叶变换
+- **Graph node:** `concept-fourier-transform`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 311
+> be viewed as a nonlinear variant of the fourier transform [III.27]; it is connected to many areas of partial differential equations, such as the theory of integrable
+
+### R3. Hamiltonians (III.35)
+
+- **Chinese title:** 哈密顿量
+- **Graph node:** `concept-hamiltonians`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 309
+> phase space . The energy of this state is described by the hamiltonian function [III.35] H : R n × R n → R on phase space, defined in this case by
+
+### R4. Linear Operators and Their Properties (III.50)
+
+- **Chinese title:** 线性算子及其性质
+- **Graph node:** `concept-linear-operators`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 309
+> generally, given any quantum observable , by which we mean a self-adjoint operator [III.50] A acting on the space L 2 ( R n ) of complex-valued square integrable
+
+### R5. Hermitian and Self-Adjoint Maps (III.50 §3.2)
+
+- **Chinese title:** Hermitian and Self-Adjoint Maps
+- **Graph node:** `section-concept-linear-operators-3-2-hermitian-and-self-adjoint-maps-9c21180`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 309
+> Note that the vector ⟨ p(t) ⟩ is real-valued because all the components of P are self-adjoint [III.50 §3.2]. More generally, given any quantum observable , by which
+
+### R6. Partial Differential Equations (IV.12)
+
+- **Chinese title:** 偏微分方程
+- **Graph node:** `field-partial-differential-equations`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 309
+> equations studied in the field of partial differential equations [IV.12], and has applications to geometry, to spectral and scattering theory, and to integrable
+
+### R7. Einstein, 1905 (IV.13 §1.1)
+
+- **Chinese title:** Einstein, 1905
+- **Graph node:** `section-field-general-relativity-1-1-einstein-1905-f34c6a2`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 311
+> couple this equation to other physical equations such as maxwell’s equations [IV.13 §1.1] of electromagnetism, or replace the domain R n by another space
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

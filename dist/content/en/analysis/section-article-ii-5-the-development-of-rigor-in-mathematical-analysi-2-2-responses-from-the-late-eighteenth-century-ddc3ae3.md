@@ -17,7 +17,12 @@ summary_en: Within “The Development of Rigor in Mathematical Analysis,” this
   examples, and conceptual relationships for “Responses from the Late Eighteenth Century.” It is indexed as part of Analysis
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Encyclopédie
+- Lagrange
+- Théorie des Fonctions Analytiques
+- derived function
+- dérivée
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +46,16 @@ keywords:
 - II.5 §2.2
 - 数学分析严谨性的发展
 - The Development of Rigor in Mathematical Analysis
+- Encyclopédie
+- Lagrange
+- Théorie des Fonctions Analytiques
+- derived function
+- dérivée
 source_synopsis_en: ''
 outline: []
 parent: section-article-ii-5-the-development-of-rigor-in-mathematical-analysi-2-eighteenth-century-approaches-and-critiques-a508ec0
 parent_article: history-rigor-analysis
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: cd3099c1caa10d68846f140b7493159d55b204102b7d518bf9de4f915b964831
@@ -61,6 +71,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-5-the-development-of-rigor-in-mathematical-analysi-2-2-responses-from-the-late-eighteenth-century-ddc3ae3
+definition_count: 0
+theory_statement_count: 1
+formula_count: 5
+concept_marker_count: 5
+expanded_reference_count: 0
+formula_confidence:
+  low: 3
+  high: 2
 ---
 
 # Responses from the Late Eighteenth Century
@@ -94,3 +114,103 @@ Within “The Development of Rigor in Mathematical Analysis,” this section dev
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Responses from the Late Eighteenth Century：complete mathematical theory card
+
+> 中文: **Responses from the Late Eighteenth Century**
+
+## Source and coverage
+
+- **Source location:** II.5 §2.2
+- **Branch:** analysis
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 5
+- **Concept markers:** 5
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.145 · `low`
+
+$$
+x + i = x + pi + qi^{2} + \cdot \cdot \cdot + ti^{k} + \cdot \cdot \cdot
+$$
+
+- **Source transcription:** `x + i =x + pi + qi2+ · · · + tik+ · · ·`
+- **Context:** \int √ obtains its two values from the term√x, and all other powers must be integral. With fractional exponents set
+- **Transcription note:** expression appears truncated
+
+### F2. equation-or-identity · PDF p.145 · `high`
+
+$$
+f(x+i) = f(x)+i^{a}P(x, i),
+$$
+
+- **Source transcription:** `f(x+i) = f(x)+iaP(x, i),`
+- **Context:** obtains its two values from the term√x, and all other powers must be integral. With fractional exponents set with P finite for i = 0. Successive application of this result gave him the expansion
+- **Transcription note:** clean mathematical typography
+
+### F3. definition · PDF p.145 · `high`
+
+$$
+f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot ,
+$$
+
+- **Source transcription:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · · ,`
+- **Context:** with P finite for i = 0. Successive application of this result gave him the expansion where i was a small increment. The number p depends on x, so Lagrange defined a derived function f′(x) =
+- **Transcription note:** clean mathematical typography
+
+### F4. definition · PDF p.145 · `low`
+
+$$
+f^{′}(x) =
+$$
+
+- **Source transcription:** `f′(x) =`
+- **Context:** on x, so Lagrange defined a derived function f′(x) =
+- **Transcription note:** expression appears truncated
+
+### F5. equation-or-identity · PDF p.145 · `low`
+
+$$
+f(x) =
+$$
+
+- **Source transcription:** `f(x) =`
+- **Context:** √ x + i in powers of i. In general, only II. The Origins of Modern Mathematics integer powers will be involved. Terms of the form im/n
+- **Transcription note:** expression appears truncated
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Formula / identity · PDF p.144-145 · `medium`
+
+Similar arguments can be made to relate the higher coefficients to the higher derivatives in the usual Taylor formula.
+
+
+## Mathematical concept inventory
+
+- **Encyclopédie — Encyclopédie** · PDF p.145
+- **Lagrange — Lagrange** · PDF p.145
+- **Théorie des Fonctions Analytiques — Théorie des Fonctions Analytiques** · PDF p.145
+- **derived function — derived 函数** · PDF p.145
+- **dérivée — Dérivée** · PDF p.145
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

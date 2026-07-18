@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-method-experimental-math-2-some-of-the-tools-in-the-toolbox-15284af
 parent_article: method-experimental-math
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: b8e09a087d57d36d6157be09832c01142f4e31c13112434931243169e59cd64b
@@ -60,6 +60,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-method-experimental-math-2-2-neil-sloane-s-database-of-integer-sequences-f4ae900
+definition_count: 0
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # Neil Sloane’s Database of Integer Sequences
@@ -93,3 +102,59 @@ Within “Mathematics: An Experimental Science,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Neil Sloane’s Database of Integer Sequences：complete mathematical theory card
+
+> 中文: **Neil Sloane’s Database of Integer Sequences**
+
+## Source and coverage
+
+- **Source location:** VIII.5 §2.2
+- **Branch:** number-theory
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.1015 · `high`
+
+$$
+n = 1, 2, . . . ,
+$$
+
+- **Source transcription:** `n = 1, 2, . . . ,`
+- **Context:** n = 1, 2, . . . , 10 are 1, 1, 1, 1, 2, 3, 6, 11, 23, 47. The
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Formula / identity · PDF p.1015 · `medium`
+
+Suppose further that you’ve found the answer for n = 1 , 2 , 3 , . . . , 10, say, but you haven’t been able to find any simple formula for the general answer.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

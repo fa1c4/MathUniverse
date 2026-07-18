@@ -17,7 +17,10 @@ summary_en: Within “Set Theory,” this section develops the topic's definitio
   for “Projective Sets and Descriptive Set Theory.” It is indexed as part of Foundations, Logic & Set Theory and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- projec-
+- tive determinacy
+- Woodin cardinals
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +44,14 @@ keywords:
 - IV.22 §9
 - 集合论
 - Set Theory
+- projec-
+- tive determinacy
+- Woodin cardinals
 source_synopsis_en: ''
 outline: []
 parent: field-set-theory
 parent_article: field-set-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 9ea283da28acb6a52b0bf8fae38bda6e1378f9eebe44ed60a85309d6fb2d4344
@@ -63,8 +69,8 @@ relations:
 - target: concept-banach-spaces
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Projective Sets and Descriptive Set Theory to Normed Spaces and Banach Spaces (1
-    aggregated occurrence).
+  note: The source explicitly points from Projective Sets and Descriptive Set Theory to Normed Spaces and Banach Spaces (III.62);
+    1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -72,6 +78,17 @@ relations:
   pdf_pages:
   - 654
   count: 1
+  evidence_en:
+  - metrizable space). These include basic examples such as R n , C , separable banach spaces [III.62], etc., where projective
+    sets arise in a very natural way. For example,
+math_content_version: 0.5.0
+source_catalog_id: section-field-set-theory-9-projective-sets-and-descriptive-set-theory-04c236e
+definition_count: 3
+theory_statement_count: 4
+formula_count: 0
+concept_marker_count: 3
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Projective Sets and Descriptive Set Theory
@@ -106,3 +123,89 @@ Within “Set Theory,” this section develops the topic's definitions, question
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Projective Sets and Descriptive Set Theory：complete mathematical theory card
+
+> 中文: **Projective Sets and Descriptive Set Theory**
+
+## Source and coverage
+
+- **Source location:** IV.22 §9
+- **Branch:** foundations
+- **Definition statements:** 3
+- **Theory statements:** 4
+- **Formulae:** 0
+- **Concept markers:** 3
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.654-655; confidence `medium`
+
+For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+
+### D2. tive determinacy
+
+- **Chinese term:** tive 决定性
+- **Evidence:** PDF p.654-655; confidence `medium`
+
+This axiom is known as projective determinacy (PD).
+
+### D3. Definition 3
+
+- **Chinese term:** Definition 3
+- **Evidence:** PDF p.654-655; confidence `medium`
+
+This is more so in the case of very large cardinals such as the supercompact ones, the reason being that there is as yet no inner model theory available for them, which means that there is not even strong evidence for their consistency.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.654-655 · `high`
+
+For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+
+### T2. Axiom · PDF p.654-655 · `high`
+
+So since the determinacy of all projective sets cannot be proved in ZFC and since it allows for the extension of the theory of Borel and analytic sets to all projective sets in a very elegant and satisfactory way, it constitutes an excellent candidate for a new set-theoretic axiom.
+
+### T3. Axiom · PDF p.654-655 · `high`
+
+This axiom is known as projective determinacy (PD).
+
+### T4. Theory statement · PDF p.654-655 · `medium`
+
+In particular, since every uncountable perfect set has the same cardinality as R , it implies that there is no projective counterexample to CH.
+
+
+## Mathematical concept inventory
+
+- **projec- — projec** · PDF p.655
+- **tive determinacy — tive 决定性** · PDF p.655
+- **Woodin cardinals — Woodin 基数** · PDF p.655
+
+## Expanded source cross-references
+
+### R1. Normed Spaces and Banach Spaces (III.62)
+
+- **Chinese title:** 赋范空间与巴拿赫空间
+- **Graph node:** `concept-banach-spaces`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 654
+> metrizable space). These include basic examples such as R n , C , separable banach spaces [III.62], etc., where projective sets arise in a very natural way. For example,
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

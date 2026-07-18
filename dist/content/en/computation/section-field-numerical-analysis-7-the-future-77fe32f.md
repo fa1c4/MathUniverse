@@ -17,7 +17,9 @@ summary_en: Within “Numerical Analysis,” this section develops the topic's d
   relationships for “The Future.” It is indexed as part of Computation, Algorithms & Numerics and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- adaptive algorithms
+- interval arithmetic
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -41,11 +43,13 @@ keywords:
 - IV.21 §7
 - 数值分析
 - Numerical Analysis
+- adaptive algorithms
+- interval arithmetic
 source_synopsis_en: ''
 outline: []
 parent: field-numerical-analysis
 parent_article: field-numerical-analysis
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1a4478c84ee9bda9bae6f1149160438622c67a2f59342dc1ccecfedaea5c360f
@@ -60,6 +64,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-numerical-analysis-7-the-future-77fe32f
+definition_count: 0
+theory_statement_count: 2
+formula_count: 0
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # The Future
@@ -93,3 +105,53 @@ Within “Numerical Analysis,” this section develops the topic's definitions, 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Future：complete mathematical theory card
+
+> 中文: **The Future**
+
+## Source and coverage
+
+- **Source location:** IV.21 §7
+- **Branch:** computation
+- **Definition statements:** 0
+- **Theory statements:** 2
+- **Formulae:** 0
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.637 · `medium`
+
+Traditionally one might think of a numerical algorithm as a cut-and-dried procedure, a loop of some kind to be executed until a well-defined termination criterion is satisfied.
+
+### T2. Corollary · PDF p.637 · `medium`
+
+This story will have a mathematical corollary.
+
+
+## Mathematical concept inventory
+
+- **adaptive algorithms — adaptive 算法** · PDF p.637
+- **interval arithmetic — interval 算术** · PDF p.637
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

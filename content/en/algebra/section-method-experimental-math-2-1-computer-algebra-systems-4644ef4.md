@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-method-experimental-math-2-some-of-the-tools-in-the-toolbox-15284af
 parent_article: method-experimental-math
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 181414bee21052a3da8a7b2059d8121a86add5999e7657fdbdef030c9ed971ed
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-method-experimental-math-2-1-computer-algebra-systems-4644ef4
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Computer Algebra Systems
@@ -93,3 +101,45 @@ Within “Mathematics: An Experimental Science,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Computer Algebra Systems：complete mathematical theory card
+
+> 中文: **Computer Algebra Systems**
+
+## Source and coverage
+
+- **Source location:** VIII.5 §2.1
+- **Branch:** algebra
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

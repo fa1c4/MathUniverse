@@ -17,7 +17,13 @@ summary_en: Within “Mathematics and Medical Statistics,” this section develo
   and conceptual relationships for “Discussion.” It is indexed as part of Applications & Interdisciplinary Mathematics and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Statistical Models Based on Counting Processes
+- Journal of the Royal Statistical Society
+- Journal of the American
+- Statistical Association
+- Using and Under-
+- standing Medical Statistics
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +47,17 @@ keywords:
 - VII.11 §8
 - 医学统计
 - Mathematics and Medical Statistics
+- Statistical Models Based on Counting Processes
+- Journal of the Royal Statistical Society
+- Journal of the American
+- Statistical Association
+- Using and Under-
+- standing Medical Statistics
 source_synopsis_en: ''
 outline: []
 parent: application-medical-statistics
 parent_article: application-medical-statistics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1632751d85a07c74f1c6a569bbf4b5782129db743ef1713e22e36abecf59de26
@@ -60,6 +72,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-medical-statistics-8-discussion-4289277
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 6
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Discussion
@@ -93,3 +113,53 @@ Within “Mathematics and Medical Statistics,” this section develops the topic
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Discussion：complete mathematical theory card
+
+> 中文: **Discussion**
+
+## Source and coverage
+
+- **Source location:** VII.11 §8
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 6
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.950-951 · `medium`
+
+Theory and general principle in statistics.
+
+
+## Mathematical concept inventory
+
+- **Statistical Models Based on Counting Processes — 计数 Processes上的Statistical 模型 Based** · PDF p.950
+- **Journal of the Royal Statistical Society — Royal Statistical Society的Journal** · PDF p.951
+- **Journal of the American — American的Journal** · PDF p.951
+- **Statistical Association — Statistical Association** · PDF p.951
+- **Using and Under- — 使用与Under** · PDF p.951
+- **standing Medical Statistics — standing Medical 统计** · PDF p.951
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

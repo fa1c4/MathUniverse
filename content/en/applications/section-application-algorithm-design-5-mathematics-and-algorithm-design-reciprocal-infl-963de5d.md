@@ -46,7 +46,7 @@ source_synopsis_en: ''
 outline: []
 parent: application-algorithm-design
 parent_article: application-algorithm-design
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 4eb1050eb0088e3a7f3aca896211a308f7d377280f93dd4372446c92f06b6192
@@ -66,7 +66,7 @@ relations:
   type: cross_reference
   label: book cross-reference
   note: 'The source explicitly points from Mathematics and Algorithm Design: Reciprocal Influences to Distinguishing Prime
-    Numbers from Composite Numbers (1 aggregated occurrence).'
+    Numbers from Composite Numbers (IV.3 §2); 1 occurrence(s) are aggregated.'
   directed: true
   weight: 0.4
   hidden: false
@@ -74,11 +74,14 @@ relations:
   pdf_pages:
   - 898
   count: 1
+  evidence_en:
+  - 'by all numbers up to √ n : see computational number theory [IV.3 §2].) Problems in knot theory [III.44], such as the
+    characterization of unknotted loops, have'
 - target: concept-knot-polynomials
   type: cross_reference
   label: book cross-reference
-  note: 'The source explicitly points from Mathematics and Algorithm Design: Reciprocal Influences to Knot Polynomials (1
-    aggregated occurrence).'
+  note: 'The source explicitly points from Mathematics and Algorithm Design: Reciprocal Influences to Knot Polynomials (III.44);
+    1 occurrence(s) are aggregated.'
   directed: true
   weight: 0.4
   hidden: false
@@ -86,6 +89,17 @@ relations:
   pdf_pages:
   - 898
   count: 1
+  evidence_en:
+  - 'by all numbers up to √ n : see computational number theory [IV.3 §2].) Problems in knot theory [III.44], such as the
+    characterization of unknotted loops, have'
+math_content_version: 0.5.0
+source_catalog_id: section-application-algorithm-design-5-mathematics-and-algorithm-design-reciprocal-infl-963de5d
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 2
+formula_confidence: {}
 ---
 
 # Mathematics and Algorithm Design: Reciprocal Influences
@@ -121,3 +135,60 @@ Within “The Mathematics of Algorithm Design,” this section focuses on comput
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Mathematics and Algorithm Design: Reciprocal Influences：complete mathematical theory card
+
+> 中文: **Mathematics and Algorithm Design: Reciprocal Influences**
+
+## Source and coverage
+
+- **Source location:** VII.5 §5
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Knot Polynomials (III.44)
+
+- **Chinese title:** 结多项式
+- **Graph node:** `concept-knot-polynomials`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 898
+> by all numbers up to √ n : see computational number theory [IV.3 §2].) Problems in knot theory [III.44], such as the characterization of unknotted loops, have
+
+### R2. Distinguishing Prime Numbers from Composite Numbers (IV.3 §2)
+
+- **Chinese title:** Distinguishing Prime Numbers from Composite Numbers
+- **Graph node:** `section-field-computational-number-theory-2-distinguishing-prime-numbers-from-composite-numb-82596da`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 898
+> by all numbers up to √ n : see computational number theory [IV.3 §2].) Problems in knot theory [III.44], such as the characterization of unknotted loops, have
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

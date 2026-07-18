@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-geometric-group-theory-5-new-groups-from-old-511633f
 parent_article: field-geometric-group-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 4ad57039d547f56917ade6a7fb9f48df97675be5983d30f898f5a437d85b602e
@@ -61,6 +61,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-geometric-group-theory-5-3-there-are-uncountably-many-nonisomorphic-finitel-dc92f3d
+definition_count: 0
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # There Are Uncountably Many Nonisomorphic Finitely Generated Groups
@@ -94,3 +103,56 @@ Within “Geometric and Combinatorial Group Theory,” this section develops the
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# There Are Uncountably Many Nonisomorphic Finitely Generated Groups：complete mathematical theory card
+
+> 中文: **There Are Uncountably Many Nonisomorphic Finitely Generated Groups**
+
+## Source and coverage
+
+- **Source location:** IV.10 §5.3
+- **Branch:** algebra
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.461 · `high`
+
+$$
+\mathbb{Z}_{p \in P p}, where P
+$$
+
+- **Source transcription:** `p∈PZp, where P`
+- **Context:** This was proved by B. H. Neumann in 1932. Since there are infinitely many primes, there are uncountably many nonisomorphic groups of the form is an infinite set of primes. We have seen that each of
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

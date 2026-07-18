@@ -17,7 +17,14 @@ summary_en: Within “Variational Methods,” this section develops the topic's 
   relationships for “Further Issues in the Calculus of Variations.” It is indexed as part of Analysis and connected to the
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- first
+- variation
+- second variation
+- tangent plane
+- vector bundle of rank
+- local triviality
+- trivial bundle
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +48,18 @@ keywords:
 - III.94 §4
 - 变分方法
 - Variational Methods
+- first
+- variation
+- second variation
+- tangent plane
+- vector bundle of rank
+- local triviality
+- trivial bundle
 source_synopsis_en: ''
 outline: []
 parent: concept-variational-methods
 parent_article: concept-variational-methods
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: b984f61bb2c356a8cc13cb34e9b00f3b69f72f2525cb674274456bb1f4d80f76
@@ -60,6 +74,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-variational-methods-4-further-issues-in-the-calculus-of-variations-a725922
+definition_count: 0
+theory_statement_count: 1
+formula_count: 7
+concept_marker_count: 7
+expanded_reference_count: 0
+formula_confidence:
+  high: 6
+  medium: 1
 ---
 
 # Further Issues in the Calculus of Variations
@@ -93,3 +117,125 @@ Within “Variational Methods,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Further Issues in the Calculus of Variations：complete mathematical theory card
+
+> 中文: **Further Issues in the Calculus of Variations**
+
+## Source and coverage
+
+- **Source location:** III.94 §4
+- **Branch:** analysis
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 7
+- **Concept markers:** 7
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.335 · `high`
+
+$$
+f = f (t)
+$$
+
+- **Source transcription:** `f = f (t)`
+- **Context:** Many issues remain. For example, if f = f (t) has a
+- **Transcription note:** clean mathematical typography
+
+### F2. inequality · PDF p.335 · `medium`
+
+$$
+(df/dt)(t_{0}) = 0, but also that (d^{2}f/dt^{2})(t_{0}) \ge 0.
+$$
+
+- **Source transcription:** `(df/dt)(t0) = 0, but also that (d2f/dt2)(t0) ⩾0.`
+- **Context:** Many issues remain. For example, if f = f (t) has a local minimum at a point t0, then we know not only The attentive reader will correctly guess that a generalization of this observation, called computing the
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F3. mathematical-expression · PDF p.336 · `high`
+
+$$
+p^{- 1} (x)
+$$
+
+- **Source transcription:** `p-1(x)`
+- **Context:** ous map p : E →X, such that the inverse image p-1(x)
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.336 · `high`
+
+$$
+p : E \to X
+$$
+
+- **Source transcription:** `p : E →X`
+- **Context:** ous map p : E →X, such that the inverse image p-1(x)
+- **Transcription note:** clean mathematical typography
+
+### F5. definition · PDF p.336 · `high`
+
+$$
+\mathbb{R}^{n} \times U
+$$
+
+- **Source transcription:** `Rn×U`
+- **Context:** of U is homeomorphic to Rn×U (this property is called
+- **Transcription note:** clean mathematical typography
+
+### F6. definition · PDF p.336 · `high`
+
+$$
+\mathbb{R}^{n} \times X
+$$
+
+- **Source transcription:** `Rn×X`
+- **Context:** local triviality). The most obvious vector bundle of rank end our discussion here, in the hope that our excessive demands upon the reader’s attention have been this is called the trivial bundle. However, the interest-
+- **Transcription note:** clean mathematical typography
+
+### F7. definition · PDF p.336 · `high`
+
+$$
+p(v, x) = x;
+$$
+
+- **Source transcription:** `p(v, x) = x;`
+- **Context:** local triviality). The most obvious vector bundle of rank end our discussion here, in the hope that our excessive demands upon the reader’s attention have been this is called the trivial bundle. However, the interest-
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.335-336 · `medium`
+
+Many of the objects that mathematicians consider most important have an underlying variational principle of some kind.
+
+
+## Mathematical concept inventory
+
+- **first — first** · PDF p.335
+- **variation — variation** · PDF p.335
+- **second variation — second variation** · PDF p.335
+- **tangent plane — tangent plane** · PDF p.336
+- **vector bundle of rank — rank的vector bundle** · PDF p.336
+- **local triviality — 局部 triviality** · PDF p.336
+- **trivial bundle — trivial bundle** · PDF p.336
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,14 @@ summary_en: 'Within “Mathematics and Economic Reasoning,” this section devel
   and conceptual relationships for “Matters of Trust: Laws and Norms.” It is indexed as part of Applications & Interdisciplinary
   Mathematics and connected to the source hierarchy and every explicit cross-reference detected in the book.'
 intuition: ''
-objects: []
+objects:
+- trust
+- external enforcer
+- social norm
+- reputation
+- be
+- iddir
+- mutually enforced
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +48,18 @@ keywords:
 - VII.8 §6
 - 数学与经济推理
 - Mathematics and Economic Reasoning
+- trust
+- external enforcer
+- social norm
+- reputation
+- be
+- iddir
+- mutually enforced
 source_synopsis_en: ''
 outline: []
 parent: application-economics
 parent_article: application-economics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1e8bc745a0014c600ca64491e2d991a93fa7388c4623aadd0a97de31dd8ab792
@@ -60,6 +74,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-economics-6-matters-of-trust-laws-and-norms-6e6570a
+definition_count: 3
+theory_statement_count: 4
+formula_count: 3
+concept_marker_count: 7
+expanded_reference_count: 0
+formula_confidence:
+  high: 3
 ---
 
 # Matters of Trust: Laws and Norms
@@ -93,3 +116,117 @@ Within “Mathematics and Economic Reasoning,” this section develops the topic
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Matters of Trust: Laws and Norms：complete mathematical theory card
+
+> 中文: **Matters of Trust: Laws and Norms**
+
+## Source and coverage
+
+- **Source location:** VII.8 §6
+- **Branch:** applications
+- **Definition statements:** 3
+- **Theory statements:** 4
+- **Formulae:** 3
+- **Concept markers:** 7
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. reputation
+
+- **Chinese term:** reputation
+- **Evidence:** PDF p.925-926; confidence `medium`
+
+A possible answer is that the government in her country worries about its reputation : a free and inquisitive press in a democracy helps to sober the government into believing that incompetence or malfeasance would mean an end to its rule come the next election.
+
+### D2. trust
+
+- **Chinese term:** trust
+- **Evidence:** PDF p.925-926; confidence `medium`
+
+The millions of households in Becky’s country trust their government (more or less!) to enforce contracts, because they know that government leaders know that not to enforce contracts efficiently would mean being thrown out of office.
+
+### D3. social norm
+
+- **Chinese term:** 社会 norm
+- **Evidence:** PDF p.925-926; confidence `medium`
+
+By a social norm we mean a rule of behavior followed by members of a community.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.926 · `high`
+
+$$
+W(X_{h}).
+$$
+
+- **Source transcription:** `W(Xh).`
+- **Context:** real number), let us say that its well-being is W(Xh).
+- **Transcription note:** clean mathematical typography
+
+### F2. inequality · PDF p.926 · `high`
+
+$$
+W^{′}(X_{h}) >
+$$
+
+- **Source transcription:** `W′(Xh) >`
+- **Context:** We shall assume that W′(Xh) > 0 (that is, more food
+- **Transcription note:** clean mathematical typography
+
+### F3. inequality · PDF p.926 · `high`
+
+$$
+W^{′′} (X_{h}) <
+$$
+
+- **Source transcription:** `W′′(Xh) <`
+- **Context:** leads to greater well-being) and that W′′(Xh) < 0 (the
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.925-926 · `high`
+
+In Becky’s world the rules governing transactions are embodied in the law.
+
+### T2. Theory statement · PDF p.925-926 · `high`
+
+Even when someone in the family goes to the grocery store, the purchases (paid for with cash or by card) involve the law, which provides protection for both parties (the grocer, in case the cash is counterfeit or the card is void; the purchaser, in case the product turns out on inspection to be substandard).
+
+### T3. Theory statement · PDF p.925-926 · `high`
+
+The law is enforced by the coercive power of the state.
+
+### T4. Theory statement · PDF p.925-926 · `high`
+
+Although the law of contracts exists also in Desta’s country, her family cannot depend on it because the nearest courts are far from their village.
+
+
+## Mathematical concept inventory
+
+- **trust — trust** · PDF p.925
+- **external enforcer — external enforcer** · PDF p.925
+- **social norm — 社会 norm** · PDF p.926
+- **reputation — reputation** · PDF p.926
+- **be — be** · PDF p.926
+- **iddir — iddir** · PDF p.926
+- **mutually enforced — mutually enforced** · PDF p.926
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

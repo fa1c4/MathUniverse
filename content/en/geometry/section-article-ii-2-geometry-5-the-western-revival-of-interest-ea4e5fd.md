@@ -17,7 +17,10 @@ summary_en: Within “Geometry,” this section develops the topic's definitions
   for “The Western Revival of Interest.” It is indexed as part of Geometry and connected to the source hierarchy and every
   explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Elements
+- Principia Mathemat-
+- ica
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -41,11 +44,14 @@ keywords:
 - II.2 §5
 - 几何学的发展
 - Geometry
+- Elements
+- Principia Mathemat-
+- ica
 source_synopsis_en: ''
 outline: []
 parent: article-ii-2-geometry
 parent_article: history-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 14169763f065dbe6b0fb7d11470bc2af29be438fb74bc47c1e9a727b26d4e77e
@@ -60,6 +66,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-2-geometry-5-the-western-revival-of-interest-ea4e5fd
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # The Western Revival of Interest
@@ -93,3 +107,50 @@ Within “Geometry,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Western Revival of Interest：complete mathematical theory card
+
+> 中文: **The Western Revival of Interest**
+
+## Source and coverage
+
+- **Source location:** II.2 §5
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 3
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Axiom · PDF p.110-111 · `high`
+
+He was successful with case G, and then turned to case L “which alone obstructs the truth of the [parallel] axiom,” as he put it.
+
+
+## Mathematical concept inventory
+
+- **Elements — Elements** · PDF p.110
+- **Principia Mathemat- — Principia Mathemat** · PDF p.110
+- **ica — ica** · PDF p.110
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

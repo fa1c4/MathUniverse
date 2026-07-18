@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-enumerative-combinatorics-2-methods-b478496
 parent_article: field-enumerative-combinatorics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 7b6d0bb2b6c63f5672d4d149004ce1e7c406964adb7e26439354811d9bbb8f1d
@@ -60,6 +60,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-enumerative-combinatorics-2-1-decomposition-ef658eb
+definition_count: 0
+theory_statement_count: 0
+formula_count: 5
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 4
+  low: 1
 ---
 
 # Decomposition
@@ -93,3 +103,96 @@ Within “Enumerative and Algebraic Combinatorics,” this section develops the 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Decomposition：complete mathematical theory card
+
+> 中文: **Decomposition**
+
+## Source and coverage
+
+- **Source location:** IV.18 §2.1
+- **Branch:** combinatorics
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 5
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.574 · `high`
+
+$$
+(if A \cap B = \varnothing ).
+$$
+
+- **Source transcription:** `(if A ∩B = ∅).`
+- **Context:** (if A ∩B = ∅).
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.574 · `low`
+
+$$
+A \cap B = \varnothing ).
+$$
+
+- **Source transcription:** `A ∩B = ∅).`
+- **Context:** Decomposition |A ∪B| = |A| + |B| |A × B| = |A| · |B|. |AB| = |A||B|.
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F3. equation-or-identity · PDF p.574 · `high`
+
+$$
+|A \cup B| = |A| + |B|
+$$
+
+- **Source transcription:** `|A ∪B| = |A| + |B|`
+- **Context:** Methods Decomposition (if A ∩B = ∅). |A × B| = |A| · |B|.
+- **Transcription note:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.574 · `high`
+
+$$
+|A \times B| = |A| \cdot |B|.
+$$
+
+- **Source transcription:** `|A × B| = |A| · |B|.`
+- **Context:** |A ∪B| = |A| + |B| (if A ∩B = ∅). |AB| = |A||B|. Refinement
+- **Transcription note:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.574 · `high`
+
+$$
+|A^{B}| = |A|^{| B |} .
+$$
+
+- **Source transcription:** `|AB| = |A||B|.`
+- **Context:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement .
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

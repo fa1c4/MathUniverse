@@ -15,7 +15,13 @@ summary_en: Within “Reliable Transmission of Information,” this section deve
   and conceptual relationships for “Channel and Errors.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- channel
+- input
+- 之外
+- put
+- letters
+- alphabet
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +45,17 @@ keywords:
 - VII.6 §2.1
 - 可靠信息传输
 - Reliable Transmission of Information
+- channel
+- input
+- 之外
+- put
+- letters
+- alphabet
 source_synopsis_en: ''
 outline: []
 parent: section-application-information-transmission-2-model-9d83798
 parent_article: application-information-transmission
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 56408e5fe914122cf04664d27cef0a7623dd3e66356c586d6902b55d9ac2443b
@@ -58,6 +70,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-information-transmission-2-1-channel-and-errors-4ad9389
+definition_count: 2
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 6
+expanded_reference_count: 0
+formula_confidence:
+  medium: 1
 ---
 
 # 信道与错误
@@ -91,3 +112,82 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Channel and Errors：完整数学理论卡
+
+> English: **Channel and Errors**
+
+## 来源与覆盖
+
+- **原书位置:** VII.6 §2.1
+- **数学分支:** applications
+- **定义陈述:** 2
+- **理论陈述:** 0
+- **公式:** 1
+- **概念标记:** 6
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. alphabet
+
+- **英文术语:** alphabet
+- **证据位置:** PDF p.902-903; confidence `high`
+
+**中文结构化表述：** 原文将该对象命名为“alphabet”；严格条件见英文陈述。
+
+**原文严谨表述：**
+
+> The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ , is called an alphabet .
+
+### D2. alphabet
+
+- **英文术语:** alphabet
+- **证据位置:** PDF p.902-903; confidence `medium`
+
+**中文结构化表述：** “alphabet”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits .
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.902 · `medium`
+
+$$
+{0, 1}
+$$
+
+- **原始转写:** `{0, 1}`
+- **英文上下文:** bet {0, 1}. Then, if the input bit is 0, say, the corre-
+- **转写说明:** fragment, residual prose, or long multi-line expression
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **channel — channel** · PDF p.902
+- **input — input** · PDF p.902
+- **之外 — out-** · PDF p.902
+- **put — put** · PDF p.902
+- **letters — letters** · PDF p.902
+- **alphabet — alphabet** · PDF p.902
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-method-experimental-math-2-some-of-the-tools-in-the-toolbox-15284af
 parent_article: method-experimental-math
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 39b6cf3ddbae010d3d3ad5eca3811421dd0211cb4a35a1ee85991bb4d581016d
@@ -63,7 +63,8 @@ relations:
 - target: section-concept-waves-solitons-2-1-some-model-equations-12c6156
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Solving Partial Differential Equations to Some Model Equations (1 aggregated occurrence).
+  note: The source explicitly points from Solving Partial Differential Equations to Some Model Equations (III.49 §2.1); 1
+    occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +72,18 @@ relations:
   pdf_pages:
   - 1017
   count: 1
+  evidence_en:
+  - PDE, so in principle the method of characteristics [III.49 §2.1] gives the solution. As those who have tried that method
+    know, it can be fraught with technical
+math_content_version: 0.5.0
+source_catalog_id: section-method-experimental-math-2-5-solving-partial-differential-equations-e07e3f1
+definition_count: 0
+theory_statement_count: 1
+formula_count: 5
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence:
+  high: 5
 ---
 
 # Solving Partial Differential Equations
@@ -105,3 +118,106 @@ Within “Mathematics: An Experimental Science,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Solving Partial Differential Equations：complete mathematical theory card
+
+> 中文: **Solving Partial Differential Equations**
+
+## Source and coverage
+
+- **Source location:** VIII.5 §2.5
+- **Branch:** dynamics-pde
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 5
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.1017 · `high`
+
+$$
+(1 -=\alpha x y(\beta - +\alpha ^{′} \beta y)_{′}y)\partial u(x, y)\partial u(x, y)\partial x
+$$
+
+- **Source transcription:** `(1 -=αx y(β - +α′ βy)′y)∂u(x, y)∂u(x, y)∂x`
+- **Context:** available for solving PDEs. I used the Maple command pdsolve to handle the equation + (γ + (β′+ γ′)y)u(x, y) ∂y
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.1017 · `high`
+
+$$
+\partial y + (\gamma + (\beta ^{′}+ \gamma ^{′})y)u(x, y)
+$$
+
+- **Source transcription:** `∂y+ (γ + (β′+ γ′)y)u(x, y)`
+- **Context:** ∂x = y(β + β′y)∂u(x, y) with u(0, y) = 1. pdsolve found that (1 -αx)-γ/α
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.1017 · `high`
+
+$$
+u(0, y) = 1.
+$$
+
+- **Source transcription:** `u(0, y) = 1.`
+- **Context:** with u(0, y) = 1. pdsolve found that
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.1017 · `high`
+
+$$
+(1 -\alpha x)^{- \gamma /\alpha}
+$$
+
+- **Source transcription:** `(1 -αx)-γ/α`
+- **Context:** ∂y with u(0, y) = 1. pdsolve found that u(x, y)= (1 + (β′/β)y(1 -(1 -αx)-β/α))1+γ′/β′
+- **Transcription note:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.1017 · `high`
+
+$$
+u(x, y)=(1 + (\beta ^{′}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma ′ /\beta ′}
+$$
+
+- **Source transcription:** `u(x, y)=(1 + (β′/β)y(1 -(1 -αx)-β/α))1+γ′/β′`
+- **Context:** with u(0, y) = 1. pdsolve found that (1 -αx)-γ/α is the solution, and that enabled me to find explicit formulas for certain combinatorial quantities, with much
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.1016-1017 · `medium`
+
+It was a first-order linear PDE, so in principle the method of characteristics [III.49 §2.1] gives the solution.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Some Model Equations (III.49 §2.1)
+
+- **Chinese title:** Some Model Equations
+- **Graph node:** `section-concept-waves-solitons-2-1-some-model-equations-12c6156`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 1017
+> PDE, so in principle the method of characteristics [III.49 §2.1] gives the solution. As those who have tried that method know, it can be fraught with technical
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

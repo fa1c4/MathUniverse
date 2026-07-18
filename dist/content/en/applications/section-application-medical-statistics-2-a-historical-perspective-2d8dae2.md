@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: application-medical-statistics
 parent_article: application-medical-statistics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d54b0f9713aa3b87d16bcd05614e126809d2a2902d62120955a3271bf2b51408
@@ -63,7 +63,8 @@ relations:
 - target: concept-probability-distributions
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from A Historical Perspective to Probability Distributions (1 aggregated occurrence).
+  note: The source explicitly points from A Historical Perspective to Probability Distributions (III.71); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +72,17 @@ relations:
   pdf_pages:
   - 945
   count: 1
+  evidence_en:
+  - century. This group introduced the use of families of probability distributions [III.71] to describe populations, as well
+    as concepts of correlation and regression
+math_content_version: 0.5.0
+source_catalog_id: section-application-medical-statistics-2-a-historical-perspective-2d8dae2
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # A Historical Perspective
@@ -105,3 +117,52 @@ Within “Mathematics and Medical Statistics,” this section develops the topic
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# A Historical Perspective：complete mathematical theory card
+
+> 中文: **A Historical Perspective**
+
+## Source and coverage
+
+- **Source location:** VII.11 §2
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Probability Distributions (III.71)
+
+- **Chinese title:** 概率分布
+- **Graph node:** `concept-probability-distributions`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 945
+> century. This group introduced the use of families of probability distributions [III.71] to describe populations, as well as concepts of correlation and regression
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

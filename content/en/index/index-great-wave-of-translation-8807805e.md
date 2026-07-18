@@ -1,0 +1,92 @@
+---
+id: index-great-wave-of-translation-8807805e
+lang: en
+name: great wave of translation
+name_other: translation的great wave
+name_cn: translation的great wave
+name_en: great wave of translation
+kind: index_term
+kind_label: Printed index term
+branch: dynamics-pde
+branch_name: Differential Equations & Dynamics
+summary: 'Printed index entry from The Princeton Companion to Mathematics; source pages: 234-35.'
+summary_cn: 原书印刷索引词；页码：234-35。
+summary_en: 'Printed source-index term; pages: 234-35.'
+intuition: ''
+objects: []
+key_ideas: []
+questions: []
+section: Index · 234-35
+book_page: 234
+book_page_end: 235
+pdf_page: 257
+pdf_page_end: 258
+author: null
+level: 1
+value: 1.25
+color: '#fb923c'
+keywords:
+- translation的great wave
+- great wave of translation
+- 234-35
+source_synopsis_en: 'Printed index entry from The Princeton Companion to Mathematics; source pages: 234-35.'
+outline: []
+parent: null
+parent_article: null
+content_status: printed-index-expanded
+translation_quality: mixed-draft
+source_kind: printed-index
+source_sha256: null
+source_character_count: null
+content_path: en/index/index-great-wave-of-translation-8807805e.md
+index_pages:
+- 234
+- 235
+index_context_count: 0
+relations:
+- target: section-concept-lie-theory-3-classification-818eab2
+  type: indexed_at
+  label: indexed at
+  note: The printed index term “great wave of translation” points to Classification (III.48 §3).
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 257
+  count: 1
+- target: section-concept-waves-solitons-1-john-scott-russell-and-the-great-wave-of-transla-9b33cf1
+  type: indexed_at
+  label: indexed at
+  note: The printed index term “great wave of translation” points to John Scott Russell and the Great Wave of Translation
+    (III.49 §1).
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 258
+  count: 1
+---
+
+# great wave of translation
+
+> 中文: **translation的great wave**
+
+## Index location
+
+- **Printed pages:** 234-35
+- **Provisional branch:** dynamics-pde
+
+## Source contexts
+
+No stable sentence match was found; the printed page references are retained.
+
+## Linked knowledge cards
+
+- **Classification** (III.48 §3) → `section-concept-lie-theory-3-classification-818eab2` · PDF p.257
+- **John Scott Russell and the Great Wave of Translation** (III.49 §1) → `section-concept-waves-solitons-1-john-scott-russell-and-the-great-wave-of-transla-9b33cf1` · PDF p.258
+
+## Note
+
+This node comes from the printed source index. The index contains mathematical concepts, named results, people, books, and typographic variants, so the layer is optional and hidden by default.

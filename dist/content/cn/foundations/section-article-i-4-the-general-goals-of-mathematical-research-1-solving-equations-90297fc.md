@@ -15,7 +15,12 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
   examples, and conceptual relationships for “Solving Equations.” It is indexed as part of Foundations, Logic & Set Theory
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- 做
+- direct
+- inverse
+- 存在性
+- 唯一性
 key_ideas: []
 questions:
 - 哪些命题能够被证明？
@@ -39,11 +44,16 @@ keywords:
 - I.4 §1
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
+- 做
+- direct
+- inverse
+- 存在性
+- 唯一性
 source_synopsis_en: ''
 outline: []
 parent: article-i-4-the-general-goals-of-mathematical-research
 parent_article: overview-research-goals
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1baa59a674350b3b1da14c5ca5cfbfdf4aefe7f8b4267308bc601319b2cfadab
@@ -69,7 +79,7 @@ relations:
 - target: section-core-axiom-2-2-functions-2e3888a
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“求解方程”中显式指向“函数”（聚合 1 次）。
+  note: 原书从“求解方程”显式引用“Functions（I.2 §2.2）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -77,6 +87,9 @@ relations:
   pdf_pages:
   - 71
   count: 1
+  evidence_en:
+  - To use more abstract language, suppose that f is a function [I.2 §2.2] and that we are faced with a statement of the form
+    f(x) = y . The direct question is to
 - target: overview-language-grammar
   type: cross_reference
   label: 书内交叉引用
@@ -88,6 +101,29 @@ relations:
   pdf_pages:
   - 71
   count: 1
+- target: core-axiom
+  type: cross_reference
+  label: 原书交叉引用
+  note: 原书从“求解方程”显式引用“公理（I.2）”，聚合 1 次。
+  directed: true
+  weight: 0.4
+  hidden: false
+  layer: book-crossref
+  pdf_pages:
+  - 71
+  count: 1
+  evidence_en:
+  - are closely related to questions about the invertibility of the function f , which were discussed in [I.2]. Because x
+    and y can be very much more general objects than
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-4-the-general-goals-of-mathematical-research-1-solving-equations-90297fc
+definition_count: 2
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 5
+expanded_reference_count: 2
+formula_confidence:
+  high: 1
 ---
 
 # 求解方程
@@ -123,3 +159,96 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Solving Equations：完整数学理论卡
+
+> English: **Solving Equations**
+
+## 来源与覆盖
+
+- **原书位置:** I.4 §1
+- **数学分支:** foundations
+- **定义陈述:** 2
+- **理论陈述:** 0
+- **公式:** 1
+- **概念标记:** 5
+- **显式引用:** 2
+
+## 严谨定义与定义性陈述
+
+### D1. Definition 1
+
+- **英文术语:** Definition 1
+- **证据位置:** PDF p.71; confidence `medium`
+
+**中文结构化表述：** “”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> If we want to talk more formally, then we say that we have been examining the equation x 2 = 9, and have discovered that there are two solutions.
+
+### D2. 唯一性
+
+- **英文术语:** uniqueness
+- **证据位置:** PDF p.71; confidence `medium`
+
+**中文结构化表述：** “唯一性”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> The first two concerns are known as the existence and the uniqueness of solutions.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.71 · `high`
+
+$$
+f(x) = y
+$$
+
+- **原始转写:** `f(x) = y`
+- **英文上下文:** solving the equation f(x) = y. Not surprisingly, ques-
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **做 — do** · PDF p.71
+- **direct — direct** · PDF p.71
+- **inverse — inverse** · PDF p.71
+- **存在性 — existence** · PDF p.71
+- **唯一性 — uniqueness** · PDF p.71
+
+## 展开的原书交叉引用
+
+### R1. 公理 (I.2)
+
+- **对应英文:** The Language and Grammar of Mathematics
+- **图谱节点:** `core-axiom`
+- **出现次数:** 1
+- **证据 PDF 页:** 71
+> 原文在 PDF 第 71 页显式引用“公理（I.2）”。
+
+### R2. Functions (I.2 §2.2)
+
+- **对应英文:** Functions
+- **图谱节点:** `section-core-axiom-2-2-functions-2e3888a`
+- **出现次数:** 1
+- **证据 PDF 页:** 71
+> 原文在 PDF 第 71 页显式引用“Functions（I.2 §2.2）”。
+
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

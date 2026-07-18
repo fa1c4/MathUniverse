@@ -15,7 +15,9 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Branching Processes.” It is indexed as part of Mathematical Physics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- survival 概率
+- follows
 key_ideas: []
 questions:
 - 物理规律对应什么数学结构？
@@ -39,11 +41,13 @@ keywords:
 - IV.25 §2
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- survival 概率
+- follows
 source_synopsis_en: ''
 outline: []
 parent: field-critical-phenomena
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 9dc60efcee25beafc77902bcc1050182081d3f35845c1ce9e671d6028687220b
@@ -58,6 +62,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-2-branching-processes-7211a94
+definition_count: 2
+theory_statement_count: 0
+formula_count: 3
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
+  low: 2
 ---
 
 # 分枝过程
@@ -91,3 +105,98 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Branching Processes：完整数学理论卡
+
+> English: **Branching Processes**
+
+## 来源与覆盖
+
+- **原书位置:** IV.25 §2
+- **数学分支:** math-physics
+- **定义陈述:** 2
+- **理论陈述:** 0
+- **公式:** 3
+- **概念标记:** 2
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. follows
+
+- **英文术语:** follows
+- **证据位置:** PDF p.681; confidence `high`
+
+**中文结构化表述：** “follows”按英文陈述中的等式、集合或公理条件定义。
+
+**原文严谨表述：**
+
+> The simplest branching process is defined as follows.
+
+### D2. Definition 2
+
+- **英文术语:** Definition 2
+- **证据位置:** PDF p.681; confidence `medium`
+
+**中文结构化表述：** “”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> If p = 0, then no offspring are born, and the family tree always consists of the original organism only.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. probability · PDF p.681 · `high`
+
+$$
+p^{10} (1 -p)^{12} .
+$$
+
+- **原始转写:** `p10(1 -p)12.`
+- **英文上下文:** Branches of Mathematics Figure 1 A possible family tree, denote the survival probability, that is, the probability that the branching process survives forever when
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.681 · `low`
+
+$$
+\theta (0) =
+$$
+
+- **原始转写:** `θ(0) =`
+- **英文上下文:** between the two extremes θ(0) = 0 and θ(1) = 1?
+- **转写说明:** expression appears truncated
+
+### F3. equation-or-identity · PDF p.681 · `low`
+
+$$
+\theta (1) =
+$$
+
+- **原始转写:** `θ(1) =`
+- **英文上下文:** between the two extremes θ(0) = 0 and θ(1) = 1?
+- **转写说明:** expression appears truncated
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **survival 概率 — survival probability** · PDF p.681
+- **follows — follows** · PDF p.681
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

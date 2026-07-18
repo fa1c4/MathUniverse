@@ -43,7 +43,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-article-i-4-the-general-goals-of-mathematical-research-3-generalizing-fc38d3e
 parent_article: overview-research-goals
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 76ede5e0a7c17fe5df37d9e077bac8834e4627480f9c42020b0c14873ef08a50
@@ -61,7 +61,7 @@ relations:
 - target: section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“高维与多变量”中显式指向“偏微分方程”（聚合 1 次）。
+  note: 原书从“高维与多变量”显式引用“偏微分方程（I.3 §5.4）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -69,6 +69,17 @@ relations:
   pdf_pages:
   - 81
   count: 1
+  evidence_en:
+  - ilarly, we have seen that partial differential equations [I.3 §5.4], which can be thought of as differential equations
+    involving several variables, are typically
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-4-the-general-goals-of-mathematical-research-3-5-higher-dimensions-and-several-variables-4acf6be
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # 高维与多变量
@@ -102,3 +113,52 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Higher Dimensions and Several Variables：完整数学理论卡
+
+> English: **Higher Dimensions and Several Variables**
+
+## 来源与覆盖
+
+- **原书位置:** I.4 §3.5
+- **数学分支:** foundations
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 0
+- **显式引用:** 1
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+未检测到独立的斜体定义标记。
+
+## 展开的原书交叉引用
+
+### R1. 偏微分方程 (I.3 §5.4)
+
+- **对应英文:** Partial Differential Equations
+- **图谱节点:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
+- **出现次数:** 1
+- **证据 PDF 页:** 81
+> 原文在 PDF 第 81 页显式引用“偏微分方程（I.3 §5.4）”。
+
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

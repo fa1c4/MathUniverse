@@ -17,7 +17,10 @@ summary_en: Within “From Numbers to Number Systems,” this section develops t
   conceptual relationships for “Giving Equal Status to All Numbers.” It is indexed as part of Foundations, Logic & Set Theory
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- De Thiende
+- Arithmetic
+- immensely
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +44,14 @@ keywords:
 - II.1 §5
 - 从数到数系
 - From Numbers to Number Systems
+- De Thiende
+- Arithmetic
+- immensely
 source_synopsis_en: ''
 outline: []
 parent: article-ii-1-from-numbers-to-number-systems
 parent_article: history-number-systems
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 24ccc0d83aadc91fab81ac3ea9b15ed246d51481583d96f9f5d846d20b51f093
@@ -63,7 +69,7 @@ relations:
 - target: field-set-theory
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Giving Equal Status to All Numbers to Set Theory (1 aggregated occurrence).
+  note: The source explicitly points from Giving Equal Status to All Numbers to Set Theory (IV.22); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +77,16 @@ relations:
   pdf_pages:
   - 103
   count: 1
+  evidence_en:
+  - nal complexity we still do not fully understand (see set theory [IV.22]).
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-1-from-numbers-to-number-systems-5-giving-equal-status-to-all-numbers-ec6fab4
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 3
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Giving Equal Status to All Numbers
@@ -105,3 +121,54 @@ Within “From Numbers to Number Systems,” this section develops the topic's d
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Giving Equal Status to All Numbers：complete mathematical theory card
+
+> 中文: **Giving Equal Status to All Numbers**
+
+## Source and coverage
+
+- **Source location:** II.1 §5
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 3
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **De Thiende — De Thiende** · PDF p.103
+- **Arithmetic — 算术** · PDF p.103
+- **immensely — immensely** · PDF p.103
+
+## Expanded source cross-references
+
+### R1. Set Theory (IV.22)
+
+- **Chinese title:** 集合论
+- **Graph node:** `field-set-theory`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 103
+> nal complexity we still do not fully understand (see set theory [IV.22]).
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

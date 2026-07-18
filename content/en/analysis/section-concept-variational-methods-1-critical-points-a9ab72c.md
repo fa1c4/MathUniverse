@@ -17,7 +17,8 @@ summary_en: Within “Variational Methods,” this section develops the topic's 
   relationships for “Critical Points.” It is indexed as part of Analysis and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- functional
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +42,12 @@ keywords:
 - III.94 §1
 - 变分方法
 - Variational Methods
+- functional
 source_synopsis_en: ''
 outline: []
 parent: concept-variational-methods
 parent_article: concept-variational-methods
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 4698cbfa5fee8b1e6d18d89da6ee49ae6d28aa6398c72839b86bfe3512b8602f
@@ -60,6 +62,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-variational-methods-1-critical-points-a9ab72c
+definition_count: 0
+theory_statement_count: 0
+formula_count: 3
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence:
+  high: 3
 ---
 
 # Critical Points
@@ -93,3 +104,76 @@ Within “Variational Methods,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Critical Points：complete mathematical theory card
+
+> 中文: **Critical Points**
+
+## Source and coverage
+
+- **Source location:** III.94 §1
+- **Branch:** analysis
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 3
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.333 · `high`
+
+$$
+(df/dt)(t_{0}) = 0.
+$$
+
+- **Source transcription:** `(df/dt)(t0) = 0.`
+- **Context:** III. Mathematical Concepts has a local minimum (or maximum) at a point t0, then The calculus of variations vastly extends this insight. The basic object to be considered is a functional F,
+- **Transcription note:** clean mathematical typography
+
+### F2. inequality · PDF p.333 · `high`
+
+$$
+F(u_{0}) \le F(u)
+$$
+
+- **Source transcription:** `F(u0) ⩽F(u)`
+- **Context:** If u0 is a minimizer of F (that is, F(u0) ⩽F(u) for
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.333 · `high`
+
+$$
+f = f(t)
+$$
+
+- **Source transcription:** `f = f(t)`
+- **Context:** year calculus, where we learn that if f = f(t) is a
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **functional — functional** · PDF p.333
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

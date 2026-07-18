@@ -17,7 +17,11 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Universality.” It is indexed as part of Mathematical Physics and connected to
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- spread-out model
+- bond percolation
+- site percolation
+- same
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +45,15 @@ keywords:
 - IV.25 §4.3
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- spread-out model
+- bond percolation
+- site percolation
+- same
 source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-4-percolation-6a94afc
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d492f0946df9c54d9306cf35a679d54b543c196866295b82517acad4d3917a4f
@@ -60,6 +68,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-4-3-universality-cda01f7
+definition_count: 1
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 4
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # Universality
@@ -93,3 +110,65 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Universality：complete mathematical theory card
+
+> 中文: **Universality**
+
+## Source and coverage
+
+- **Source location:** IV.25 §4.3
+- **Branch:** math-physics
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 4
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.686-687; confidence `medium`
+
+The connected cluster of a vertex x consists of the vertex x itself together with those occupied vertices that can be reached by a path that starts at x , travels along edges in the graph, and visits only occupied vertices.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.687 · `high`
+
+$$
+d > 6
+$$
+
+- **Source transcription:** `d > 6`
+- **Context:** understanding of universality remains an elusive goal. 4.4 Using a method known as the lace expansion, it has been proved that the critical exponents exist, with
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **spread-out model — spread-out 模型** · PDF p.687
+- **bond percolation — bond 渗流** · PDF p.687
+- **site percolation — site 渗流** · PDF p.687
+- **same — 相同** · PDF p.687
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

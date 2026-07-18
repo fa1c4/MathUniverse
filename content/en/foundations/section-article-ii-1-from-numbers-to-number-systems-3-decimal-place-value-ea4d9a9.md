@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: article-ii-1-from-numbers-to-number-systems
 parent_article: history-number-systems
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 45f8b49101669d20e84167d4a8f7d88078c489350211e376a1eeae432c0c343b
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-1-from-numbers-to-number-systems-3-decimal-place-value-ea4d9a9
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Decimal Place Value
@@ -93,3 +101,48 @@ Within “From Numbers to Number Systems,” this section develops the topic's d
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Decimal Place Value：complete mathematical theory card
+
+> 中文: **Decimal Place Value**
+
+## Source and coverage
+
+- **Source location:** II.1 §3
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.102 · `medium`
+
+This, of course, is what we still do; the symbols themselves have changed, but not the principle.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

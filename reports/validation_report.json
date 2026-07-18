@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "nodes_per_language": 1036,
-  "relations_per_language": 4251,
+  "nodes_per_language": 3309,
+  "relations_per_language": 10893,
   "runtime_graphs": {
     "cn": [
-      1036,
-      4251
+      3309,
+      10893
     ],
     "en": [
-      1036,
-      4251
+      3309,
+      10893
     ]
   },
   "coverage": {
@@ -31,31 +31,34 @@
     "application": 14,
     "problem": 4,
     "paradox": 1,
+    "index_term": 2273,
     "conjecture": 2,
     "root": 1
   },
   "branch_counts": {
-    "algebra": 99,
-    "analysis": 92,
-    "applications": 172,
-    "combinatorics": 48,
-    "computation": 72,
-    "dynamics-pde": 60,
-    "foundations": 137,
-    "geometry": 100,
-    "math-physics": 89,
-    "number-theory": 97,
-    "probability": 21,
-    "root": 1,
-    "topology": 48
+    "algebra": 287,
+    "analysis": 289,
+    "applications": 403,
+    "combinatorics": 140,
+    "computation": 242,
+    "dynamics-pde": 224,
+    "foundations": 628,
+    "geometry": 304,
+    "math-physics": 237,
+    "number-theory": 323,
+    "probability": 56,
+    "topology": 175,
+    "root": 1
   },
   "translation_quality": {
-    "curated": 1036
+    "curated": 1249,
+    "mixed-draft": 1816,
+    "glossary": 244
   },
-  "relation_type_count": 52,
+  "relation_type_count": 53,
   "relation_types": {
-    "belongs_to": 1994,
-    "cross_reference": 5364,
+    "belongs_to": 2388,
+    "cross_reference": 5434,
     "duality": 4,
     "explains": 100,
     "studied_by": 2,
@@ -96,6 +99,7 @@
     "used_in_proof": 4,
     "dual_view": 2,
     "contrast": 2,
+    "indexed_at": 12820,
     "generates_flow": 2,
     "generated_by": 2,
     "connected_to": 2,
@@ -109,9 +113,10 @@
   },
   "relation_layers": {
     "curated": 711,
-    "book-crossref": 2682,
+    "book-crossref": 2717,
     "source-structure": 809,
-    "source-alignment": 49
+    "source-alignment": 49,
+    "source-index": 6607
   },
   "warnings": [],
   "errors": []

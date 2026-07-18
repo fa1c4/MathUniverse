@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: concept-duality
 parent_article: concept-duality
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 8835545479067fb61a1357c65230a7e12b06710dc4a62b009b02c12d019e67af
@@ -71,8 +71,8 @@ relations:
 - target: section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Homology and Cohomology to Homology Groups and the Cohomology Ring (1 aggregated
-    occurrence).
+  note: The source explicitly points from Homology and Cohomology to Homology Groups and the Cohomology Ring (IV.6 §4); 1
+    occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -80,10 +80,14 @@ relations:
   pdf_pages:
   - 212
   count: 1
+  evidence_en:
+  - M and M ′ . This number turns out to depend only on the homology classes [IV.6 §4] of M and M ′ . Thus, it defines a map
+    from H i (X) × H n - i (X) to Z , where we
 - target: section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Homology and Cohomology to Manifolds and Differential Geometry (1 aggregated occurrence).
+  note: The source explicitly points from Homology and Cohomology to Manifolds and Differential Geometry (I.3 §6.9); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -91,6 +95,16 @@ relations:
   pdf_pages:
   - 212
   count: 1
+  evidence_en:
+  - Let X be a compact n -dimensional manifold [I.3 §6.9]. If M and M ′ are an i -dimensional submanifold and
+math_content_version: 0.5.0
+source_catalog_id: section-concept-duality-7-homology-and-cohomology-004bfd3
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 2
+formula_confidence: {}
 ---
 
 # Homology and Cohomology
@@ -126,3 +140,60 @@ Within “Duality,” this section develops the topic's definitions, questions, 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Homology and Cohomology：complete mathematical theory card
+
+> 中文: **同调与上同调**
+
+## Source and coverage
+
+- **Source location:** III.19 §7
+- **Branch:** algebra
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Manifolds and Differential Geometry (I.3 §6.9)
+
+- **Chinese title:** Manifolds and Differential Geometry
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 212
+> Let X be a compact n -dimensional manifold [I.3 §6.9]. If M and M ′ are an i -dimensional submanifold and
+
+### R2. Homology Groups and the Cohomology Ring (IV.6 §4)
+
+- **Chinese title:** Homology Groups and the Cohomology Ring
+- **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 212
+> M and M ′ . This number turns out to depend only on the homology classes [IV.6 §4] of M and M ′ . Thus, it defines a map from H i (X) × H n - i (X) to Z , where we
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

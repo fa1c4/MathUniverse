@@ -17,7 +17,13 @@ summary_en: Within “Mathematics and Chemistry,” this section develops the to
   relationships for “Process.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Belousov-Zhabotinski
+- reaction
+- nonlinear
+- chemical dynamics
+- membrane transport
+- cellular automata
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +47,17 @@ keywords:
 - VII.1 §3
 - 数学与化学
 - Mathematics and Chemistry
+- Belousov-Zhabotinski
+- reaction
+- nonlinear
+- chemical dynamics
+- membrane transport
+- cellular automata
 source_synopsis_en: ''
 outline: []
 parent: application-chemistry
 parent_article: application-chemistry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 42017893fc4696f45839e060716bdaa5c501068a962ea2255fabd808820027ca
@@ -60,6 +72,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-chemistry-3-process-7caf71d
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 6
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Process
@@ -93,3 +113,50 @@ Within “Mathematics and Chemistry,” this section develops the topic's defini
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Process：complete mathematical theory card
+
+> 中文: **Process**
+
+## Source and coverage
+
+- **Source location:** VII.1 §3
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 6
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **Belousov-Zhabotinski — Belousov-Zhabotinski** · PDF p.859
+- **reaction — reaction** · PDF p.859
+- **nonlinear — 非线性** · PDF p.859
+- **chemical dynamics — 化学动力系统** · PDF p.859
+- **membrane transport — membrane transport** · PDF p.859
+- **cellular automata — cellular automata** · PDF p.859
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

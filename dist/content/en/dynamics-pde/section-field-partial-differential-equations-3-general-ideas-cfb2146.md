@@ -17,7 +17,9 @@ summary_en: Within “Partial Differential Equations,” this section develops t
   conceptual relationships for “General Ideas.” It is indexed as part of Differential Equations & Dynamics and connected to
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- fundamen-
+- tal solution
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -41,11 +43,13 @@ keywords:
 - IV.12 §3
 - 偏微分方程
 - Partial Differential Equations
+- fundamen-
+- tal solution
 source_synopsis_en: ''
 outline: []
 parent: field-partial-differential-equations
 parent_article: field-partial-differential-equations
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 87d103e3a8936771eae530a13fd70e8dfd676f3358d11602e70f8dd440f016ca
@@ -60,6 +64,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-partial-differential-equations-3-general-ideas-cfb2146
+definition_count: 0
+theory_statement_count: 0
+formula_count: 8
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 7
+  low: 1
 ---
 
 # General Ideas
@@ -93,3 +107,127 @@ Within “Partial Differential Equations,” this section develops the topic's d
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# General Ideas：complete mathematical theory card
+
+> 中文: **General Ideas**
+
+## Source and coverage
+
+- **Source location:** IV.12 §3
+- **Branch:** dynamics-pde
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 8
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.496 · `high`
+
+$$
+-\partial _{t} + \Delta
+$$
+
+- **Source transcription:** `-∂t + Δ`
+- **Context:** tal solution of the heat operator -∂t + Δ. This func-
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.496 · `low`
+
+$$
+E_{d}(t, x) =
+$$
+
+- **Source transcription:** `Ed(t, x) =`
+- **Context:** and when t > 0 it is given by the formula Ed(t, x) =
+- **Transcription note:** expression appears truncated
+
+### F3. mathematical-expression · PDF p.496 · `high`
+
+$$
+-|x|^{2}/4t
+$$
+
+- **Source transcription:** `-|x|2/4t`
+- **Context:** (4πt)-d/2e-|x|2/4t. Observe that Ed satisfies the equa-
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.496 · `high`
+
+$$
+(4\pi t)^{- d/ 2}
+$$
+
+- **Source transcription:** `(4πt)-d/2`
+- **Context:** (4πt)-d/2e-|x|2/4t. Observe that Ed satisfies the equa-
+- **Transcription note:** clean mathematical typography
+
+### F5. inequality · PDF p.496 · `high`
+
+$$
+(-\partial _{t} + \Delta )E = 0 in both regions t < 0 and t > 0,
+$$
+
+- **Source transcription:** `(-∂t + Δ)E = 0 in both regions t < 0 and t > 0,`
+- **Context:** (4πt)-d/2e-|x|2/4t. Observe that Ed satisfies the equacial equation. However, this rather widespread viewpoint has its own serious drawbacks. Even though spebut it has a singularity at t = 0, which prevents it from
+- **Transcription note:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.496 · `high`
+
+$$
+\mathbb{R}^{1 + d}
+$$
+
+- **Source transcription:** `R1+d`
+- **Context:** satisfying the equation in the whole of R1+d. In fact, we
+- **Transcription note:** clean mathematical typography
+
+### F7. mathematical-expression · PDF p.496 · `high`
+
+$$
+\phi ^{10} \in C^{\infty}
+$$
+
+- **Source transcription:** `10φ ∈C∞`
+- **Context:** can check that for any function10φ ∈C∞
+- **Transcription note:** clean mathematical typography
+
+### F8. equation-or-identity · PDF p.496 · `high`
+
+$$
+E_{\mathbb{R} d + 1 d}(t, x)(\partial _{t}\phi (t, x) + \Delta \phi (t, x)) dt dx = \phi (0, 0).
+$$
+
+- **Source transcription:** `Rd+1 Ed(t, x)(∂tφ(t, x) + Δφ(t, x)) dt dx = φ(0, 0).`
+- **Context:** important equations, or at least large classes of them. Lack of space does not allow me to do anything more than enumerate them below.9 3.1
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **fundamen- — fundamen** · PDF p.496
+- **tal solution — tal 解** · PDF p.496
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

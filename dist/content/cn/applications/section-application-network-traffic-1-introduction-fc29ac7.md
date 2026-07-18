@@ -15,7 +15,10 @@ summary_en: Within “The Mathematics of Traffic in Networks,” this section in
   for “Introduction.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- decentralized
+- 矩阵
+- link-route incidence
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +42,14 @@ keywords:
 - VII.4 §1
 - 网络流量数学
 - The Mathematics of Traffic in Networks
+- decentralized
+- 矩阵
+- link-route incidence
 source_synopsis_en: ''
 outline: []
 parent: application-network-traffic
 parent_article: application-network-traffic
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d2a5af2168ae1f4170c1d19cd3104bd14c682f4dbadba8ca7a7d09d382c231bf
@@ -61,7 +67,7 @@ relations:
 - target: concept-graphs
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“引言”中显式指向“图”（聚合 1 次）。
+  note: 原书从“引言”显式引用“图（III.34）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -69,10 +75,13 @@ relations:
   pdf_pages:
   - 886
   count: 1
+  evidence_en:
+  - several distinct aspects of the system. We shall see that the language of graph theory [III.34] and matrices [I.3 §4.2]
+    is needed to capture the pattern of connec-
 - target: section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“引言”中显式指向“线性映射与矩阵”（聚合 1 次）。
+  note: 原书从“引言”显式引用“Linear Maps and Matrices（I.3 §4.2）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -80,6 +89,19 @@ relations:
   pdf_pages:
   - 886
   count: 1
+  evidence_en:
+  - the language of graph theory [III.34] and matrices [I.3 §4.2] is needed to capture the pattern of connections within the
+    network. Calculus is needed to describe
+math_content_version: 0.5.0
+source_catalog_id: section-application-network-traffic-1-introduction-fc29ac7
+definition_count: 0
+theory_statement_count: 0
+formula_count: 2
+concept_marker_count: 3
+expanded_reference_count: 2
+formula_confidence:
+  low: 1
+  high: 1
 ---
 
 # 引言
@@ -115,3 +137,83 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：完整数学理论卡
+
+> English: **Introduction**
+
+## 来源与覆盖
+
+- **原书位置:** VII.4 §1
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 2
+- **概念标记:** 3
+- **显式引用:** 2
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. definition · PDF p.886 · `low`
+
+$$
+A_{jr} =
+$$
+
+- **原始转写:** `Ajr =`
+- **英文上下文:** defined as follows. Set Ajr = 1 if link j lies on route
+- **转写说明:** expression appears truncated
+
+### F2. definition · PDF p.886 · `high`
+
+$$
+A = (A_{jr} , j \in J, r \in R)
+$$
+
+- **原始转写:** `A = (Ajr , j ∈J, r ∈R)`
+- **英文上下文:** to perform well. r, and set Ajr = 0 otherwise. This defines a matrix Network Structure matrix. Each column of the matrix corresponds to one
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **decentralized — decentralized** · PDF p.886
+- **矩阵 — matrix** · PDF p.886
+- **link-route incidence — link-route incidence** · PDF p.886
+
+## 展开的原书交叉引用
+
+### R1. Linear Maps and Matrices (I.3 §4.2)
+
+- **对应英文:** Linear Maps and Matrices
+- **图谱节点:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
+- **出现次数:** 1
+- **证据 PDF 页:** 886
+> 原文在 PDF 第 886 页显式引用“Linear Maps and Matrices（I.3 §4.2）”。
+
+### R2. 图 (III.34)
+
+- **对应英文:** Graphs
+- **图谱节点:** `concept-graphs`
+- **出现次数:** 1
+- **证据 PDF 页:** 886
+> 原文在 PDF 第 886 页显式引用“图（III.34）”。
+
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

@@ -15,7 +15,15 @@ summary_en: Within “Geometric and Combinatorial Group Theory,” this section 
   and conceptual relationships for “The Word Problem and Geodesics.” It is indexed as part of Algebra and connected to the
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- closed geodesic
+- null-homotopic
+- if Dehn 函数
+- 基本群
+- grows 在 least 作为 fast 作为
+- any 黎曼 metric中的then
+- 存在 will be
+- infinitely 许多 closed geodesics 该是 null-homotopic
 key_ideas: []
 questions:
 - 对象具有怎样的结构？
@@ -39,11 +47,19 @@ keywords:
 - IV.10 §9.2
 - 几何与组合群论
 - Geometric and Combinatorial Group Theory
+- closed geodesic
+- null-homotopic
+- if Dehn 函数
+- 基本群
+- grows 在 least 作为 fast 作为
+- any 黎曼 metric中的then
+- 存在 will be
+- infinitely 许多 closed geodesics 该是 null-homotopic
 source_synopsis_en: ''
 outline: []
 parent: section-field-geometric-group-theory-9-the-geometry-of-the-word-problem-de6c046
 parent_article: field-geometric-group-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: problem
 source_sha256: f92cab96fdd98e005851a3a8928a2a5b3dacf53417264c1ccb71a7534762ad1a
@@ -58,6 +74,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-geometric-group-theory-9-2-the-word-problem-and-geodesics-e2ce3b6
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 8
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 字问题与测地线
@@ -91,3 +115,52 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# The Word Problem and Geodesics：完整数学理论卡
+
+> English: **The Word Problem and Geodesics**
+
+## 来源与覆盖
+
+- **原书位置:** IV.10 §9.2
+- **数学分支:** algebra
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 8
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **closed geodesic — closed geodesic** · PDF p.469
+- **null-homotopic — null-homotopic** · PDF p.469
+- **if Dehn 函数 — if the Dehn function** · PDF p.469
+- **基本群 — of the fundamental group** · PDF p.469
+- **grows 在 least 作为 fast 作为 — grows at least as fast as** · PDF p.469
+- **any 黎曼 metric中的then — then in any Riemannian metric on** · PDF p.469
+- **存在 will be — there will be** · PDF p.469
+- **infinitely 许多 closed geodesics 该是 null-homotopic — infinitely many closed geodesics that are null-homotopic** · PDF p.469
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

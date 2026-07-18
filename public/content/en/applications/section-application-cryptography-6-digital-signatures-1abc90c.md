@@ -17,7 +17,9 @@ summary_en: Within “Mathematics and Cryptography,” this section develops the
   conceptual relationships for “Digital Signatures.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- digital signature
+- Digital Signature Standard
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +43,13 @@ keywords:
 - VII.7 §6
 - 数学与密码学
 - Mathematics and Cryptography
+- digital signature
+- Digital Signature Standard
 source_synopsis_en: ''
 outline: []
 parent: application-cryptography
 parent_article: application-cryptography
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: a8766f53973f63099557ad64340bcfea31344b3b81a704e4eed9399289ee8509
@@ -60,6 +64,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-cryptography-6-digital-signatures-1abc90c
+definition_count: 2
+theory_statement_count: 1
+formula_count: 2
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 2
 ---
 
 # Digital Signatures
@@ -93,3 +106,83 @@ Within “Mathematics and Cryptography,” this section develops the topic's def
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Digital Signatures：complete mathematical theory card
+
+> 中文: **Digital Signatures**
+
+## Source and coverage
+
+- **Source location:** VII.7 §6
+- **Branch:** applications
+- **Definition statements:** 2
+- **Theory statements:** 1
+- **Formulae:** 2
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.916-917; confidence `medium`
+
+However, the hash function should ideally also be collision free , which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.916-917; confidence `medium`
+
+Such hash functions need to be carefully designed, but there are some recognized standard hash functions (two of which are called MD5 and SHA-1).
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.916 · `high`
+
+$$
+Z = Y^{e}
+$$
+
+- **Source transcription:** `Z = Ye`
+- **Context:** public. Next, compute Z = Yemod N, which can be
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.916 · `high`
+
+$$
+Y^{e} \equiv X
+$$
+
+- **Source transcription:** `Ye≡X`
+- **Context:** erty that Ye≡X mod N. That is, you must know how
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.916-917 · `medium`
+
+In other words, it proves that the message was written by the attested author and that it has not been modified.
+
+
+## Mathematical concept inventory
+
+- **digital signature — digital signature** · PDF p.916
+- **Digital Signature Standard — Digital Signature 标准** · PDF p.917
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,20 @@ summary_en: Within “Mathematics and Art,” this section develops the topic's 
   relationships for “Constructivism.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Mathematicall Praeface
+- Head No. 2
+- constructivism
+- Realistic Manifesto
+- 'Circle: Inter-'
+- national Survey of Constructive Art
+- Circle
+- Realistic Man-
+- ifesto
+- Allure de la Fonction Elliptique
+- Intersection of Two Hyperbolic Parabo-
+- loids
+- Stringed Figure No. 1
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +54,24 @@ keywords:
 - VII.14 §6
 - 数学与艺术
 - Mathematics and Art
+- Mathematicall Praeface
+- Head No. 2
+- constructivism
+- Realistic Manifesto
+- 'Circle: Inter-'
+- national Survey of Constructive Art
+- Circle
+- Realistic Man-
+- ifesto
+- Allure de la Fonction Elliptique
+- Intersection of Two Hyperbolic Parabo-
+- loids
+- Stringed Figure No. 1
 source_synopsis_en: ''
 outline: []
 parent: application-art
 parent_article: application-art
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ad8ae62943fdc72fe17d48953ee58dfef5e4f320cd3b13734e8e7b62dc00340e
@@ -60,6 +86,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-art-6-constructivism-dacdba0
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 13
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Constructivism
@@ -93,3 +127,60 @@ Within “Mathematics and Art,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Constructivism：complete mathematical theory card
+
+> 中文: **Constructivism**
+
+## Source and coverage
+
+- **Source location:** VII.14 §6
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 13
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.971-973 · `medium`
+
+“The stereometrical method in which [the right-hand cube] is executed shows elementarily the constructive principle of a sculptural space expression.” These artists studied mathematical models in museums and catalogues.
+
+
+## Mathematical concept inventory
+
+- **Mathematicall Praeface — Mathematicall Praeface** · PDF p.971
+- **Head No. 2 — Head No. 2** · PDF p.971
+- **constructivism — 构成主义** · PDF p.971
+- **Realistic Manifesto — Realistic Manifesto** · PDF p.971
+- **Circle: Inter- — 圆：Inter** · PDF p.971
+- **national Survey of Constructive Art — Constructive Art的national Survey** · PDF p.971
+- **Circle — 圆** · PDF p.971
+- **Realistic Man- — Realistic Man** · PDF p.971
+- **ifesto — ifesto** · PDF p.971
+- **Allure de la Fonction Elliptique — Allure de la Fonction Elliptique** · PDF p.972
+- **Intersection of Two Hyperbolic Parabo- — 两个Hyperbolic Parabo的交** · PDF p.972
+- **loids — loids** · PDF p.972
+- **Stringed Figure No. 1 — Stringed Figure No. 1** · PDF p.973
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

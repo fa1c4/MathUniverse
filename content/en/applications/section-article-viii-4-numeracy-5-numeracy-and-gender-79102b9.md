@@ -17,7 +17,8 @@ summary_en: Within “Numeracy,” this section develops the topic's definitions
   for “Numeracy and Gender.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Enki and the World Order
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +42,12 @@ keywords:
 - VIII.4 §5
 - 数感与计算素养
 - Numeracy
+- Enki and the World Order
 source_synopsis_en: ''
 outline: []
 parent: article-viii-4-numeracy
 parent_article: method-numeracy
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 75a02e7c950d578a5cb0e7bdb6c766f21e13b3f5321180d14e5c1b242900c810
@@ -60,6 +62,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-viii-4-numeracy-5-numeracy-and-gender-79102b9
+definition_count: 0
+theory_statement_count: 3
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Numeracy and Gender
@@ -93,3 +103,56 @@ Within “Numeracy,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Numeracy and Gender：complete mathematical theory card
+
+> 中文: **Numeracy and Gender**
+
+## Source and coverage
+
+- **Source location:** VIII.4 §5
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 3
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.1011-1012 · `high`
+
+This was not merely a literary trope: law codes promulgated by real-life Babylonian kings often began with prologues claiming that they would uphold fairness in commercial measuring, weighing, and counting, and included provisions for punishing metrological fraud.
+
+### T2. Formula / identity · PDF p.1011-1012 · `medium`
+
+Further, the personal seals of fourteenth-century b.c.e. royal land surveyors were often dedicated to Nin-sumun, the divine mother of the legendary hero Gilgamesh: for them the numerate goddess who bestows numerate justice was no school story but at the very heart of their professional self-identity.
+
+### T3. Theory statement · PDF p.1011-1012 · `medium`
+
+Yet: Every garment knitted to fit a particular body depends on the principle of ratio.
+
+
+## Mathematical concept inventory
+
+- **Enki and the World Order — Enki与世界 Order** · PDF p.1011
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

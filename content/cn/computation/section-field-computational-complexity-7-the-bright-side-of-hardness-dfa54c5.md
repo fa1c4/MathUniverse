@@ -15,7 +15,13 @@ summary_en: Within “Computational Complexity,” this section develops the top
   relationships for “The Bright Side of Hardness.” It is indexed as part of Computation, Algorithms & Numerics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- one-way 函数
+- If
+- 会 it follow 该
+- one-way 函数 exist?
+- 伪随机性
+- 密码学
 key_ideas: []
 questions:
 - 问题是否可计算？
@@ -39,11 +45,17 @@ keywords:
 - IV.20 §7
 - 计算复杂性
 - Computational Complexity
+- one-way 函数
+- If
+- 会 it follow 该
+- one-way 函数 exist?
+- 伪随机性
+- 密码学
 source_synopsis_en: ''
 outline: []
 parent: field-computational-complexity
 parent_article: field-computational-complexity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1ede7fabaef2e2470545308aaa0eab9a21970a20906b835a9055526f3f74f647
@@ -58,6 +70,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-computational-complexity-7-the-bright-side-of-hardness-dfa54c5
+definition_count: 0
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 6
+expanded_reference_count: 0
+formula_confidence:
+  high: 3
+  medium: 1
 ---
 
 # 困难性的积极一面
@@ -91,3 +113,91 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# The Bright Side of Hardness：完整数学理论卡
+
+> English: **The Bright Side of Hardness**
+
+## 来源与覆盖
+
+- **原书位置:** IV.20 §7
+- **数学分支:** computation
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 4
+- **概念标记:** 6
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.623 · `high`
+
+$$
+y = f(x)
+$$
+
+- **原始转写:** `y = f(x)`
+- **英文上下文:** is, for at least half the strings x, if you input y = f(x)
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.623 · `high`
+
+$$
+f (x^{′}) = y.
+$$
+
+- **原始转写:** `f (x′) = y.`
+- **英文上下文:** is, for at least half the strings x, if you input y = f(x) into M, then the output will not be a string x′such that Do one-way functions exist? It is easy to see that if P = NP then the answer is no. The converse is an
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.623 · `high`
+
+$$
+P = NP
+$$
+
+- **原始转写:** `P = NP`
+- **英文上下文:** P = NP then the answer is no. The converse is an
+- **转写说明:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.623 · `medium`
+
+$$
+P \ne NP
+$$
+
+- **原始转写:** `P ≠NP`
+- **英文上下文:** important open problem: If P ≠NP, does it follow that
+- **转写说明:** fragment, residual prose, or long multi-line expression
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **one-way 函数 — one-way function** · PDF p.623
+- **If — If** · PDF p.623
+- **会 it follow 该 — does it follow that** · PDF p.623
+- **one-way 函数 exist? — one-way functions exist?** · PDF p.623
+- **伪随机性 — pseudorandomness** · PDF p.623
+- **密码学 — cryptography** · PDF p.623
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

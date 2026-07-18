@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: application-medical-statistics
 parent_article: application-medical-statistics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 2305b2c0623ae078b4a48d5a4b369ab1f6a3b3136dac7fcf6ff44c46e8f5373c
@@ -63,7 +63,7 @@ relations:
 - target: concept-fourier-transform
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to Fourier Transform (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to The Fourier Transform (III.27); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +71,17 @@ relations:
   pdf_pages:
   - 944
   count: 1
+  evidence_en:
+  - tial equations in pharmacokinetics and models for epidemics in populations; and fourier analysis [III.27] of biological
+    signals. Here we are concerned with med-
+math_content_version: 0.5.0
+source_catalog_id: section-application-medical-statistics-1-introduction-6ee5c5d
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Introduction
@@ -105,3 +116,58 @@ Within “Mathematics and Medical Statistics,” this section introduces the set
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：complete mathematical theory card
+
+> 中文: **Introduction**
+
+## Source and coverage
+
+- **Source location:** VII.11 §1
+- **Branch:** applications
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.944; confidence `medium`
+
+Here we are concerned with medical statistics, by which we mean collecting data about individuals and using it to draw conclusions about the development and treatment of disease.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. The Fourier Transform (III.27)
+
+- **Chinese title:** 傅里叶变换
+- **Graph node:** `concept-fourier-transform`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 944
+> tial equations in pharmacokinetics and models for epidemics in populations; and fourier analysis [III.27] of biological signals. Here we are concerned with med-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

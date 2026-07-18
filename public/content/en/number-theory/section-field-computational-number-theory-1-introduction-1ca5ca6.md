@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: field-computational-number-theory
 parent_article: field-computational-number-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1089ed40710de64484396392ea7f9f1e08404dbf9e31497a5b013682a231482b
@@ -63,7 +63,7 @@ relations:
 - target: application-wavelet-applications
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to Wavelets and Applications (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to Wavelets and Applications (VII.3); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +71,13 @@ relations:
   pdf_pages:
   - 372
   count: 1
+  evidence_en:
+  - 'rithms that compute quickly: examples range from the wavelets [VII.3] that allow CAT scans, to the numerical extrapolation
+    of extremely complex systems in order to'
 - target: section-application-algorithm-design-6-web-search-and-eigenvectors-c730121
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to Web Search and Eigenvectors (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to Web Search and Eigenvectors (VII.5 §6); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,6 +85,17 @@ relations:
   pdf_pages:
   - 372
   count: 1
+  evidence_en:
+  - engines (see the mathematics of algorithm design [VII.5 §6]). In pure mathematics we also compute, and many
+math_content_version: 0.5.0
+source_catalog_id: section-field-computational-number-theory-1-introduction-1ca5ca6
+definition_count: 1
+theory_statement_count: 3
+formula_count: 3
+concept_marker_count: 0
+expanded_reference_count: 2
+formula_confidence:
+  high: 3
 ---
 
 # Introduction
@@ -117,3 +131,108 @@ Within “Computational Number Theory,” this section introduces the setting, m
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：complete mathematical theory card
+
+> 中文: **Introduction**
+
+## Source and coverage
+
+- **Source location:** IV.3 §1
+- **Branch:** number-theory
+- **Definition statements:** 1
+- **Theory statements:** 3
+- **Formulae:** 3
+- **Concept markers:** 0
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.371-372; confidence `medium`
+
+Further, the dignity of the science itself seems to require that every possible means be explored for the solution of a problem so elegant and so celebrated.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.372 · `high`
+
+$$
+n > 1,
+$$
+
+- **Source transcription:** `n > 1,`
+- **Context:** The problem is simple to state. Given an integer n > 1,
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.372 · `high`
+
+$$
+= 15 \times 17 + 14.
+$$
+
+- **Source transcription:** `= 15 × 17 + 14.`
+- **Context:** which case we would discover that 269 = 15 × 17 + 14.
+- **Transcription note:** clean mathematical typography
+
+### F3. inequality · PDF p.372 · `high`
+
+$$
+d \le \sqrt{}n
+$$
+
+- **Source transcription:** `d ⩽√n`
+- **Context:** d ⩽√n, one can give up on the trial dividing once one
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.371-372 · `high`
+
+It is said that gauss [VI.26], who was an excellent computationalist, needed only to work out a concrete example or two to discover, and then prove, the underlying theorem.
+
+### T2. Conjecture · PDF p.371-372 · `high`
+
+In this article we will briefly present a few examples of the computational spirit: in analytic number theory (the distribution of primes and the Riemann hypothesis); in Diophantine equations (Fermat’s last theorem and the ABC conjecture); and in elementary number theory (primality and factorization).
+
+### T3. Conjecture · PDF p.371-372 · `high`
+
+A secondary theme that we shall explore is the strong and constructive interplay between computation, heuristic reasoning, and conjecture.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Wavelets and Applications (VII.3)
+
+- **Chinese title:** 小波及其应用
+- **Graph node:** `application-wavelet-applications`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 372
+> rithms that compute quickly: examples range from the wavelets [VII.3] that allow CAT scans, to the numerical extrapolation of extremely complex systems in order to
+
+### R2. Web Search and Eigenvectors (VII.5 §6)
+
+- **Chinese title:** Web Search and Eigenvectors
+- **Graph node:** `section-application-algorithm-design-6-web-search-and-eigenvectors-c730121`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 372
+> engines (see the mathematics of algorithm design [VII.5 §6]). In pure mathematics we also compute, and many
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

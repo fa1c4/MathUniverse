@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: field-algebraic-numbers
 parent_article: field-algebraic-numbers
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 246a50d873b22abd1b7a69f4c5bf04fd4457fa52bfbf4881ca51fd5b1b54a1c6
@@ -61,6 +61,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-algebraic-numbers-18-on-the-size-s-of-the-absolute-values-of-all-conj-1bf7f63
+definition_count: 0
+theory_statement_count: 0
+formula_count: 2
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 2
 ---
 
 # On the Size(s) of the Absolute Values of All Conjugates of an Algebraic Integer
@@ -94,3 +103,66 @@ Within “Algebraic Numbers,” this section develops the topic's definitions, q
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# On the Size(s) of the Absolute Values of All Conjugates of an Algebraic Integer：complete mathematical theory card
+
+> 中文: **On the Size(s) of the Absolute Values of All Conjugates of an Algebraic Integer**
+
+## Source and coverage
+
+- **Source location:** IV.1 §18
+- **Branch:** number-theory
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 2
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.353 · `high`
+
+$$
+a_{j}(Θ_{1}, Θ_{2}, . . . , Θ_{n})
+$$
+
+- **Source transcription:** `aj(Θ1, Θ2, . . . , Θn)`
+- **Context:** ordinary integers aj(Θ1, Θ2, . . . , Θn), where the num-
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.354 · `high`
+
+$$
+Θ^{a} = Θ^{b}
+$$
+
+- **Source transcription:** `Θa= Θb`
+- **Context:** of the form Θa= Θbfor different a and b. But this can
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

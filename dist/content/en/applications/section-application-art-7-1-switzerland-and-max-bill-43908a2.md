@@ -17,7 +17,8 @@ summary_en: Within “Mathematics and Art,” this section develops the topic's 
   relationships for “Switzerland and Max Bill.” It is indexed as part of Applications & Interdisciplinary Mathematics and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Eindeloze Kronkel
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +42,12 @@ keywords:
 - VII.14 §7.1
 - 数学与艺术
 - Mathematics and Art
+- Eindeloze Kronkel
 source_synopsis_en: ''
 outline: []
 parent: section-application-art-7-other-countries-other-times-other-artists-6305bd1
 parent_article: application-art
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: da550a18504d268fbb5478d3ab69cba13efad3c1d30c0b831533ddad01fb8495
@@ -63,7 +65,7 @@ relations:
 - target: section-field-differential-topology-2-3-dimension-2-ecb69d5
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Switzerland and Max Bill to Dimension 2 (1 aggregated occurrence).
+  note: The source explicitly points from Switzerland and Max Bill to Dimension 2 (IV.7 §2.3); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +73,17 @@ relations:
   pdf_pages:
   - 973
   count: 1
+  evidence_en:
+  - for a sculpture to hang in a stairwell, independently invented his own möbius strip [IV.7 §2.3], by dangling a long narrow
+    rectangle of flexible material and then
+math_content_version: 0.5.0
+source_catalog_id: section-application-art-7-1-switzerland-and-max-bill-43908a2
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Switzerland and Max Bill
@@ -105,3 +118,52 @@ Within “Mathematics and Art,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Switzerland and Max Bill：complete mathematical theory card
+
+> 中文: **Switzerland and Max Bill**
+
+## Source and coverage
+
+- **Source location:** VII.14 §7.1
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **Eindeloze Kronkel — Eindeloze Kronkel** · PDF p.973
+
+## Expanded source cross-references
+
+### R1. Dimension 2 (IV.7 §2.3)
+
+- **Chinese title:** Dimension 2
+- **Graph node:** `section-field-differential-topology-2-3-dimension-2-ecb69d5`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 973
+> for a sculpture to hang in a stairwell, independently invented his own möbius strip [IV.7 §2.3], by dangling a long narrow rectangle of flexible material and then
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: concept-waves-solitons
 parent_article: concept-waves-solitons
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d323c130c5dfd547e8fcf3059119c8fe4c251d380ee57d5b5d5309673a8258ae
@@ -60,6 +60,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-waves-solitons-2-the-korteweg-de-vries-equation-a8a4f71
+definition_count: 0
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # The Korteweg-de Vries Equation
@@ -93,3 +102,56 @@ Within “Linear and Nonlinear Waves and Solitons,” this section develops the 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Korteweg-de Vries Equation：complete mathematical theory card
+
+> 中文: **The Korteweg-de Vries Equation**
+
+## Source and coverage
+
+- **Source location:** III.49 §2
+- **Branch:** dynamics-pde
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.258 · `high`
+
+$$
+u_{t} + uu_{x} + \delta ^{2}u_{xxx} = 0.
+$$
+
+- **Source transcription:** `ut + uux + δ2uxxx = 0.`
+- **Context:** action—something that would evoke amazement when The Korteweg-de Vries Equation Some Model Equations utt -c2uxx = 0.
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

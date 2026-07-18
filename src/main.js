@@ -2,6 +2,7 @@ import ForceGraph3D from '3d-force-graph';
 import { forceCollide } from 'd3-force-3d';
 import * as THREE from 'three';
 import SpriteText from 'three-spritetext';
+import katex from 'katex';
 import './styles.css';
 
 const I18N = {
@@ -25,7 +26,7 @@ const I18N = {
       <section><h3>数据来源</h3><p>知识卡由双语 Markdown 生成，以《The Princeton Companion to Mathematics》的文章结构和交叉引用为骨架，并叠加人工整理的数学关系。</p></section>
       <section><h3>继续扩展</h3><p>编辑 <code>content/cn</code> 与 <code>content/en</code> 中的 Markdown，然后执行 <code>python tools/build_graph.py</code> 和 <code>npm run build</code>。</p></section>`,
     visibleStats: '{nodes} 个可见节点 · {links} 条关系', noMatches: '没有找到匹配节点。',
-    kindFields: '数学总图与分支', kindConcepts: '核心概念与对象', kindResults: '定理、猜想与问题', kindContext: '总览、历史与方法', kindApplications: '应用领域', kindSourceSections: '原书编号章节',
+    kindFields: '数学总图与分支', kindConcepts: '核心概念与对象', kindResults: '定理、猜想与问题', kindContext: '总览、历史与方法', kindApplications: '应用领域', kindSourceSections: '原书编号章节', kindIndexTerms: '原书印刷索引',
     relStructure: '结构与归属', relLearning: '先修与构建', relTheory: '数学联系', relSource: '原书交叉引用', relApplications: '应用联系',
     legendTitle: '关系颜色', legendPrereq: '先修', legendStudy: '研究 / 使用', legendBridge: '对偶 / 桥梁', legendResult: '定理涉及', legendSource: '原书引用',
     overview: '概览', intuition: '直觉与阅读方式', keyIdeas: '关键思想', coreQuestions: '核心问题', objects: '研究对象', outline: '原文章节结构', sourceSynopsis: '英文来源概要',
@@ -37,7 +38,7 @@ const I18N = {
     fixedToast: '已固定“{name}”的位置；在节点上单击右键可释放。', releasedToast: '已释放“{name}”，它会重新参与布局。', exportedToast: '知识图谱 JSON 已导出。',
     branchFallback: '数学总图', otherCount: '另有 {count} 个', relationIncoming: '入', relationOutgoing: '出',
     nodesLabel: '个', linksLabel: '条', sourceData: '结构化知识卡', noPrereq: '当前未标注直接先修。', noDownstream: '当前没有以它为直接先修的节点。',
-    directPrereq: '直接先修', downstream: '以它为先修的知识', status: '状态',
+    directPrereq: '直接先修', downstream: '以它为先修的知识', status: '状态', definitionsCount: '定义陈述', theoryCount: '理论陈述', formulaCount: '公式', referenceCount: '展开引用',
     fullEntry: '完整知识卡', evidence: '书内关系证据', evidencePages: '证据所在 PDF 页', switchLanguage: 'EN',
   },
   en: {
@@ -60,7 +61,7 @@ const I18N = {
       <section><h3>Data source</h3><p>The atlas is generated from bilingual Markdown. It uses the article structure and cross-references of <i>The Princeton Companion to Mathematics</i>, together with curated mathematical links.</p></section>
       <section><h3>Extend it</h3><p>Edit Markdown under <code>content/en</code> and <code>content/cn</code>, then run <code>python tools/build_graph.py</code> and <code>npm run build</code>.</p></section>`,
     visibleStats: '{nodes} visible nodes · {links} relations', noMatches: 'No matching nodes found.',
-    kindFields: 'Root map and branches', kindConcepts: 'Core concepts and objects', kindResults: 'Theorems, conjectures, and problems', kindContext: 'Overview, history, and methods', kindApplications: 'Application areas', kindSourceSections: 'Numbered source sections',
+    kindFields: 'Root map and branches', kindConcepts: 'Core concepts and objects', kindResults: 'Theorems, conjectures, and problems', kindContext: 'Overview, history, and methods', kindApplications: 'Application areas', kindSourceSections: 'Numbered source sections', kindIndexTerms: 'Printed source index',
     relStructure: 'Structure and membership', relLearning: 'Prerequisites and construction', relTheory: 'Mathematical connections', relSource: 'Book cross-references', relApplications: 'Application links',
     legendTitle: 'Relation colors', legendPrereq: 'Prerequisite', legendStudy: 'Study / use', legendBridge: 'Duality / bridge', legendResult: 'Result about', legendSource: 'Book reference',
     overview: 'Overview', intuition: 'Intuition and reading lens', keyIdeas: 'Key ideas', coreQuestions: 'Core questions', objects: 'Objects', outline: 'Source article outline', sourceSynopsis: 'Source synopsis',
@@ -72,7 +73,7 @@ const I18N = {
     fixedToast: 'Pinned “{name}”. Right-click the node to release it.', releasedToast: 'Released “{name}”; it will rejoin the layout.', exportedToast: 'Knowledge graph JSON exported.',
     branchFallback: 'Mathematics root map', otherCount: '{count} more', relationIncoming: 'in', relationOutgoing: 'out',
     nodesLabel: 'nodes', linksLabel: 'links', sourceData: 'Structured knowledge card', noPrereq: 'No direct prerequisite is currently marked.', noDownstream: 'No node currently uses this as a direct prerequisite.',
-    directPrereq: 'Direct prerequisites', downstream: 'Knowledge that builds on it', status: 'Status',
+    directPrereq: 'Direct prerequisites', downstream: 'Knowledge that builds on it', status: 'Status', definitionsCount: 'Definitions', theoryCount: 'Theory statements', formulaCount: 'Formulae', referenceCount: 'Expanded references',
     fullEntry: 'Full knowledge card', evidence: 'Evidence from the book', evidencePages: 'Evidence PDF pages', switchLanguage: '中文',
   },
 };
@@ -142,6 +143,7 @@ const KIND_GROUPS = {
   context: { label: t('kindContext'), kinds: new Set(['overview', 'history', 'method']) },
   applications: { label: t('kindApplications'), kinds: new Set(['application']) },
   sourceSections: { label: t('kindSourceSections'), kinds: new Set(['section']) },
+  indexTerms: { label: t('kindIndexTerms'), kinds: new Set(['index_term']) },
 };
 
 const RELATION_GROUPS = {
@@ -163,12 +165,12 @@ const RELATION_COLORS = {
   foundation_of: '#67e8f9', eigenfunctions: '#f472b6', refines: '#60a5fa', includes: '#94a3b8', constructs: '#34d399',
   studied_by: '#38bdf8', generates_flow: '#fb7185', generated_by: '#fb923c', moonshine: '#facc15', dual_view: '#facc15',
   example_of: '#a3e635', develops: '#67e8f9', uses: '#60a5fa', complements: '#facc15', builds_on: '#a78bfa',
-  application_of: '#84cc16', cross_reference: '#64748b',
+  application_of: '#84cc16', cross_reference: '#64748b', indexed_at: '#475569',
 };
 
 const state = {
   activeBranches: new Set(branchKeys),
-  activeKindGroups: new Set(Object.keys(KIND_GROUPS).filter((key) => key !== 'sourceSections')),
+  activeKindGroups: new Set(Object.keys(KIND_GROUPS).filter((key) => !['sourceSections', 'indexTerms'].includes(key))),
   activeRelationGroups: new Set(Object.keys(RELATION_GROUPS).filter((key) => key !== 'source')),
   selectedNode: null,
   selectedLink: null,
@@ -412,7 +414,7 @@ function targetForce(strength = 0.1) {
 function relationGroup(relation) {
   if (['contains', 'belongs_to', 'subfield_of'].includes(relation)) return 'structure';
   if (['prerequisite', 'foundation_of', 'builds_on', 'develops', 'supports'].includes(relation)) return 'learning';
-  if (relation === 'cross_reference') return 'source';
+  if (['cross_reference', 'indexed_at'].includes(relation)) return 'source';
   if (relation === 'application_of') return 'applications';
   return 'theory';
 }
@@ -445,7 +447,7 @@ function linkColor(link) {
   const base = relationColor(link.relation);
   if (state.selectedNode) return isIncident(link, state.selectedNode.id) ? base : 'rgba(51,65,85,0.06)';
   if (state.selectedLink) return 'rgba(51,65,85,0.06)';
-  if (link.relation === 'cross_reference') return 'rgba(100,116,139,0.18)';
+  if (['cross_reference', 'indexed_at'].includes(link.relation)) return 'rgba(100,116,139,0.18)';
   if (link.relation === 'contains') return 'rgba(148,163,184,0.30)';
   return base;
 }
@@ -454,7 +456,7 @@ function linkWidth(link) {
   if (state.selectedLink?.id === link.id) return 3.8;
   if (state.hoveredLink?.id === link.id) return 2.6;
   if (state.selectedNode && isIncident(link, state.selectedNode.id)) return 1.55;
-  if (link.relation === 'cross_reference') return 0.22;
+  if (['cross_reference', 'indexed_at'].includes(link.relation)) return 0.22;
   if (link.relation === 'contains') return 0.55;
   return Math.max(0.25, (link.weight || 1) * 0.38);
 }
@@ -591,11 +593,13 @@ function renderNodeDetail(node) {
       <div class="info-cell"><span class="info-label">${escapeHtml(t('sourceEntry'))}</span><span class="info-value">${escapeHtml(node.section || t('sourceData'))}</span></div>
       <div class="info-cell"><span class="info-label">${escapeHtml(t('bookPage'))}</span><span class="info-value">${node.bookPage ?? '—'}</span></div>
       ${node.pdfPage ? `<div class="info-cell"><span class="info-label">${escapeHtml(t('pdfPage'))}</span><span class="info-value">${node.pdfPage}</span></div>` : ''}
+      ${node.mathContentVersion ? `<div class="info-cell"><span class="info-label">${escapeHtml(t('definitionsCount'))}</span><span class="info-value">${node.definitionCount || 0}</span></div><div class="info-cell"><span class="info-label">${escapeHtml(t('theoryCount'))}</span><span class="info-value">${node.theoryStatementCount || 0}</span></div><div class="info-cell"><span class="info-label">${escapeHtml(t('formulaCount'))}</span><span class="info-value">${node.formulaCount || 0}</span></div><div class="info-cell"><span class="info-label">${escapeHtml(t('referenceCount'))}</span><span class="info-value">${node.expandedReferenceCount || 0}</span></div>` : ''}
     </div></section>
     ${entryHtml ? `<section class="detail-section knowledge-card-section"><h3>${escapeHtml(t('fullEntry'))}</h3><div class="entry-content">${entryHtml}</div></section>` : ''}
     <section class="detail-section"><h3>${escapeHtml(t('directPrereq'))}</h3><div class="neighbor-list">${prereqHtml}</div></section>
     <section class="detail-section"><h3>${escapeHtml(t('downstream'))}</h3><div class="neighbor-list">${downstreamHtml}</div></section>
     <section class="detail-section"><h3>${escapeHtml(t('allRelations'))}</h3>${relationHtml || `<p>${escapeHtml(t('noVisibleRelations'))}</p>`}</section>`;
+  renderMath(detailContent);
 }
 
 function renderLinkDetail(link) {
@@ -625,6 +629,29 @@ function renderLinkDetail(link) {
       <div class="info-cell"><span class="info-label">${escapeHtml(target.name)}</span><span class="info-value">${escapeHtml(target.section || t('sourceData'))}${target.bookPage ? ` · p.${target.bookPage}` : ''}</span></div>
     </div></section>
     <div class="detail-actions"><button class="primary-btn" data-focus-node="${escapeAttr(source.id)}">${escapeHtml(t('viewSource'))}</button><button class="secondary-btn" data-focus-node="${escapeAttr(target.id)}">${escapeHtml(t('viewTarget'))}</button></div>`;
+  renderMath(detailContent);
+}
+
+
+function renderMath(root) {
+  if (!root) return;
+  root.querySelectorAll('.math-inline, .math-display').forEach((element) => {
+    const expression = element.dataset.math || element.textContent || '';
+    try {
+      katex.render(expression, element, {
+        displayMode: element.classList.contains('math-display'),
+        // Native MathML keeps the production bundle self-contained without
+        // redistributing KaTeX's optional font assets. Current Edge/Chrome on
+        // Windows 11 render this output directly with system math fonts.
+        output: 'mathml',
+        throwOnError: false,
+        strict: 'ignore',
+        trust: false,
+      });
+    } catch {
+      element.classList.add('math-error');
+    }
+  });
 }
 
 function endpointCard(node) {

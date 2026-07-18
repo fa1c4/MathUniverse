@@ -15,7 +15,8 @@ summary_cn: 最大的散在有限单群，与模函数和顶点算子代数存�
 summary_en: Monster Group is presented as a central concept associated with Algebra. The knowledge card records its mathematical
   role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
-objects: []
+objects:
+- See
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -39,12 +40,13 @@ keywords:
 - III.61
 - 代数
 - Algebra
+- See
 source_synopsis_en: Monster Group is presented as a central concept associated with Algebra. The knowledge card records its
   mathematical role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
 parent: null
 parent_article: null
-content_status: curated-article-synopsis
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: null
 source_sha256: 7c74df1ac06822dec36a47c7f6e31c875973dabbb406c5cb75ea5d8bd708e92b
@@ -70,7 +72,8 @@ relations:
 - target: result-finite-simple-groups
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Monster Group to Classification of Finite Simple Groups (1 aggregated occurrence).
+  note: The source explicitly points from Monster Group to The Classification of Finite Simple Groups (V.7); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -78,10 +81,13 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - The Monster Group the classification of finite simple groups [V.7] is one of the landmarks of twentieth-century mathemat-
 - target: concept-navier-stokes
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Monster Group to Euler and Navier–Stokes Equations (1 aggregated occurrence).
+  note: The source explicitly points from Monster Group to The Euler and Navier–Stokes Equations (III.23); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -89,10 +95,12 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - See the euler and navier-stokes equations [III.23] III.62
 - target: section-field-vertex-operator-algebras-4-2-monstrous-moonshine-5721181
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Monster Group to Monstrous Moonshine (1 aggregated occurrence).
+  note: The source explicitly points from Monster Group to Monstrous Moonshine (IV.17 §4.2); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -100,10 +108,13 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - 1 is a manifestation of a very deep connection between the two. See vertex operator algebras [IV.17 §4.2] for further
+    details.
 - target: field-representation-theory
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Monster Group to Representation Theory (1 aggregated occurrence).
+  note: The source explicitly points from Monster Group to Representation Theory (IV.9); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -111,11 +122,14 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - notably, the smallest dimension of a faithful representation [IV.9] of the Monster group is 196 883, while the coefficient
+    of e 2 π i z in the important and famous
 - target: section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23
   type: cross_reference
   label: book cross-reference
   note: The source explicitly points from Monster Group to The Elliptic Modular Function and the Unique Factorization Property
-    (1 aggregated occurrence).
+    (IV.1 §8); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -123,6 +137,17 @@ relations:
   pdf_pages:
   - 275
   count: 1
+  evidence_en:
+  - “elliptic modular function” (see algebraic numbers [IV.1 §8]) is 196 884. Far from being an amusing coincidence, the fact
+    that these two numbers differ by just
+math_content_version: 0.5.0
+source_catalog_id: concept-monster-group
+definition_count: 0
+theory_statement_count: 2
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 5
+formula_confidence: {}
 ---
 
 # Monster Group
@@ -160,3 +185,91 @@ Monster Group is presented as a central concept associated with Algebra. The kno
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Monster Group：complete mathematical theory card
+
+> 中文: **怪兽群**
+
+## Source and coverage
+
+- **Source location:** III.61
+- **Branch:** algebra
+- **Definition statements:** 0
+- **Theory statements:** 2
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 5
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.275 · `medium`
+
+It states that each finite simple group belongs to one of eighteen infinite families, or else is one of twenty-six “sporadic” examples.
+
+### T2. Theorem · PDF p.275 · `high`
+
+As well as having a starring role in the classification theorem, the Monster group has remarkable and deep connections with other areas of mathematics.
+
+
+## Mathematical concept inventory
+
+- **See — See** · PDF p.275
+
+## Expanded source cross-references
+
+### R1. The Euler and Navier-Stokes Equations (III.23)
+
+- **Chinese title:** 欧拉方程与纳维-斯托克斯方程
+- **Graph node:** `concept-navier-stokes`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> See the euler and navier-stokes equations [III.23] III.62
+
+### R2. The Elliptic Modular Function and the Unique Factorization Property (IV.1 §8)
+
+- **Chinese title:** The Elliptic Modular Function and the Unique Factorization Property
+- **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> “elliptic modular function” (see algebraic numbers [IV.1 §8]) is 196 884. Far from being an amusing coincidence, the fact that these two numbers differ by just
+
+### R3. Monstrous Moonshine (IV.17 §4.2)
+
+- **Chinese title:** Monstrous Moonshine
+- **Graph node:** `section-field-vertex-operator-algebras-4-2-monstrous-moonshine-5721181`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> 1 is a manifestation of a very deep connection between the two. See vertex operator algebras [IV.17 §4.2] for further details.
+
+### R4. Representation Theory (IV.9)
+
+- **Chinese title:** 表示论
+- **Graph node:** `field-representation-theory`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> notably, the smallest dimension of a faithful representation [IV.9] of the Monster group is 196 883, while the coefficient of e 2 π i z in the important and famous
+
+### R5. The Classification of Finite Simple Groups (V.7)
+
+- **Chinese title:** 有限单群分类
+- **Graph node:** `result-finite-simple-groups`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 275
+> The Monster Group the classification of finite simple groups [V.7] is one of the landmarks of twentieth-century mathemat-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

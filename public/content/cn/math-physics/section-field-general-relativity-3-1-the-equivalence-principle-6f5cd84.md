@@ -15,7 +15,12 @@ summary_en: Within “General Relativity and the Einstein Equations,” this sec
   examples, and conceptual relationships for “The Equivalence Principle.” It is indexed as part of Mathematical Physics and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- the
+- 等价性原理
+- gravitational force
+- noninertial
+- accelerated
 key_ideas: []
 questions:
 - 物理规律对应什么数学结构？
@@ -39,11 +44,16 @@ keywords:
 - IV.13 §3.1
 - 广义相对论与爱因斯坦方程
 - General Relativity and the Einstein Equations
+- the
+- 等价性原理
+- gravitational force
+- noninertial
+- accelerated
 source_synopsis_en: ''
 outline: []
 parent: section-field-general-relativity-3-from-special-to-general-relativity-0eb06e3
 parent_article: field-general-relativity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 200e242e6d6446c6422766552716e7956e1e773a5e03a61f377b3159925895c7
@@ -58,6 +68,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-general-relativity-3-1-the-equivalence-principle-6f5cd84
+definition_count: 0
+theory_statement_count: 4
+formula_count: 5
+concept_marker_count: 5
+expanded_reference_count: 0
+formula_confidence:
+  high: 5
 ---
 
 # 等效原理
@@ -91,3 +110,123 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# The Equivalence Principle：完整数学理论卡
+
+> English: **The Equivalence Principle**
+
+## 来源与覆盖
+
+- **原书位置:** IV.13 §3.1
+- **数学分支:** math-physics
+- **定义陈述:** 0
+- **理论陈述:** 4
+- **公式:** 5
+- **概念标记:** 5
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.509 · `high`
+
+$$
+\phi (z) = fz
+$$
+
+- **原始转写:** `φ(z) = fz`
+- **英文上下文:** which corresponds to the case φ(z) = fz, we can pass
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.509 · `high`
+
+$$
+z˜ = z +^{1}
+$$
+
+- **原始转写:** `z˜ = z +1`
+- **英文上下文:** which corresponds to the case φ(z) = fz, we can pass to the accelerated frame 2ft2 and write (12) as
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.509 · `high`
+
+$$
+t= 0.
+$$
+
+- **原始转写:** `t= 0.`
+- **英文上下文:** and write (12) as dv (13) Similarly, one can reverse the argument to “simulate” a
+- **转写说明:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.509 · `high`
+
+$$
+f = -m\nabla \phi ,
+$$
+
+- **原始转写:** `f = -m∇φ,`
+- **英文上下文:** the classical gravitational force is given by f = -m∇φ,
+- **转写说明:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.509 · `high`
+
+$$
+t= -\nabla \phi .
+$$
+
+- **原始转写:** `t= -∇φ.`
+- **英文上下文:** f as dv (12) IV.
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+### T1. 公式性陈述 · PDF p.509 · `medium`
+
+**中文导读：** 这是“The Equivalence Principle”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> 3.1 The Equivalence Principle Einstein understood as early as 1907 that the most profound aspect of the gravitational force could not be described within the relativity principle as he had formulated it in 1905.
+
+### T2. 理论陈述 · PDF p.509 · `medium`
+
+**中文导读：** 这是“The Equivalence Principle”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> This aspect is what he called the equivalence principle .
+
+### T3. 理论陈述 · PDF p.509 · `medium`
+
+**中文导读：** 这是“The Equivalence Principle”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ .
+
+### T4. 理论陈述 · PDF p.509 · `high`
+
+**中文导读：** 这是“The Equivalence Principle”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> In this case, we have that the classical gravitational force is given by f = - m ∇ φ , and we may rewrite Newton’s second law m( d v / d t) = f as d v d t = -∇ φ.
+
+
+## 数学概念清单
+
+- **the — the** · PDF p.509
+- **等价性原理 — equivalence principle** · PDF p.509
+- **gravitational force — gravitational force** · PDF p.509
+- **noninertial — noninertial** · PDF p.509
+- **accelerated — accelerated** · PDF p.509
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

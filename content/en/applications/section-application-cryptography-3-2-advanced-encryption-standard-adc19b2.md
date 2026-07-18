@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-application-cryptography-3-block-ciphers-and-the-computer-age-a8c282d
 parent_article: application-cryptography
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 220960c0069aad037a9cf5e8dcce800bc64ca994a4a841e64f5b3cd2a3ec8f49
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-cryptography-3-2-advanced-encryption-standard-adc19b2
+definition_count: 3
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Advanced Encryption Standard
@@ -93,3 +101,65 @@ Within “Mathematics and Cryptography,” this section develops the topic's def
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Advanced Encryption Standard：complete mathematical theory card
+
+> 中文: **Advanced Encryption Standard**
+
+## Source and coverage
+
+- **Source location:** VII.7 §3.2
+- **Branch:** applications
+- **Definition statements:** 3
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.912-913; confidence `medium`
+
+The 128 bits in each block are thought of as 16 bytes (a byte consists of eight bits), arranged in a 4 × 4 square.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.912-913; confidence `medium`
+
+Encryption consists of ten or more rounds (the exact number depending upon the key length); and each round mixes the data and the key.
+
+### D3. Definition 3
+
+- **Chinese term:** Definition 3
+- **Evidence:** PDF p.912-913; confidence `medium`
+
+A round consists of a series of steps, typically as follows.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

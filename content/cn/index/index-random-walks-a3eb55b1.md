@@ -1,0 +1,143 @@
+---
+id: index-random-walks-a3eb55b1
+lang: cn
+name: 随机游走
+name_other: random walks
+name_cn: 随机游走
+name_en: random walks
+kind: index_term
+kind_label: 原书索引词
+branch: analysis
+branch_name: 分析
+summary: 《The Princeton Companion to Mathematics》印刷索引词；原书页码：61, 72, 198-99。
+summary_cn: 原书印刷索引词；页码：61, 72, 198-99。
+summary_en: 'Printed source-index term; pages: 61, 72, 198-99.'
+intuition: ''
+objects: []
+key_ideas: []
+questions: []
+section: Index · 61, 72, 198-99
+book_page: 61
+book_page_end: 199
+pdf_page: 84
+pdf_page_end: 222
+author: null
+level: 1
+value: 1.25
+color: '#fb7185'
+keywords:
+- 随机游走
+- random walks
+- 61, 72, 198-99
+source_synopsis_en: 'Printed index entry: random walks; pages 61, 72, 198-99.'
+outline: []
+parent: null
+parent_article: null
+content_status: printed-index-expanded
+translation_quality: glossary
+source_kind: printed-index
+source_sha256: null
+source_character_count: null
+content_path: cn/index/index-random-walks-a3eb55b1.md
+index_pages:
+- 61
+- 72
+- 198
+- 199
+index_context_count: 1
+relations:
+- target: section-article-i-4-the-general-goals-of-mathematical-research-6-counting-and-measuring-db69146
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“随机游走”定位到 Counting and Measuring（I.4 §6）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 84
+  count: 1
+- target: section-article-i-4-the-general-goals-of-mathematical-research-6-1-exact-counting-d8caedb
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“随机游走”定位到 Exact Counting（I.4 §6.1）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 84
+  count: 1
+- target: section-article-i-4-the-general-goals-of-mathematical-research-9-finding-explicit-proofs-and-algorithms-68789fe
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“随机游走”定位到 Finding Explicit Proofs and Algorithms（I.4 §9）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 95
+  count: 1
+- target: section-concept-expanders-3-expanders-and-eigenvalues-93b326e
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“随机游走”定位到 Expanders and Eigenvalues（III.24 §3）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 221
+  count: 1
+- target: section-concept-expanders-4-applications-of-expanders-a8dbd1e
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“随机游走”定位到 Applications of Expanders（III.24 §4）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 222
+  count: 1
+- target: concept-exp-log
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“随机游走”定位到 指数函数与对数函数（III.25）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 222
+  count: 1
+---
+
+# 随机游走
+
+> English: **random walks**
+
+## 索引位置
+
+- **原书页码:** 61, 72, 198-99
+- **暂定分支:** analysis
+
+## 原文上下文
+
+### PDF p.84 / book p.61
+
+> This gives a probability of less than one in√ a million million of us an alternative notation for random walks that start being as close to an integer as eπ 163 is.
+
+## 关联知识卡
+
+- **Counting and Measuring** (I.4 §6) → `section-article-i-4-the-general-goals-of-mathematical-research-6-counting-and-measuring-db69146` · PDF p.84
+- **Exact Counting** (I.4 §6.1) → `section-article-i-4-the-general-goals-of-mathematical-research-6-1-exact-counting-d8caedb` · PDF p.84
+- **Finding Explicit Proofs and Algorithms** (I.4 §9) → `section-article-i-4-the-general-goals-of-mathematical-research-9-finding-explicit-proofs-and-algorithms-68789fe` · PDF p.95
+- **Expanders and Eigenvalues** (III.24 §3) → `section-concept-expanders-3-expanders-and-eigenvalues-93b326e` · PDF p.221
+- **Applications of Expanders** (III.24 §4) → `section-concept-expanders-4-applications-of-expanders-a8dbd1e` · PDF p.222
+- **指数函数与对数函数** (III.25) → `concept-exp-log` · PDF p.222
+
+## 说明
+
+此节点来自原书印刷索引。索引同时包含数学概念、定理、人名、书名和排版变体，因此默认作为可选来源层隐藏。

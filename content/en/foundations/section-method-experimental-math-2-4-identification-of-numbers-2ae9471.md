@@ -17,7 +17,8 @@ summary_en: 'Within “Mathematics: An Experimental Science,” this section dev
   and conceptual relationships for “Identification of Numbers.” It is indexed as part of Foundations, Logic & Set Theory and
   connected to the source hierarchy and every explicit cross-reference detected in the book.'
 intuition: ''
-objects: []
+objects:
+- basis
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +42,12 @@ keywords:
 - VIII.5 §2.4
 - 实验数学
 - 'Mathematics: An Experimental Science'
+- basis
 source_synopsis_en: ''
 outline: []
 parent: section-method-experimental-math-2-some-of-the-tools-in-the-toolbox-15284af
 parent_article: method-experimental-math
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c65cf1a3315110135789af0ac1ec19f4b31504316b17814e28a596094ae928e6
@@ -60,6 +62,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-method-experimental-math-2-4-identification-of-numbers-2ae9471
+definition_count: 0
+theory_statement_count: 0
+formula_count: 7
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence:
+  medium: 2
+  high: 5
 ---
 
 # Identification of Numbers
@@ -93,3 +105,116 @@ Within “Mathematics: An Experimental Science,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Identification of Numbers：complete mathematical theory card
+
+> 中文: **Identification of Numbers**
+
+## Source and coverage
+
+- **Source location:** VIII.5 §2.4
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 7
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.1016 · `medium`
+
+$$
+{\log \pi , 1, \log 2, \log 3}
+$$
+
+- **Source transcription:** `{log π, 1, log 2, log 3}`
+- **Context:** αi to be a list of the logarithms of various well-known tain partial differential equation (PDE) that arose in (2) (3)
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F2. equation-or-identity · PDF p.1016 · `high`
+
+$$
+\beta = \pi ^{- m 1 /m} e^{- m 2 /m} 2^{- m 3 /m} 3^{- m 4 /m} .
+$$
+
+- **Source transcription:** `β = π-m1/me-m2/m2-m3/m3-m4/m.`
+- **Context:** (2) (3) (4) 2/36, to the number of
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.1016 · `high`
+
+$$
+\beta = 1.218041583332573.
+$$
+
+- **Source transcription:** `β = 1.218041583332573.`
+- **Context:** ognize the mystery number β = 1.218041583332573.
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.1016 · `medium`
+
+$$
+[2, -6, 0, 3, 4],
+$$
+
+- **Source transcription:** `[2, -6, 0, 3, 4],`
+- **Context:** package. The output is the integer vector [2, -6, 0, 3, 4],
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F5. equation-or-identity · PDF p.1016 · `high`
+
+$$
+\beta = \pi ^{3}\sqrt{}
+$$
+
+- **Source transcription:** `β = π3√`
+- **Context:** which tells us that β = π3√
+- **Transcription note:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.1016 · `high`
+
+$$
+m\alpha + m_{1}\alpha _{1} + m_{2}\alpha _{2} + \cdot \cdot \cdot + m_{k}\alpha _{k}
+$$
+
+- **Source transcription:** `mα + m1α1 + m2α2 + · · · + mkαk`
+- **Context:** package. The output is the integer vector [2, -6, 0, 3, 4], which tells us that β = π3√ (1) decimal places carried.
+- **Transcription note:** clean mathematical typography
+
+### F7. equation-or-identity · PDF p.1016 · `high`
+
+$$
+\beta = 1.
+$$
+
+- **Source transcription:** `β = 1.`
+- **Context:** constant β = 1.218041583332573? We would take the
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **basis — basis** · PDF p.1016
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

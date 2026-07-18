@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-extremal-combinatorics-3-probabilistic-combinatorics-234d8d1
 parent_article: field-extremal-combinatorics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 5982059b190e16ca488874743d2a9babb2ef2408f588c3462f4f056896c2549c
@@ -60,6 +60,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-extremal-combinatorics-3-2-probabilistic-constructions-4ec4161
+definition_count: 0
+theory_statement_count: 0
+formula_count: 6
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 6
 ---
 
 # Probabilistic Constructions
@@ -93,3 +102,106 @@ Within “Extremal and Probabilistic Combinatorics,” this section develops the
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Probabilistic Constructions：complete mathematical theory card
+
+> 中文: **Probabilistic Constructions**
+
+## Source and coverage
+
+- **Source location:** IV.19 §3.2
+- **Branch:** combinatorics
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 6
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.596 · `high`
+
+$$
+2^{1 -} (^{2}) < 1,
+$$
+
+- **Source transcription:** `21-(2) < 1,`
+- **Context:** n k
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.596 · `high`
+
+$$
+2^{1 -} (_{2}).
+$$
+
+- **Source transcription:** `21-(2).`
+- **Context:** n k
+- **Transcription note:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.597 · `high`
+
+$$
+(1 -(1/2^{k}))^{n - k}
+$$
+
+- **Source transcription:** `(1 -(1/2k))n-k`
+- **Context:** all is (1 -(1/2k))n-k. From this it follows that if
+- **Transcription note:** clean mathematical typography
+
+### F4. inequality · PDF p.597 · `high`
+
+$$
+<^{n - k} 1,
+$$
+
+- **Source transcription:** `n-k< 1,`
+- **Context:** 2k k
+- **Transcription note:** clean mathematical typography
+
+### F5. inequality · PDF p.597 · `high`
+
+$$
+R(3, k) \ge
+$$
+
+- **Source transcription:** `R(3, k) ⩾`
+- **Context:** a subtle probabilistic proof, due to Kim, that R(3, k) ⩾
+- **Transcription note:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.597 · `high`
+
+$$
+ck^{2}/
+$$
+
+- **Source transcription:** `ck2/`
+- **Context:** ck2/ log k, for some c > 0. This is known to be tight up
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

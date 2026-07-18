@@ -17,7 +17,8 @@ summary_en: Within “Knot Polynomials,” this section develops the topic's def
   relationships for “Physics.” It is indexed as part of Topology and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- lattice
 key_ideas: []
 questions:
 - Can two spaces be continuously deformed into one another?
@@ -41,11 +42,12 @@ keywords:
 - III.44 §2.2
 - 结多项式
 - Knot Polynomials
+- lattice
 source_synopsis_en: ''
 outline: []
 parent: section-concept-knot-polynomials-2-other-polynomial-invariants-1e780f5
 parent_article: concept-knot-polynomials
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 23880faafc5bd8ad5d684b585c02e6ef46337c689532d8945ed6a01287b89a28
@@ -60,6 +62,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-knot-polynomials-2-2-physics-423031a
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Physics
@@ -93,3 +103,45 @@ Within “Knot Polynomials,” this section develops the topic's definitions, qu
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Physics：complete mathematical theory card
+
+> 中文: **Physics**
+
+## Source and coverage
+
+- **Source location:** III.44 §2.2
+- **Branch:** topology
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **lattice — 格** · PDF p.250
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

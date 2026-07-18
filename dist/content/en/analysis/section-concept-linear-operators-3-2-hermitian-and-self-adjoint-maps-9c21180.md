@@ -17,7 +17,10 @@ summary_en: Within “Linear Operators and Their Properties,” this section dev
   and conceptual relationships for “Hermitian and Self-Adjoint Maps.” It is indexed as part of Analysis and connected to the
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- adjoint
+- Hermitian
+- self-adjoint
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +44,14 @@ keywords:
 - III.50 §3.2
 - 线性算子及其性质
 - Linear Operators and Their Properties
+- adjoint
+- Hermitian
+- self-adjoint
 source_synopsis_en: ''
 outline: []
 parent: section-concept-linear-operators-3-properties-of-operators-defined-on-a-hilbert-spa-0053464
 parent_article: concept-linear-operators
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: cf01abdd30c1bdb0728229188666785217147465e9d00864b6e48207d859539b
@@ -61,6 +67,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-linear-operators-3-2-hermitian-and-self-adjoint-maps-9c21180
+definition_count: 3
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence:
+  low: 1
+  high: 3
 ---
 
 # Hermitian and Self-Adjoint Maps
@@ -93,3 +109,108 @@ Within “Linear Operators and Their Properties,” this section develops the to
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Hermitian and Self-Adjoint Maps：complete mathematical theory card
+
+> 中文: **Hermitian and Self-Adjoint Maps**
+
+## Source and coverage
+
+- **Source location:** III.50 §3.2
+- **Branch:** analysis
+- **Definition statements:** 3
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 3
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. adjoint
+
+- **Chinese term:** adjoint
+- **Evidence:** PDF p.263; confidence `high`
+
+This operator is unique, and it is called the adjoint of T .
+
+### D2. adjoint
+
+- **Chinese term:** adjoint
+- **Evidence:** PDF p.263; confidence `medium`
+
+A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y .
+
+### D3. self-adjoint
+
+- **Chinese term:** self-adjoint
+- **Evidence:** PDF p.263; confidence `medium`
+
+Such operators are called Hermitian or, when the scalars are real, self-adjoint .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.263 · `low`
+
+$$
+⟨Tx, y⟩=
+$$
+
+- **Source transcription:** `⟨Tx, y⟩=`
+- **Context:** tor T∗from H to H with the property that ⟨Tx, y⟩=
+- **Transcription note:** expression appears truncated
+
+### F2. mathematical-expression · PDF p.263 · `high`
+
+$$
+⟨x, T^{\ast} y⟩
+$$
+
+- **Source transcription:** `⟨x, T∗y⟩`
+- **Context:** ⟨x, T∗y⟩for every x and y. This operator is unique,
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.263 · `high`
+
+$$
+⟨Tx, y⟩= ⟨x, Ty⟩
+$$
+
+- **Source transcription:** `⟨Tx, y⟩= ⟨x, Ty⟩`
+- **Context:** which is the case if and only if ⟨Tx, y⟩= ⟨x, Ty⟩for
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.263 · `high`
+
+$$
+L^{2}[0, 1]
+$$
+
+- **Source transcription:** `L2[0, 1]`
+- **Context:** space L2[0, 1], where the function one multiplies by is
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **adjoint — adjoint** · PDF p.263
+- **Hermitian — 厄米** · PDF p.263
+- **self-adjoint — self-adjoint** · PDF p.263
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

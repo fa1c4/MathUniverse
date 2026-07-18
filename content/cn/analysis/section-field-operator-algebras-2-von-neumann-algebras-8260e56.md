@@ -15,7 +15,12 @@ summary_en: Within “Operator Algebras,” this section develops the topic's de
   relationships for “Von Neumann Algebras.” It is indexed as part of Analysis and connected to the source hierarchy and every
   explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- commutant
+- 代数
+- unitary rep
+- resentation
+- von Neumann 代数
 key_ideas: []
 questions:
 - 极限是否存在？
@@ -39,11 +44,16 @@ keywords:
 - IV.15 §2
 - 算子代数
 - Operator Algebras
+- commutant
+- 代数
+- unitary rep
+- resentation
+- von Neumann 代数
 source_synopsis_en: ''
 outline: []
 parent: field-operator-algebras
 parent_article: field-operator-algebras
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 5067467c2e4ecb7a441919ea62092c7904fc412b3ec67df34a039ad057b10688
@@ -66,6 +76,15 @@ relations:
   weight: 0.78
   hidden: false
   layer: source-alignment
+math_content_version: 0.5.0
+source_catalog_id: section-field-operator-algebras-2-von-neumann-algebras-8260e56
+definition_count: 0
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 5
+expanded_reference_count: 0
+formula_confidence:
+  high: 4
 ---
 
 # 冯·诺伊曼代数
@@ -100,3 +119,90 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# 冯·诺伊曼代数：完整数学理论卡
+
+> English: **Von Neumann Algebras**
+
+## 来源与覆盖
+
+- **原书位置:** IV.15 §2
+- **数学分支:** analysis
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 4
+- **概念标记:** 5
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.538 · `high`
+
+$$
+a_{1}T_{1} + a_{2}T_{2}.
+$$
+
+- **原始转写:** `a1T1 + a2T2.`
+- **英文上下文:** T1T2 and any linear combination a1T1 + a2T2.
+- **转写说明:** clean mathematical typography
+
+### F2. limit · PDF p.538 · `high`
+
+$$
+{T_{n}}
+$$
+
+- **原始转写:** `{Tn}`
+- **英文上下文:** closed under pointwise limits: if {Tn} is a sequence of
+- **转写说明:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.538 · `high`
+
+$$
+T_{n}v \to
+$$
+
+- **原始转写:** `Tnv →`
+- **英文上下文:** operators in a von Neumann algebra M, and if Tnv →
+- **转写说明:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.538 · `high`
+
+$$
+T \in M.
+$$
+
+- **原始转写:** `T ∈M.`
+- **英文上下文:** Tv, for every vector v ∈H, then T ∈M.
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **commutant — commutant** · PDF p.538
+- **代数 — algebra** · PDF p.538
+- **unitary rep — unitary rep-** · PDF p.538
+- **resentation — resentation** · PDF p.538
+- **von Neumann 代数 — von Neumann algebra** · PDF p.538
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

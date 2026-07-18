@@ -15,7 +15,15 @@ summary_en: Within “The Mathematics of Money,” this section introduces the s
   It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- market 效率
+- no arbitrage
+- risk
+- characteristics
+- 更多
+- securities
+- call option
+- strike
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +47,19 @@ keywords:
 - VII.9 §1
 - 货币与金融数学
 - The Mathematics of Money
+- market 效率
+- no arbitrage
+- risk
+- characteristics
+- 更多
+- securities
+- call option
+- strike
 source_synopsis_en: ''
 outline: []
 parent: application-finance
 parent_article: application-finance
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: b1a699bd735f86cb15a8a5fa00de642fe6527c9f20a2dec205b063eb31014daf
@@ -58,6 +74,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-finance-1-introduction-6cfb798
+definition_count: 2
+theory_statement_count: 5
+formula_count: 1
+concept_marker_count: 8
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # 引言
@@ -91,3 +116,113 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：完整数学理论卡
+
+> English: **Introduction**
+
+## 来源与覆盖
+
+- **原书位置:** VII.9 §1
+- **数学分支:** applications
+- **定义陈述:** 2
+- **理论陈述:** 5
+- **公式:** 1
+- **概念标记:** 8
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. risk
+
+- **英文术语:** risk
+- **证据位置:** PDF p.933; confidence `high`
+
+**中文结构化表述：** “risk”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> In this context, “making money” is defined to mean making more money than could be obtained by investing in a riskless government bond.
+
+### D2. strike
+
+- **英文术语:** strike
+- **证据位置:** PDF p.933; confidence `high`
+
+**中文结构化表述：** 原文将该对象命名为“strike”；严格条件见英文陈述。
+
+**原文严谨表述：**
+
+> The pre-agreed price is called the strike .
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.933 · `high`
+
+$$
+=_{, €} FX_{$ , ¥} FX_{¥ , €} .
+$$
+
+- **原始转写:** `,€ = FX$,¥FX¥,€.`
+- **英文上下文:** simple relationship between the three foreign exchange (FX) rates: Of course, occasional anomalies and exceptions to this relationship can occur, but these will be spotted
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.933 · `medium`
+
+**中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> No arbitrage, the second fundamental principle, simply says that it is impossible to make money without taking risk.
+
+### T2. 理论陈述 · PDF p.933 · `medium`
+
+**中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> It is sometimes called the “no free lunch” principle.
+
+### T3. 理论陈述 · PDF p.933 · `medium`
+
+**中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> A simple application of the principle of no arbitrage is that if one changes dollars into yen and then the yen into euros and then the euros back into dollars, then, apart from any transaction costs, one will finish with the same number of dollars that one started with.
+
+### T4. 理论陈述 · PDF p.933 · `medium`
+
+**中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> The pricing of derivatives is heavily reliant upon the principle of no arbitrage.
+
+### T5. 理论陈述 · PDF p.933 · `medium`
+
+**中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> This theory relies greatly on the principle of market efficiency.
+
+
+## 数学概念清单
+
+- **market 效率 — market efficiency** · PDF p.933
+- **no arbitrage — no arbitrage** · PDF p.933
+- **risk — risk** · PDF p.933
+- **characteristics — characteristics** · PDF p.933
+- **更多 — more** · PDF p.933
+- **securities — securities** · PDF p.933
+- **call option — call option** · PDF p.933
+- **strike — strike** · PDF p.933
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

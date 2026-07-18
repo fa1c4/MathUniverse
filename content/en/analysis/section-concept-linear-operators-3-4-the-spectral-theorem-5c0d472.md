@@ -17,7 +17,9 @@ summary_en: Within “Linear Operators and Their Properties,” this section sit
   in the surrounding theory for “The Spectral Theorem.” It is indexed as part of Analysis and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- inverse
+- normal
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +43,13 @@ keywords:
 - III.50 §3.4
 - 线性算子及其性质
 - Linear Operators and Their Properties
+- inverse
+- normal
 source_synopsis_en: ''
 outline: []
 parent: section-concept-linear-operators-3-properties-of-operators-defined-on-a-hilbert-spa-0053464
 parent_article: concept-linear-operators
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: theorem
 source_sha256: 7f9aac3c203b114ed9e15d0f727321efcf1255549c5dfd1527d5d54120d28213
@@ -63,7 +67,7 @@ relations:
 - target: concept-hilbert-spaces
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from The Spectral Theorem to Hilbert Spaces (1 aggregated occurrence).
+  note: The source explicitly points from The Spectral Theorem to Hilbert Spaces (III.37); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +75,13 @@ relations:
   pdf_pages:
   - 263
   count: 1
+  evidence_en:
+  - dimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T
+    . In other words, there is a basis of H consisting
 - target: concept-measures
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from The Spectral Theorem to Measures (1 aggregated occurrence).
+  note: The source explicitly points from The Spectral Theorem to Measures (III.55); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,6 +89,17 @@ relations:
   pdf_pages:
   - 263
   count: 1
+  evidence_en:
+  - tions that are square-integrable with respect to some measure [III.55], and the map φTφ - 1 is a multiplier on H ′ .
+math_content_version: 0.5.0
+source_catalog_id: section-concept-linear-operators-3-4-the-spectral-theorem-5c0d472
+definition_count: 1
+theory_statement_count: 5
+formula_count: 1
+concept_marker_count: 2
+expanded_reference_count: 2
+formula_confidence:
+  high: 1
 ---
 
 # The Spectral Theorem
@@ -116,3 +134,97 @@ Within “Linear Operators and Their Properties,” this section situates a majo
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Spectral Theorem：complete mathematical theory card
+
+> 中文: **The Spectral Theorem**
+
+## Source and coverage
+
+- **Source location:** III.50 §3.4
+- **Branch:** analysis
+- **Definition statements:** 1
+- **Theory statements:** 5
+- **Formulae:** 1
+- **Concept markers:** 2
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+### D1. normal
+
+- **Chinese term:** 正态
+- **Evidence:** PDF p.263; confidence `high`
+
+An operator with this property is called normal .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.263 · `high`
+
+$$
+\phi T\phi ^{- 1}
+$$
+
+- **Source transcription:** `φTφ-1`
+- **Context:** measure [III.55], and the map φTφ-1is a multiplier
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.263 · `high`
+
+3.4 The Spectral Theorem Notice that the adjoint of a unitary operator is the inverse of that operator.
+
+### T2. Theorem · PDF p.263 · `high`
+
+Normal operators are important because of the famous spectral theorem.
+
+### T3. Theorem · PDF p.263 · `high`
+
+If T is a normal operator on a finitedimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T .
+
+### T4. Theorem · PDF p.263 · `high`
+
+This is an extremely useful theorem in linear algebra.
+
+### T5. Theorem · PDF p.263 · `high`
+
+In general, if T is a normal operator on a Hilbert space H , then the spectral theorem tells us that there is something like a “basis” for H , with respect to which T is a multiplier.
+
+
+## Mathematical concept inventory
+
+- **inverse — inverse** · PDF p.263
+- **normal — 正态** · PDF p.263
+
+## Expanded source cross-references
+
+### R1. Hilbert Spaces (III.37)
+
+- **Chinese title:** 希尔伯特空间
+- **Graph node:** `concept-hilbert-spaces`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 263
+> dimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T . In other words, there is a basis of H consisting
+
+### R2. Measures (III.55)
+
+- **Chinese title:** 测度
+- **Graph node:** `concept-measures`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 263
+> tions that are square-integrable with respect to some measure [III.55], and the map φTφ - 1 is a multiplier on H ′ .
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

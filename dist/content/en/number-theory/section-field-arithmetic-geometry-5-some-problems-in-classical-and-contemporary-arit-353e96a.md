@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: field-arithmetic-geometry
 parent_article: field-arithmetic-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: problem
 source_sha256: 9af8c84b715b0dd61afcb2f90781ef64500e907943811161a07ec759f381879d
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-arithmetic-geometry-5-some-problems-in-classical-and-contemporary-arit-353e96a
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Some Problems in Classical and Contemporary Arithmetic Geometry
@@ -93,3 +101,45 @@ Within “Arithmetic Geometry,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Some Problems in Classical and Contemporary Arithmetic Geometry：complete mathematical theory card
+
+> 中文: **Some Problems in Classical and Contemporary Arithmetic Geometry**
+
+## Source and coverage
+
+- **Source location:** IV.5 §5
+- **Branch:** number-theory
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

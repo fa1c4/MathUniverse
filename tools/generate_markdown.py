@@ -1142,7 +1142,7 @@ def main() -> int:
         manifests[lang] = manifest
 
     manifest = {
-        "version": "0.4.0",
+        "version": "0.5.0",
         "source": catalog.get("meta", {}).get("source_file"),
         "coverage": catalog.get("meta", {}).get("coverage"),
         "source_articles": len(articles),

@@ -15,7 +15,11 @@ summary_en: Within “Operator Algebras,” this section develops the topic's de
   relationships for “Fredholm Operators.” It is indexed as part of Analysis and connected to the source hierarchy and every
   explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- 弗雷德霍姆算子
+- unilateral
+- 移位算子
+- index
 key_ideas: []
 questions:
 - 极限是否存在？
@@ -39,11 +43,14 @@ keywords:
 - IV.15 §4
 - 算子代数
 - Operator Algebras
+- unilateral
+- 移位算子
+- index
 source_synopsis_en: ''
 outline: []
 parent: field-operator-algebras
 parent_article: field-operator-algebras
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: fcf035f0e88ce2caf9f3f30619fbd8f882a16b3a30ba04e780ec6c2449072b5e
@@ -58,6 +65,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-operator-algebras-4-fredholm-operators-185d738
+definition_count: 3
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 4
+expanded_reference_count: 0
+formula_confidence:
+  high: 4
 ---
 
 # 弗雷德霍姆算子
@@ -91,3 +107,121 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Fredholm Operators：完整数学理论卡
+
+> English: **Fredholm Operators**
+
+## 来源与覆盖
+
+- **原书位置:** IV.15 §4
+- **数学分支:** analysis
+- **定义陈述:** 3
+- **理论陈述:** 0
+- **公式:** 4
+- **概念标记:** 4
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. 弗雷德霍姆算子
+
+- **英文术语:** Fredholm operator
+- **证据位置:** PDF p.543; confidence `high`
+
+**中文结构化表述：** “弗雷德霍姆算子”按英文陈述中的等式、集合或公理条件定义。
+
+**原文严谨表述：**
+
+> Fredholm Operators A Fredholm operator between Hilbert spaces is defined to be a bounded operator T for which the kernel and cokernel are finite dimensional.
+
+### D2. Definition 2
+
+- **英文术语:** Definition 2
+- **证据位置:** PDF p.543; confidence `medium`
+
+**中文结构化表述：** “”的严格含义由下列英文陈述给出。
+
+**原文严谨表述：**
+
+> This means that the homogeneous equation Tu = 0 admits only finitely many linearly independent solutions, while the inhomogeneous equation Tu = v admits a solution if v satisfies a finite number of linear conditions.
+
+### D3. 弗雷德霍姆算子
+
+- **英文术语:** Fredholm operator
+- **证据位置:** PDF p.543; confidence `high`
+
+**中文结构化表述：** “弗雷德霍姆算子”按英文陈述中的等式、集合或公理条件定义。
+
+**原文严谨表述：**
+
+> The index of a Fredholm operator is defined to be the integer difference index (T) = dim ( ker (T)) - dim ( coker (T)).
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.543 · `high`
+
+$$
+Tu = v
+$$
+
+- **原始转写:** `Tu = v`
+- **英文上下文:** inhomogeneous equation Tu = v admits a solution if v
+- **转写说明:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.543 · `high`
+
+$$
+(a_{1}, a_{2}, a_{3}, . . . ) to (0, a_{1}, a_{2}, . . . )
+$$
+
+- **原始转写:** `(a1, a2, a3, . . . ) to (0, a1, a2, . . . )`
+- **英文上下文:** but in general this need not be so. The unilateral shift operator S, which maps the infinite “row vec- The equation Su = 0 has only the zero solution, but the equation Su = v has a solution only if the first
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.543 · `high`
+
+$$
+Su = v
+$$
+
+- **原始转写:** `Su = v`
+- **英文上下文:** the equation Su = v has a solution only if the first
+- **转写说明:** clean mathematical typography
+
+### F4. definition · PDF p.543 · `high`
+
+$$
+(T) = \dim(\ker(T)) -\dim(coker(T)).
+$$
+
+- **原始转写:** `(T) = dim(ker(T)) -dim(coker(T)).`
+- **英文上下文:** The index of a Fredholm operator is defined to be the integer difference For example, every invertible operator is a Fredholm operator of index 0, whereas the unilateral shift is a
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **弗雷德霍姆算子 — Fredholm operator** · PDF p.543
+- **unilateral — unilateral** · PDF p.543
+- **移位算子 — shift operator** · PDF p.543
+- **index — index** · PDF p.543
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

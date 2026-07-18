@@ -17,7 +17,8 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
   examples, and conceptual relationships for “Averages.” It is indexed as part of Foundations, Logic & Set Theory and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- is
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +42,12 @@ keywords:
 - I.4 §6.3
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
+- is
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-4-the-general-goals-of-mathematical-research-6-counting-and-measuring-db69146
 parent_article: overview-research-goals
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: a0f2cac5833228ff44e4b8e8226f201acc4e4a875d04d9a63008624a65c20109
@@ -63,7 +65,8 @@ relations:
 - target: section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Averages to Random Variables, Mean, and Variance (2 aggregated occurrences).
+  note: The source explicitly points from Averages to Random Variables, Mean, and Variance (III.71 §4); 2 occurrence(s) are
+    aggregated.
   directed: true
   weight: 0.48
   hidden: false
@@ -71,11 +74,15 @@ relations:
   pdf_pages:
   - 87
   count: 2
+  evidence_en:
+  - In fact, much more is known than this. If all you know about a random variable [III.71 §4] is its average, then a great
+    deal of its behavior is not determined,
+  - ∫ [III.71 §4] of ω(n) , showing that it is about Then Erd˝os and Kac went even further and gave a pre-
 - target: section-concept-probability-distributions-5-the-normal-distribution-and-the-central-limit-th-f28336a
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Averages to The Normal Distribution and the Central Limit Theorem (1 aggregated
-    occurrence).
+  note: The source explicitly points from Averages to The Normal Distribution and the Central Limit Theorem (III.71 §5); 1
+    occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -83,6 +90,18 @@ relations:
   pdf_pages:
   - 87
   count: 1
+  evidence_en:
+  - prising fact that the distribution of ω is approximately gaussian [III.71 §5]. To put these results in perspective, let
+    us think about
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-4-the-general-goals-of-mathematical-research-6-3-averages-8741f08
+definition_count: 1
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 1
+expanded_reference_count: 2
+formula_confidence:
+  high: 1
 ---
 
 # Averages
@@ -117,3 +136,81 @@ Within “The General Goals of Mathematical Research,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Averages：complete mathematical theory card
+
+> 中文: **Averages**
+
+## Source and coverage
+
+- **Source location:** I.4 §6.3
+- **Branch:** foundations
+- **Definition statements:** 1
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 1
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+### D1. is
+
+- **Chinese term:** 是
+- **Evidence:** PDF p.86-87; confidence `medium`
+
+However, that is by no means the only context in which estimates can be interesting.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.87 · `high`
+
+$$
+n = p_{1}p_{2} \cdot \cdot \cdot p_{k}
+$$
+
+- **Source transcription:** `n = p1p2 · · · pk`
+- **Context:** and take numbers of the form n = p1p2 · · · pk. With
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.86-87 · `high`
+
+With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n , which is much bigger than log log n .
+
+
+## Mathematical concept inventory
+
+- **is — 是** · PDF p.87
+
+## Expanded source cross-references
+
+### R1. Random Variables, Mean, and Variance (III.71 §4)
+
+- **Chinese title:** Random Variables, Mean, and Variance
+- **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
+- **Occurrences:** 2
+- **Evidence PDF pages:** 87
+> In fact, much more is known than this. If all you know about a random variable [III.71 §4] is its average, then a great deal of its behavior is not determined,
+> ∫ [III.71 §4] of ω(n) , showing that it is about Then Erd˝os and Kac went even further and gave a pre-
+
+### R2. The Normal Distribution and the Central Limit Theorem (III.71 §5)
+
+- **Chinese title:** The Normal Distribution and the Central Limit Theorem
+- **Graph node:** `section-concept-probability-distributions-5-the-normal-distribution-and-the-central-limit-th-f28336a`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 87
+> prising fact that the distribution of ω is approximately gaussian [III.71 §5]. To put these results in perspective, let us think about
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

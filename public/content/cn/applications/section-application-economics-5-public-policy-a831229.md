@@ -15,7 +15,8 @@ summary_en: Within “Mathematics and Economic Reasoning,” this section develo
   and conceptual relationships for “Public Policy.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- K T
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +40,12 @@ keywords:
 - VII.8 §5
 - 数学与经济推理
 - Mathematics and Economic Reasoning
+- K T
 source_synopsis_en: ''
 outline: []
 parent: application-economics
 parent_article: application-economics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: e332783ce55144eb71db4cc46f537e1b3dff2387e3bcc5505b86cb9772a636de
@@ -58,6 +60,17 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-economics-5-public-policy-a831229
+definition_count: 3
+theory_statement_count: 1
+formula_count: 10
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence:
+  high: 6
+  medium: 1
+  low: 3
 ---
 
 # 公共政策
@@ -91,3 +104,183 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Public Policy：完整数学理论卡
+
+> English: **Public Policy**
+
+## 来源与覆盖
+
+- **原书位置:** VII.8 §5
+- **数学分支:** applications
+- **定义陈述:** 3
+- **理论陈述:** 1
+- **公式:** 10
+- **概念标记:** 1
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. K T
+
+- **英文术语:** K T
+- **证据位置:** PDF p.924-925; confidence `medium`
+
+**中文结构化表述：** “K T”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T , so we define K T to be the set of feasible pairs of vectors ( G , I ) , given the choice of T .
+
+### D2. Definition 2
+
+- **英文术语:** Definition 2
+- **证据位置:** PDF p.924-925; confidence `medium`
+
+**中文结构化表述：** “”的严格含义由下列英文陈述给出。
+
+**原文严谨表述：**
+
+> This means that the social equilibrium cannot be guaranteed to depend continuously on G , I , and T , as was shown by Mirrlees in 1984.
+
+### D3. Definition 3
+
+- **英文术语:** Definition 3
+- **证据位置:** PDF p.924-925; confidence `medium`
+
+**中文结构化表述：** “”的严格含义由下列英文陈述给出。
+
+**原文严谨表述：**
+
+> This in turn means that standard techniques are not suitable for the government’s optimization problem.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.925 · `high`
+
+$$
+F_{h}(G, I, T_{h}, X_{- h} )
+$$
+
+- **原始转写:** `Fh(G, I, Th, X-h)`
+- **英文上下文:** ine, Fh(G, I, Th, X-h) is not convex. This means that the
+- **转写说明:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.925 · `high`
+
+$$
+V(W_{1}, . . . , W_{H} )
+$$
+
+- **原始转写:** `V(W1, . . . , WH)`
+- **英文上下文:** well-being, we write it as V(W1, . . . , WH). It is natural to
+- **转写说明:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.925 · `high`
+
+$$
+W_{1} + \cdot \cdot \cdot + W_{H}
+$$
+
+- **原始转写:** `W1 + · · · + WH`
+- **英文上下文:** by utilitarian philosophy, namely, W1 + · · · + WH.) The
+- **转写说明:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.925 · `high`
+
+$$
+(T_{1}, . . . , T_{H} )
+$$
+
+- **原始转写:** `(T1, . . . , TH)`
+- **英文上下文:** for the sequence (T1, . . . , TH). Whether or not a partic-
+- **转写说明:** clean mathematical typography
+
+### F5. mathematical-expression · PDF p.925 · `medium`
+
+$$
+(G, I)
+$$
+
+- **原始转写:** `(G, I)`
+- **英文上下文:** be the set of feasible pairs of vectors (G, I), given the
+- **转写说明:** fragment, residual prose, or long multi-line expression
+
+### F6. mathematical-expression · PDF p.925 · `high`
+
+$$
+W_{h}(X_{h}, G, I, T_{h})
+$$
+
+- **原始转写:** `Wh(Xh, G, I, Th)`
+- **英文上下文:** Wh(Xh, G, I, Th) for the well-being of household h.
+- **转写说明:** clean mathematical typography
+
+### F7. mathematical-expression · PDF p.925 · `high`
+
+$$
+F_{h}(G, I, T_{h}, X_{- h} ).
+$$
+
+- **原始转写:** `Fh(G, I, Th, X-h).`
+- **英文上下文:** Moreover, h’s feasible set Fh now also depends on G, I, and Th; so we write the set of feasible household To try to determine the optimum public policy, imagine a two-stage game. The government has the
+- **转写说明:** clean mathematical typography
+
+### F8. equation-or-identity · PDF p.925 · `low`
+
+$$
+X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
+$$
+
+- **原始转写:** `X∗= (X1∗, . . . , X∗`
+- **英文上下文:** Households go second, reacting to decisions made by the government. Imagine that a social equilibrium H) is reached and that the equilibrium is unique. (We assume that if there are multiple equilib-
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F9. mathematical-expression · PDF p.925 · `low`
+
+$$
+), . . . , W(_{1}X\frac{\ast}{H})).
+$$
+
+- **原始转写:** `1), . . . , W(XH∗)).`
+- **英文上下文:** from KT in such a way as to maximize the resulting social well-being V(W(X∗ The public policy problem we have just designed, involving as it does a double optimization, is techni-
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F10. mathematical-expression · PDF p.925 · `low`
+
+$$
+V(W(X^{\ast}
+$$
+
+- **原始转写:** `V(W(X∗`
+- **英文上下文:** social well-being V(W(X∗
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.924-925 · `high`
+
+**中文导读：** 这是“Public Policy”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> In a just society the law has that same property, as has the state: not only is consumption not rivalrous, but in addition, no one can be prevented from availing himself or herself of the entire amount available in the economy.
+
+
+## 数学概念清单
+
+- **K T — K T** · PDF p.924
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

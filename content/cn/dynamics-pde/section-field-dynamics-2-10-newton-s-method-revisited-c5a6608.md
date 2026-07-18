@@ -15,7 +15,9 @@ summary_en: Within “Dynamics,” this section develops the topic's definitions
   for “Newton’s Method Revisited.” It is indexed as part of Differential Equations & Dynamics and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- quasi
+- conformal mappings
 key_ideas: []
 questions:
 - 解是否存在且唯一？
@@ -39,11 +41,13 @@ keywords:
 - IV.14 §2.10
 - 动力系统
 - Dynamics
+- quasi
+- conformal mappings
 source_synopsis_en: ''
 outline: []
 parent: section-field-dynamics-2-holomorphic-dynamics-0289c56
 parent_article: field-dynamics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: e144cd50dce63874861242480a012ab9f82a4cfd3b2e655391485596d75e3918
@@ -58,6 +62,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-dynamics-2-10-newton-s-method-revisited-c5a6608
+definition_count: 0
+theory_statement_count: 0
+formula_count: 6
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  low: 4
+  high: 2
 ---
 
 # 再论牛顿法
@@ -91,3 +105,107 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Newton’s Method Revisited：完整数学理论卡
+
+> English: **Newton’s Method Revisited**
+
+## 来源与覆盖
+
+- **原书位置:** IV.14 §2.10
+- **数学分支:** dynamics-pde
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 6
+- **概念标记:** 2
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.532 · `low`
+
+$$
+-_{2}\lambda )(z -\frac{1}{2}+ \lambda )
+$$
+
+- **原始转写:** `2-λ)(z -12+ λ)`
+- **英文上下文:** onto ∞, provides a change of variables that turns duced into holomorphic dynamics in the early 1980s by 2+λ, 1 2-λ. We can then color the
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F2. mathematical-expression · PDF p.532 · `high`
+
+$$
++_{2}\lambda , 1
+$$
+
+- **原始转写:** `2+λ, 1`
+- **英文上下文:** 2-λ)(z -1 2+ λ). The extra 2-λ. We can then color the Concluding Remarks
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.532 · `high`
+
+$$
+d -2 = 2
+$$
+
+- **原始转写:** `d -2 = 2`
+- **英文上下文:** the number of critical points of NP (since 2d -2 = 2
+- **转写说明:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.532 · `low`
+
+$$
+P(z) = (z-r_{1})(z-
+$$
+
+- **原始转写:** `P(z) = (z-r1)(z-`
+- **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(z-
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F5. equation-or-identity · PDF p.532 · `low`
+
+$$
+\mu (z) = (z -r_{1})/(z -
+$$
+
+- **原始转写:** `μ(z) = (z -r1)/(z -`
+- **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F6. mathematical-expression · PDF p.532 · `low`
+
+$$
+r_{2})
+$$
+
+- **原始转写:** `r2)`
+- **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **quasi — quasi-** · PDF p.532
+- **conformal mappings — conformal mappings** · PDF p.532
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

@@ -15,7 +15,25 @@ summary_en: 'Within “Harmonic Analysis,” this section organizes representati
   Fourier Summation.” It is indexed as part of Analysis and connected to the source hierarchy and every explicit cross-reference
   detected in the book.'
 intuition: ''
-objects: []
+objects:
+- almost every
+- where
+- maximal 算子
+- Fejér summation
+- 算子
+- 魏尔斯特拉斯近似
+- orem
+- Hardy-Littlewood maxi
+- mal inequality
+- 局部
+- 整体
+- spatial 变量
+- frequency 变量
+- uniform boundedness
+- 原理
+- Stein’s maximal
+- only
+- trigonometric 多项式
 key_ideas: []
 questions:
 - 极限是否存在？
@@ -39,11 +57,29 @@ keywords:
 - IV.11 §2
 - 调和分析
 - Harmonic Analysis
+- almost every
+- where
+- maximal 算子
+- Fejér summation
+- 算子
+- 魏尔斯特拉斯近似
+- orem
+- Hardy-Littlewood maxi
+- mal inequality
+- 局部
+- 整体
+- spatial 变量
+- frequency 变量
+- uniform boundedness
+- 原理
+- Stein’s maximal
+- only
+- trigonometric 多项式
 source_synopsis_en: ''
 outline: []
 parent: field-harmonic-analysis
 parent_article: field-harmonic-analysis
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: a9365510411f07cdc6808aae969b3d73344cf9630a991efbd5b8f39a3a870d52
@@ -61,7 +97,7 @@ relations:
 - target: result-carleson
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“例子：傅里叶求和”中显式指向“卡尔松定理”（聚合 1 次）。
+  note: 原书从“例子：傅里叶求和”显式引用“卡尔松定理（V.5）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -69,10 +105,13 @@ relations:
   pdf_pages:
   - 476
   count: 1
+  evidence_en:
+  - famous open problem, eventually answered by carleson’s theorem [V.5] and an extension of it by Hunt. Carleson proved that
+    one has an estimate of the form
 - target: result-inequalities
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“例子：傅里叶求和”中显式指向“不等式”（聚合 2 次）。
+  note: 原书从“例子：傅里叶求和”显式引用“不等式（V.19）”，聚合 2 次。
   directed: true
   weight: 0.48
   hidden: false
@@ -80,10 +119,14 @@ relations:
   pdf_pages:
   - 475
   count: 2
+  evidence_en:
+  - then ∥ F N g - g ∥ L ∞ ⩽ ε , and then we use the triangle inequality [V.19] to say that ∥ F N f - f ∥ L ∞
+  - A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N
+    f ∥ L p ⩽ ∥ f ∥ L p for all 1
 - target: concept-measures
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“例子：傅里叶求和”中显式指向“测度”（聚合 1 次）。
+  note: 原书从“例子：傅里叶求和”显式引用“测度（III.55）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -91,6 +134,20 @@ relations:
   pdf_pages:
   - 475
   count: 1
+  evidence_en:
+  - where , meaning that the set of x for which S N f(x) does not converge to x has measure [III.55] zero. If instead one
+    assumes only that f is absolutely integrable, then
+math_content_version: 0.5.0
+source_catalog_id: section-field-harmonic-analysis-2-example-fourier-summation-118387b
+definition_count: 2
+theory_statement_count: 15
+formula_count: 43
+concept_marker_count: 18
+expanded_reference_count: 3
+formula_confidence:
+  high: 35
+  low: 7
+  medium: 1
 ---
 
 # 例子：傅里叶求和
@@ -127,3 +184,626 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Example: Fourier Summation：完整数学理论卡
+
+> English: **Example: Fourier Summation**
+
+## 来源与覆盖
+
+- **原书位置:** IV.11 §2
+- **数学分支:** analysis
+- **定义陈述:** 2
+- **理论陈述:** 15
+- **公式:** 43
+- **概念标记:** 18
+- **显式引用:** 3
+
+## 严谨定义与定义性陈述
+
+### D1. trigonometric 多项式
+
+- **英文术语:** a trigonometric polynomial
+- **证据位置:** PDF p.474-476; confidence `high`
+
+**中文结构化表述：** 原文将该对象命名为“trigonometric 多项式”；严格条件见英文陈述。
+
+**原文严谨表述：**
+
+> A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx) , is called a trigonometric polynomial .
+
+### D2. Definition 2
+
+- **英文术语:** Definition 2
+- **证据位置:** PDF p.474-476; confidence `medium`
+
+**中文结构化表述：** “”的严格含义由下列英文陈述给出。
+
+**原文严谨表述：**
+
+> We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.474 · `high`
+
+$$
+c_{n =- N n}
+$$
+
+- **原始转写:** `n=-Ncn`
+- **英文上下文:** n=-Ncneinx for some N and some choice of coef-
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.474 · `high`
+
+$$
+c_{n} = f(x)e^{- i nx} dx.
+$$
+
+- **原始转写:** `cn =f(x)e-inxdx.`
+- **英文上下文:** n=-Ncneinx for some N and some choice of coef- 2π
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.474 · `low`
+
+$$
+f (n)^ =
+$$
+
+- **原始转写:** `f (n)^ =`
+- **英文上下文:** 2π f(x)e-inxdx. ∞
+- **转写说明:** expression appears truncated
+
+### F4. mathematical-expression · PDF p.474 · `high`
+
+$$
+f(x)e^{- i nx} dx.
+$$
+
+- **原始转写:** `f(x)e-inxdx.`
+- **英文上下文:** 2π f (n)^ =
+- **转写说明:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.474 · `high`
+
+$$
+f(x) =_{n =-\infty} f (n)^ e^{i nx} ,
+$$
+
+- **原始转写:** `f(x) =n=-∞f (n)^einx,`
+- **英文上下文:** ∞ \sum N
+- **转写说明:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.474 · `high`
+
+$$
+f (n)^ e^{i nx} .
+$$
+
+- **原始转写:** `f (n)^einx.`
+- **英文上下文:** N \sum SNf(x) = n=-N
+- **转写说明:** clean mathematical typography
+
+### F7. equation-or-identity · PDF p.474 · `high`
+
+$$
+S_{N} f(x) =_{n =- N}
+$$
+
+- **原始转写:** `SNf(x) =n=-N`
+- **英文上下文:** \sum f (n)^einx.
+- **转写说明:** clean mathematical typography
+
+### F8. mathematical-expression · PDF p.475 · `low`
+
+$$
+Ny)_{2}
+$$
+
+- **原始转写:** `2Ny)`
+- **英文上下文:** π sin2(1 FNf(x) = f(x -y) dy.
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F9. equation-or-identity · PDF p.475 · `low`
+
+$$
+F_{N} f(x) =
+$$
+
+- **原始转写:** `FNf(x) =`
+- **英文上下文:** sin2(1 2Ny) f(x -y) dy. N sin2(1
+- **转写说明:** expression appears truncated
+
+### F10. mathematical-expression · PDF p.475 · `high`
+
+$$
+N_{- \pi} \sin_{2}(\frac{1}{2}y)f(x -y) dy.
+$$
+
+- **原始转写:** `-πN sin2(12y)f(x -y) dy.`
+- **英文上下文:** 2Ny) FNf(x) = The precise form of this expression is less important than two properties of the function
+- **转写说明:** clean mathematical typography
+
+### F11. equation-or-identity · PDF p.475 · `low`
+
+$$
+u(y) =N \sin\frac{2}{2}(Ny)\frac{1}{2}y)
+$$
+
+- **原始转写:** `u(y) =N sin22(Ny)12y)`
+- **英文上下文:** than two properties of the function sin2(1 that we shall use. One is that u(y) is always nonneg- π
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F12. inequality · PDF p.475 · `high`
+
+$$
+< p < \infty
+$$
+
+- **原始转写:** `< p < ∞`
+- **英文上下文:** any 0 < p < ∞, and even though it does not have
+- **转写说明:** clean mathematical typography
+
+### F13. equation-or-identity · PDF p.475 · `low`
+
+$$
+u(y)_{- \pi} dy =
+$$
+
+- **原始转写:** `-πu(y) dy =`
+- **英文上下文:** π ative and the other is that facts allow us to say that
+- **转写说明:** expression appears truncated
+
+### F14. mathematical-expression · PDF p.475 · `high`
+
+$$
+S_{N} f(x)
+$$
+
+- **原始转写:** `SNf(x)`
+- **英文上下文:** where, meaning that the set of x for which SNf(x) does
+- **转写说明:** clean mathematical typography
+
+### F15. equation-or-identity · PDF p.475 · `low`
+
+$$
+F_{N} h(x) =
+$$
+
+- **原始转写:** `FNh(x) =`
+- **英文上下文:** facts allow us to say that π u(y)h(x -y) dy -π
+- **转写说明:** expression appears truncated
+
+### F16. inequality · PDF p.475 · `high`
+
+$$
+\le ∥^{-}h^{\pi}∥_{L}u(y)h(x_{\infty - \pi}u(y) - dy)y d = ∥yh∥_{L \infty} .
+$$
+
+- **原始转写:** `⩽∥-hπ∥Lu(y)h(x∞-πu(y) - dy)y d = ∥yh∥L∞.`
+- **英文上下文:** π FNh(x) = That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric poly-
+- **转写说明:** clean mathematical typography
+
+### F17. inequality · PDF p.475 · `high`
+
+$$
+< p \le \infty
+$$
+
+- **原始转写:** `< p ⩽∞`
+- **英文上下文:** Lptopology for every p such that 0 < p ⩽∞. The
+- **转写说明:** clean mathematical typography
+
+### F18. inequality · PDF p.475 · `high`
+
+$$
+∥F_{N} h∥_{L \infty} \le ∥h∥_{L \infty}
+$$
+
+- **原始转写:** `∥FNh∥L∞⩽∥h∥L∞`
+- **英文上下文:** That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h.
+- **转写说明:** clean mathematical typography
+
+### F19. inequality · PDF p.475 · `high`
+
+$$
+∥f -g∥_{L \infty} \le \varepsilon
+$$
+
+- **原始转写:** `∥f -g∥L∞⩽ε`
+- **英文上下文:** That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric polywell. As mentioned above, if we choose N large enough, then ∥FNg -g∥L∞⩽ε, and then we use the triangle
+- **转写说明:** clean mathematical typography
+
+### F20. equation-or-identity · PDF p.475 · `high`
+
+$$
+h = f -g.
+$$
+
+- **原始转写:** `h = f -g.`
+- **英文上下文:** That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric polywell. As mentioned above, if we choose N large enough, then ∥FNg -g∥L∞⩽ε, and then we use the triangle
+- **转写说明:** clean mathematical typography
+
+### F21. inequality · PDF p.475 · `high`
+
+$$
+∥F_{N} h∥_{L \infty} = ∥F_{N} f -F_{N} g∥_{L \infty} \le \varepsilon
+$$
+
+- **原始转写:** `∥FNh∥L∞= ∥FNf -FNg∥L∞⩽ε`
+- **英文上下文:** That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric polywell. As mentioned above, if we choose N large enough, then ∥FNg -g∥L∞⩽ε, and then we use the triangle
+- **转写说明:** clean mathematical typography
+
+### F22. inequality · PDF p.475 · `high`
+
+$$
+|_{N> 0}S_{N} f(x)|.
+$$
+
+- **原始转写:** `N>0 |SNf(x)|.`
+- **英文上下文:** sum SNf(x), as well as estimates connected with the closely related maximal operator, which takes f to the As these results are a little tricky to prove, let us first discuss a simpler result, in which the Dirichlet summa-
+- **转写说明:** clean mathematical typography
+
+### F23. inequality · PDF p.475 · `high`
+
+$$
+∥F_{N} g -g∥_{L \infty} \le \varepsilon
+$$
+
+- **原始转写:** `∥FNg -g∥L∞⩽ε`
+- **英文上下文:** then ∥FNg -g∥L∞⩽ε, and then we use the triangle
+- **转写说明:** clean mathematical typography
+
+### F24. inequality · PDF p.475 · `high`
+
+$$
+∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty} .
+$$
+
+- **原始转写:** `∥FNf -⩽f∥∥LF∞Nf -FNg∥L∞+ ∥FNg -g∥L∞+ ∥g -f ∥L∞.`
+- **英文上下文:** then ∥FNg -g∥L∞⩽ε, and then we use the triangle inequality [V.19] to say that Since each term on the right-hand side is at most ε, this shows that ∥FNf -f∥L∞is at most 3ε. And since
+- **转写说明:** clean mathematical typography
+
+### F25. mathematical-expression · PDF p.475 · `high`
+
+$$
+∥F_{N} f -f∥_{L \infty}
+$$
+
+- **原始转写:** `∥FNf -f∥L∞`
+- **英文上下文:** this shows that ∥FNf -f∥L∞is at most 3ε. And since
+- **转写说明:** clean mathematical typography
+
+### F26. equation-or-identity · PDF p.475 · `high`
+
+$$
+F_{N} =N 1(S_{0} + \cdot \cdot \cdot + S_{N - 1} ).
+$$
+
+- **原始转写:** `FN =N 1(S0 + · · · + SN-1).`
+- **英文上下文:** age of the first N Dirichlet operators: that is, it is given by the formula It is not hard to show that if SNf converges to f, then so does FNf. However, by averaging the SNf we allow
+- **转写说明:** clean mathematical typography
+
+### F27. inequality · PDF p.475 · `high`
+
+$$
+∥F_{N} f∥_{L p} \le ∥f∥_{L p}
+$$
+
+- **原始转写:** `∥FNf∥Lp ⩽∥f∥Lp`
+- **英文上下文:** A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) ⩽p ⩽∞,
+- **转写说明:** clean mathematical typography
+
+### F28. inequality · PDF p.475 · `high`
+
+$$
+\le p \le \infty ,
+$$
+
+- **原始转写:** `⩽p⩽∞,`
+- **英文上下文:** inequality [V.19] instead of the triangle inequality) shows that ∥FNf∥Lp ⩽∥f∥Lp for all 1 f ∈Lp, and N ⩾1. As a consequence, one can modify the above argument to show that FNf converges
+- **转写说明:** clean mathematical typography
+
+### F29. mathematical-expression · PDF p.475 · `high`
+
+$$
+f \in L^{p}
+$$
+
+- **原始转写:** `f ∈Lp`
+- **英文上下文:** f ∈Lp, and N ⩾1. As a consequence, one can mod-
+- **转写说明:** clean mathematical typography
+
+### F30. inequality · PDF p.475 · `high`
+
+$$
+∥\sup_{N} |F_{N} f|∥_{L p} \le C_{p}∥f∥_{L p}
+$$
+
+- **原始转写:** `∥supN |FNf|∥Lp ⩽Cp∥f∥Lp`
+- **英文上下文:** mal inequality) asserts that, for every 1 < p ⩽∞, there exists a constant Cp such that one has the inequality quence, one can show that FNf converges to f almost ∈Lpand 1 < p ⩽∞. A
+- **转写说明:** clean mathematical typography
+
+### F31. equation-or-identity · PDF p.475 · `high`
+
+$$
+S_{N} f = f
+$$
+
+- **原始转写:** `SNf = f`
+- **英文上下文:** nomial, since then SNf = f for every N from some
+- **转写说明:** clean mathematical typography
+
+### F32. inequality · PDF p.475 · `high`
+
+$$
+\in L^{p} and 1 < p \le \infty
+$$
+
+- **原始转写:** `∈Lpand 1 < p ⩽∞`
+- **英文上下文:** ∥supN |FNf|∥Lp ⩽Cp∥f∥Lp for all f ∈Lp; as a consequence, one can show that FNf converges to f almost everywhere for every f slight modification of this argument also allows one
+- **转写说明:** clean mathematical typography
+
+### F33. equation-or-identity · PDF p.476 · `high`
+
+$$
+f = f_{1} +\cdot \cdot \cdot +f_{k}
+$$
+
+- **原始转写:** `f = f1 +· · ·+fk`
+- **英文上下文:** pose it as a sum f = f1 +· · ·+fk, with each function fi
+- **转写说明:** clean mathematical typography
+
+### F34. inequality · PDF p.476 · `high`
+
+$$
+∥S_{N} f∥_{L p} \le C_{p}∥f∥_{L p}
+$$
+
+- **原始转写:** `∥SNf∥Lp ⩽Cp∥f∥Lp`
+- **英文上下文:** every p in this range there exists a positive real numpose it as a sum f = f1 +· · ·+fk, with each function fi “localized” in the sense that its support (the set of valtion f in Lpand every nonnegative integer N. As a
+- **转写说明:** clean mathematical typography
+
+### F35. equation-or-identity · PDF p.476 · `low`
+
+$$
+f_{i}(x) ̸=
+$$
+
+- **原始转写:** `fi(x) ̸=`
+- **英文上下文:** ues x for which fi(x) ̸= 0) has a small diameter. This
+- **转写说明:** expression appears truncated
+
+### F36. transform · PDF p.476 · `high`
+
+$$
+= 1 and p = \infty ,
+$$
+
+- **原始转写:** `= 1 and p= ∞,`
+- **英文上下文:** the process to the Fourier transform f^ of f. Having on SN fails at the endpoints p split f up like this, one can carry out estimates for and from this one can also show that the convergence
+- **转写说明:** clean mathematical typography
+
+### F37. inequality · PDF p.476 · `high`
+
+$$
+∥\sup_{N} |S_{N} f |∥_{L p} \le C_{p}∥f∥_{L p}
+$$
+
+- **原始转写:** `∥supN |SNf |∥Lp ⩽Cp∥f∥Lp`
+- **英文上下文:** Carleson proved that one has an estimate of the form the individual components, one can use crude tools such as the triangle inequality or more refined tools, Hunt generalized the proof to cover all p with 1 <
+- **转写说明:** clean mathematical typography
+
+### F38. definition · PDF p.476 · `high`
+
+$$
+f :\mathbb{R} \to \mathbb{C}
+$$
+
+- **原始转写:** `f : R →C`
+- **英文上下文:** function f : R →C, defined (for suitably nice functions
+- **转写说明:** clean mathematical typography
+
+### F39. mathematical-expression · PDF p.476 · `medium`
+
+$$
+|f(\xi )^ |
+$$
+
+- **原始转写:** `|f(ξ)^|`
+- **英文上下文:** equal to 1, it follows that |f(ξ)^| is at most
+- **转写说明:** fragment, residual prose, or long multi-line expression
+
+### F40. inequality · PDF p.476 · `high`
+
+$$
+∥f^∥_{L \infty} \le ∥f∥_{L 1}
+$$
+
+- **原始转写:** `∥f^∥L∞⩽∥f∥L1`
+- **英文上下文:** This tells us that ∥f^∥L∞⩽∥f∥L1, at least if f ∈L1. In
+- **转写说明:** clean mathematical typography
+
+### F41. mathematical-expression · PDF p.476 · `high`
+
+$$
+f \in L^{1}
+$$
+
+- **原始转写:** `f ∈L1`
+- **英文上下文:** This tells us that ∥f^∥L∞⩽∥f∥L1, at least if f ∈L1. In
+- **转写说明:** clean mathematical typography
+
+### F42. mathematical-expression · PDF p.476 · `high`
+
+$$
+f^ \in L^{\infty}
+$$
+
+- **原始转写:** `f^ ∈L∞`
+- **英文上下文:** particular, f^ ∈L∞. Secondly, the Plancherel theorem, a
+- **转写说明:** clean mathematical typography
+
+### F43. transform · PDF p.476 · `high`
+
+$$
+∥f^∥_{L 2}
+$$
+
+- **原始转写:** `∥f^∥L2`
+- **英文上下文:** very basic fact of Fourier analysis, tells us that ∥f^∥L2 is
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+### T1. 公式性陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> If we know that f can be expressed in this form, then we can work out the coefficient c n quite easily: it is given by the formula 2 π f(x) e - i nx d x. c n = 2 π It is a remarkable and very important fact that we can say something similar about a much wider class of functions—if, that is, we now allow infinite linear combinations.
+
+### T2. 公式性陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+
+### T3. 公式性陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx .
+
+### T4. 公式性陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> For each N , the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1 ).
+
+### T5. 定理 · PDF p.474-476 · `high`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε .
+
+### T6. 公式性陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 ( 1 2 Ny) F N f(x) = f(x - y) d y.
+
+### T7. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Since each term on the right-hand side is at most ε , this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε .
+
+### T8. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> And since ε can be made arbitrarily small, this shows that F N f converges to f .
+
+### T9. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞ , f ∈ L p , and N ⩾ 1.
+
+### T10. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality ) asserts that, for every 1 < p ⩽ ∞ , there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p ; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞ .
+
+### T11. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞ , and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle ).
+
+### T12. 定理 · PDF p.474-476 · `high`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> It turns out to be a much harder question, and was a famous open problem, eventually answered by carleson’s theorem [V.5] and an extension of it by Hunt.
+
+### T13. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞ .
+
+### T14. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> In particular they use many decompositions of both the spatial variable and the frequency variable, keeping the Heisenberg uncertainty principle in mind.
+
+### T15. 理论陈述 · PDF p.474-476 · `medium`
+
+**中文导读：** 这是“Example: Fourier Summation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle ) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
+
+
+## 数学概念清单
+
+- **almost every — almost every-** · PDF p.475
+- **where — where** · PDF p.475
+- **maximal 算子 — maximal operator** · PDF p.475
+- **Fejér summation — Fejér summation** · PDF p.475
+- **算子 — operators** · PDF p.475
+- **魏尔斯特拉斯近似 — Weierstrass approximation the-** · PDF p.475
+- **orem — orem** · PDF p.475
+- **Hardy-Littlewood maxi — Hardy-Littlewood maxi-** · PDF p.475
+- **mal inequality — mal inequality** · PDF p.475
+- **局部 — local** · PDF p.476
+- **整体 — global** · PDF p.476
+- **spatial 变量 — spatial variable** · PDF p.476
+- **frequency 变量 — frequency variable** · PDF p.476
+- **uniform boundedness — uniform boundedness** · PDF p.476
+- **原理 — principle** · PDF p.476
+- **Stein’s maximal — Stein’s maximal** · PDF p.476
+- **only — only** · PDF p.476
+- **trigonometric 多项式 — a trigonometric polynomial** · PDF p.474
+
+## 展开的原书交叉引用
+
+### R1. 不等式 (V.19)
+
+- **对应英文:** Inequalities
+- **图谱节点:** `result-inequalities`
+- **出现次数:** 2
+- **证据 PDF 页:** 475
+> 原文在 PDF 第 475 页显式引用“不等式（V.19）”。
+
+### R2. 测度 (III.55)
+
+- **对应英文:** Measures
+- **图谱节点:** `concept-measures`
+- **出现次数:** 1
+- **证据 PDF 页:** 475
+> 原文在 PDF 第 475 页显式引用“测度（III.55）”。
+
+### R3. 卡尔松定理 (V.5)
+
+- **对应英文:** Carleson’s Theorem
+- **图谱节点:** `result-carleson`
+- **出现次数:** 1
+- **证据 PDF 页:** 476
+> 原文在 PDF 第 476 页显式引用“卡尔松定理（V.5）”。
+
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

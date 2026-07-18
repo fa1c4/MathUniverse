@@ -15,7 +15,9 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Percolation in Dimensions d > 6.” It is indexed as part of Mathematical Physics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- lace expansion
+- hyperscaling
 key_ideas: []
 questions:
 - 物理规律对应什么数学结构？
@@ -39,11 +41,13 @@ keywords:
 - IV.25 §4.4
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- lace expansion
+- hyperscaling
 source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-4-percolation-6a94afc
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 7c20eedfe815a324c275609dac9088d21864399e8efd961549e7ab1a86f60796
@@ -58,6 +62,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-4-4-percolation-in-dimensions-d-6-cff6328
+definition_count: 0
+theory_statement_count: 0
+formula_count: 7
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 7
 ---
 
 # d > 6 维中的渗流
@@ -91,3 +104,117 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Percolation in Dimensions d > 6：完整数学理论卡
+
+> English: **Percolation in Dimensions d > 6**
+
+## 来源与覆盖
+
+- **原书位置:** IV.25 §4.4
+- **数学分支:** math-physics
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 7
+- **概念标记:** 2
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. inequality · PDF p.687 · `high`
+
+$$
+d > 6.
+$$
+
+- **原始转写:** `d > 6.`
+- **英文上下文:** the dimension, at least when d > 6.
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.687 · `high`
+
+$$
+d = 6.
+$$
+
+- **原始转写:** `d = 6.`
+- **英文上下文:** into the scaling relation dν = γ+2β, the result is d = 6.
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.687 · `high`
+
+$$
+d\nu = \gamma +2\beta
+$$
+
+- **原始转写:** `dν = γ+2β`
+- **英文上下文:** into the scaling relation dν = γ+2β, the result is d = 6.
+- **转写说明:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.687 · `high`
+
+$$
+\nu =^{1}
+$$
+
+- **原始转写:** `ν =1`
+- **英文上下文:** been proved that the critical exponents exist, with values β = 1, γ = 1,
+- **转写说明:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.687 · `high`
+
+$$
+\beta = 1, \gamma = 1, \delta = 2,
+$$
+
+- **原始转写:** `β = 1,γ = 1,δ = 2,`
+- **英文上下文:** values ν =1 2, η = 0,
+- **转写说明:** clean mathematical typography
+
+### F6. equation-or-identity · PDF p.687 · `high`
+
+$$
+\eta = 0,
+$$
+
+- **原始转写:** `η = 0,`
+- **英文上下文:** δ = 2, 2, for percolation in the spread-out model when d > 6 and L is large enough. The proof makes use of the
+- **转写说明:** clean mathematical typography
+
+### F7. inequality · PDF p.687 · `high`
+
+$$
+d \ge 19.
+$$
+
+- **原始转写:** `d ⩾19.`
+- **英文上下文:** obtained, but only in dimensions d ⩾19.
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **lace expansion — lace expansion** · PDF p.687
+- **hyperscaling — hyperscaling** · PDF p.687
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

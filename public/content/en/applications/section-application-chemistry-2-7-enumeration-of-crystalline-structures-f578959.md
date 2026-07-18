@@ -17,7 +17,11 @@ summary_en: Within “Mathematics and Chemistry,” this section develops the to
   relationships for “Enumeration of Crystalline Structures.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- nanoporous
+- architectures
+- zeolites
+- uninodal
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +45,15 @@ keywords:
 - VII.1 §2.7
 - 数学与化学
 - Mathematics and Chemistry
+- nanoporous
+- architectures
+- zeolites
+- uninodal
 source_synopsis_en: ''
 outline: []
 parent: section-application-chemistry-2-structure-64cb47c
 parent_article: application-chemistry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ee189ef472344d387664c79b8444c80a28fedc60e8b32103a3749971c3c8ec0f
@@ -60,6 +68,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-chemistry-2-7-enumeration-of-crystalline-structures-f578959
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 4
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Enumeration of Crystalline Structures
@@ -93,3 +109,54 @@ Within “Mathematics and Chemistry,” this section develops the topic's defini
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Enumeration of Crystalline Structures：complete mathematical theory card
+
+> 中文: **Enumeration of Crystalline Structures**
+
+## Source and coverage
+
+- **Source location:** VII.1 §2.7
+- **Branch:** applications
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 4
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. uninodal
+
+- **Chinese term:** uninodal
+- **Evidence:** PDF p.856-857; confidence `medium`
+
+The tiling approach identified over nine hundred networks with one, two, and three kinds of inequivalent vertices, which we call uninodal, binodal, and trinodal.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **nanoporous — nanoporous** · PDF p.857
+- **architectures — architectures** · PDF p.857
+- **zeolites — zeolites** · PDF p.857
+- **uninodal — uninodal** · PDF p.856
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

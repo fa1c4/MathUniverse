@@ -17,7 +17,12 @@ summary_en: Within “Algebraic Geometry,” this section situates a major resul
   theory for “Bézout’s Theorem and Intersection Theory.” It is indexed as part of Geometry and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- exactly
+- with multiplicity
+- Intersection theory
+- hypersur-
+- faces
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -41,11 +46,16 @@ keywords:
 - IV.4 §6
 - 代数几何
 - Algebraic Geometry
+- exactly
+- with multiplicity
+- Intersection theory
+- hypersur-
+- faces
 source_synopsis_en: ''
 outline: []
 parent: field-algebraic-geometry
 parent_article: field-algebraic-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: theorem
 source_sha256: df60d35d6356b21cfaa2b35d5751f737091c239b58bd905e9c9e8525cd2bc705
@@ -63,7 +73,8 @@ relations:
 - target: concept-projective-space
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Bézout’s Theorem and Intersection Theory to Projective Space (1 aggregated occurrence).
+  note: The source explicitly points from Bézout’s Theorem and Intersection Theory to Projective Space (III.72); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +82,18 @@ relations:
   pdf_pages:
   - 388
   count: 1
+  evidence_en:
+  - infinity” and the definition of projective planes and projective spaces [III.72]. (The introduction of projective spaces
+    and the corresponding projective varieties
+math_content_version: 0.5.0
+source_catalog_id: section-field-algebraic-geometry-6-bezout-s-theorem-and-intersection-theory-21d9148
+definition_count: 0
+theory_statement_count: 1
+formula_count: 3
+concept_marker_count: 5
+expanded_reference_count: 1
+formula_confidence:
+  high: 3
 ---
 
 # Bézout’s Theorem and Intersection Theory
@@ -105,3 +128,90 @@ Within “Algebraic Geometry,” this section situates a major result or conject
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Bézout’s Theorem and Intersection Theory：complete mathematical theory card
+
+> 中文: **Bézout’s Theorem and Intersection Theory**
+
+## Source and coverage
+
+- **Source location:** IV.4 §6
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 3
+- **Concept markers:** 5
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.388 · `high`
+
+$$
+d_{1}d_{2} \cdot \cdot \cdot d_{n}
+$$
+
+- **Source transcription:** `d1d2 · · · dn`
+- **Context:** equation. Bézout’s Theorem and Intersection Theory and so there is a continuous family of solutions.
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.389 · `high`
+
+$$
+f_{1}(x) = \cdot \cdot \cdot = f_{n}(x) = 0
+$$
+
+- **Source transcription:** `f1(x) = · · · = fn(x) = 0`
+- **Context:** to compute with in practice. If x = p is an isolated solution of the equations the perturbed system f1(x) + ϵ1 = · · · = fn(x) + ϵn = 0
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.389 · `high`
+
+$$
+f_{1}(x) + ϵ_{1} = \cdot \cdot \cdot = f_{n}(x) + ϵ_{n} = 0
+$$
+
+- **Source transcription:** `f1(x) + ϵ1 = · · · = fn(x) + ϵn = 0`
+- **Context:** f1(x) = · · · = fn(x) = 0 with multiplicity m, then the perturbed system has exactly m solutions near x = p for almost all small values of the ϵi.
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.388-389 · `high`
+
+Intersection theory is the branch of algebraic geometry that deals with generalizations of Bézout’s theorem.
+
+
+## Mathematical concept inventory
+
+- **exactly — exactly** · PDF p.389
+- **with multiplicity — multiplicity** · PDF p.389
+- **Intersection theory — 交理论** · PDF p.389
+- **hypersur- — hypersur** · PDF p.389
+- **faces — faces** · PDF p.389
+
+## Expanded source cross-references
+
+### R1. Projective Space (III.72)
+
+- **Chinese title:** 射影空间
+- **Graph node:** `concept-projective-space`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 388
+> infinity” and the definition of projective planes and projective spaces [III.72]. (The introduction of projective spaces and the corresponding projective varieties
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

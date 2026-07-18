@@ -27,6 +27,24 @@ PROJECT_DIR = Path(__file__).resolve().parent
 DIST_DIR = PROJECT_DIR / "dist"
 DEFAULT_HOST = "127.0.0.1"
 DEFAULT_PORT = 8000
+VERSION_FILE = PROJECT_DIR / "VERSION"
+
+
+def load_versions() -> dict[str, str]:
+    """Read simple ``key=value`` release metadata without extra packages."""
+    versions: dict[str, str] = {}
+    if not VERSION_FILE.is_file():
+        return versions
+    for raw_line in VERSION_FILE.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        versions[key.strip()] = value.strip()
+    return versions
+
+
+VERSIONS = load_versions()
 
 
 MESSAGES = {
@@ -82,6 +100,9 @@ class MathUniverseHandler(http.server.SimpleHTTPRequestHandler):
                     "language": self.runtime_language,
                     "availableLanguages": ["cn", "en"],
                     "project": "MathUniverse",
+                    "appVersion": VERSIONS.get("app_version", "development"),
+                    "schemaVersion": VERSIONS.get("schema_version", "unknown"),
+                    "corpusVersion": VERSIONS.get("corpus_version", "unknown"),
                 },
                 ensure_ascii=False,
             ).encode("utf-8")

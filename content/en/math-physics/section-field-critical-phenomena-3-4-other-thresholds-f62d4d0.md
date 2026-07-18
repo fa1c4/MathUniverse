@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-3-random-graphs-2984feb
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c633e039ba81bd16d8c761cc63c0cf41d6dbeae3e89b5ced4a335efae6235a35
@@ -60,6 +60,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-3-4-other-thresholds-f62d4d0
+definition_count: 0
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # Other Thresholds
@@ -93,3 +102,56 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Other Thresholds：complete mathematical theory card
+
+> 中文: **Other Thresholds**
+
+## Source and coverage
+
+- **Source location:** IV.25 §3.4
+- **Branch:** math-physics
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.685 · `high`
+
+$$
+p = 0.25, p = 0.45, p = 0.55, p = 0.
+$$
+
+- **Source transcription:** `p = 0.25, p = 0.45, p = 0.55, p = 0.`
+- **Context:** for p = 0.25, p = 0.45, p = 0.55, p = 0.75. The critical value is pc =1
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

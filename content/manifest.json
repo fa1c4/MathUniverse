@@ -1,26 +1,13 @@
 {
-  "version": "0.4.0",
-  "source": "The-Princeton-Companion-to-Mathematics.pdf",
-  "coverage": "formal articles + numbered subsections + explicit bracketed cross-references",
-  "source_articles": 192,
-  "source_subsections": 794,
-  "nodes_per_language": 1036,
-  "relations_per_language": 4251,
-  "book_cross_reference_relations": 2682,
-  "semantic_section_alignments": 49,
-  "content_enrichment_entries": 0,
-  "translation_quality": {
-    "curated": 794
-  },
+  "version": "0.5.0",
   "languages": {
-    "cn": {
-      "nodes": 1036,
-      "relations": 4251
-    },
     "en": {
-      "nodes": 1036,
-      "relations": 4251
+      "entry_count": 3309,
+      "manifest": "en/manifest.json"
+    },
+    "cn": {
+      "entry_count": 3309,
+      "manifest": "cn/manifest.json"
     }
-  },
-  "scope_note": "Original structural synopses; not a reproduction or paragraph-by-paragraph translation of the source book."
+  }
 }

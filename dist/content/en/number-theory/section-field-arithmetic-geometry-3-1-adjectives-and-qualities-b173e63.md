@@ -17,7 +17,9 @@ summary_en: Within “Arithmetic Geometry,” this section develops the topic's 
   relationships for “Adjectives and Qualities.” It is indexed as part of Number Theory and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- redefine
+- noun
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -41,11 +43,13 @@ keywords:
 - IV.5 §3.1
 - 算术几何
 - Arithmetic Geometry
+- redefine
+- noun
 source_synopsis_en: ''
 outline: []
 parent: section-field-arithmetic-geometry-3-from-varieties-to-rings-to-schemes-b75024c
 parent_article: field-arithmetic-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: e05ac1100c2ca08d64f55b558d3e72c609ed3824180ed0442bfabea9c6ce8826
@@ -60,6 +64,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-arithmetic-geometry-3-1-adjectives-and-qualities-b173e63
+definition_count: 2
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Adjectives and Qualities
@@ -93,3 +105,59 @@ Within “Arithmetic Geometry,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Adjectives and Qualities：complete mathematical theory card
+
+> 中文: **Adjectives and Qualities**
+
+## Source and coverage
+
+- **Source location:** IV.5 §3.1
+- **Branch:** number-theory
+- **Definition statements:** 2
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.398-399; confidence `medium`
+
+In other words, what it means to say that “gigantic” is stronger than “large” is that all gigantic things are large, though some large things may not be gigantic.
+
+### D2. redefine
+
+- **Chinese term:** redefine
+- **Evidence:** PDF p.398-399; confidence `medium`
+
+Why not take a conceptual leap and redefine the word “adjective” to mean “a set of nouns”?
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **redefine — redefine** · PDF p.399
+- **noun — noun** · PDF p.399
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

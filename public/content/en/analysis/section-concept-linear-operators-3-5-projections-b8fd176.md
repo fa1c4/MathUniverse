@@ -17,7 +17,11 @@ summary_en: Within “Linear Operators and Their Properties,” this section dev
   and conceptual relationships for “Projections.” It is indexed as part of Analysis and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- orthogonal projections
+- idempotent
+- projection
+- orthogonal
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +45,15 @@ keywords:
 - III.50 §3.5
 - 线性算子及其性质
 - Linear Operators and Their Properties
+- orthogonal projections
+- idempotent
+- projection
+- orthogonal
 source_synopsis_en: ''
 outline: []
 parent: section-concept-linear-operators-3-properties-of-operators-defined-on-a-hilbert-spa-0053464
 parent_article: concept-linear-operators
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: f4b9ca367b840b10b52ae0cbe568c5352bebf94b40d8d7d079b0a435db2595c8
@@ -60,6 +68,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-linear-operators-3-5-projections-b8fd176
+definition_count: 1
+theory_statement_count: 0
+formula_count: 3
+concept_marker_count: 4
+expanded_reference_count: 0
+formula_confidence:
+  high: 2
+  medium: 1
 ---
 
 # Projections
@@ -92,3 +110,85 @@ Within “Linear Operators and Their Properties,” this section develops the to
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Projections：complete mathematical theory card
+
+> 中文: **Projections**
+
+## Source and coverage
+
+- **Source location:** III.50 §3.5
+- **Branch:** analysis
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 3
+- **Concept markers:** 4
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. projection
+
+- **Chinese term:** projection
+- **Evidence:** PDF p.263-264; confidence `high`
+
+If the algebra is an algebra of operators on a space X , then T is called a projection .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.263 · `high`
+
+$$
+T^{2} = T
+$$
+
+- **Source transcription:** `T2= T`
+- **Context:** that T2= T. If the algebra is an algebra of operators on
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.263 · `high`
+
+$$
+T(Tx) = T^{2}x = Tx
+$$
+
+- **Source transcription:** `T(Tx) = T2x = Tx`
+- **Context:** left fixed by T (since T(Tx) = T2x = Tx). A projection
+- **Transcription note:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.263 · `medium`
+
+$$
+x-Tx
+$$
+
+- **Source transcription:** `x-Tx`
+- **Context:** is orthogonal if Tx is always orthogonal to x-Tx. This
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **orthogonal projections — orthogonal 投影** · PDF p.263
+- **idempotent — idempotent** · PDF p.263
+- **projection — projection** · PDF p.263
+- **orthogonal — orthogonal** · PDF p.263
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

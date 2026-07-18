@@ -1,0 +1,78 @@
+---
+id: index-penrose-tilings-d26a4071
+lang: en
+name: Penrose tilings
+name_other: Penrose tilings
+name_cn: Penrose tilings
+name_en: Penrose tilings
+kind: index_term
+kind_label: Printed index term
+branch: applications
+branch_name: Applications & Interdisciplinary Mathematics
+summary: 'Printed index entry from The Princeton Companion to Mathematics; source pages: 829.'
+summary_cn: 原书印刷索引词；页码：829。
+summary_en: 'Printed source-index term; pages: 829.'
+intuition: ''
+objects: []
+key_ideas: []
+questions: []
+section: Index · 829
+book_page: 829
+book_page_end: 829
+pdf_page: 852
+pdf_page_end: 852
+author: null
+level: 1
+value: 1.25
+color: '#84cc16'
+keywords:
+- Penrose tilings
+- Penrose tilings
+- '829'
+source_synopsis_en: 'Printed index entry from The Princeton Companion to Mathematics; source pages: 829.'
+outline: []
+parent: null
+parent_article: null
+content_status: printed-index-expanded
+translation_quality: mixed-draft
+source_kind: printed-index
+source_sha256: null
+source_character_count: null
+content_path: en/index/index-penrose-tilings-d26a4071.md
+index_pages:
+- 829
+index_context_count: 0
+relations:
+- target: section-application-chemistry-2-1-description-of-crystal-structure-6955ffa
+  type: indexed_at
+  label: indexed at
+  note: The printed index term “Penrose tilings” points to Description of Crystal Structure (VII.1 §2.1).
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 852
+  count: 1
+---
+
+# Penrose tilings
+
+> 中文: **Penrose tilings**
+
+## Index location
+
+- **Printed pages:** 829
+- **Provisional branch:** applications
+
+## Source contexts
+
+No stable sentence match was found; the printed page references are retained.
+
+## Linked knowledge cards
+
+- **Description of Crystal Structure** (VII.1 §2.1) → `section-application-chemistry-2-1-description-of-crystal-structure-6955ffa` · PDF p.852
+
+## Note
+
+This node comes from the printed source index. The index contains mathematical concepts, named results, people, books, and typographic variants, so the layer is optional and hidden by default.

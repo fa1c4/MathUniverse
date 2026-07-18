@@ -17,7 +17,9 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
   examples, and conceptual relationships for “Classifying.” It is indexed as part of Foundations, Logic & Set Theory and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- classification
+- all
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +43,13 @@ keywords:
 - I.4 §2
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
+- classification
+- all
 source_synopsis_en: ''
 outline: []
 parent: article-i-4-the-general-goals-of-mathematical-research
 parent_article: overview-research-goals
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 0f16160810970b01897d15142fb7010ef5ba98491d84aa530753098414305f4b
@@ -71,7 +75,7 @@ relations:
 - target: section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Classifying to Groups (1 aggregated occurrence).
+  note: The source explicitly points from Classifying to Groups (I.3 §2.1); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -79,10 +83,14 @@ relations:
   pdf_pages:
   - 75
   count: 1
+  evidence_en:
+  - If one is trying to understand a new mathematical structure, such as a group [I.3 §2.1] or a manifold [I.3 §6.9], one
+    of the first tasks is to come up with a good supply
 - target: section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Classifying to Manifolds and Differential Geometry (1 aggregated occurrence).
+  note: The source explicitly points from Classifying to Manifolds and Differential Geometry (I.3 §6.9); 1 occurrence(s) are
+    aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -90,10 +98,13 @@ relations:
   pdf_pages:
   - 75
   count: 1
+  evidence_en:
+  - If one is trying to understand a new mathematical structure, such as a group [I.3 §2.1] or a manifold [I.3 §6.9], one
+    of the first tasks is to come up with a good supply
 - target: section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Classifying to Vector Spaces (1 aggregated occurrence).
+  note: The source explicitly points from Classifying to Vector Spaces (I.3 §2.3); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -101,6 +112,18 @@ relations:
   pdf_pages:
   - 75
   count: 1
+  evidence_en:
+  - single one. For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic
+    to F n . This means that just one positive inte-
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-4-the-general-goals-of-mathematical-research-2-classifying-d248d6a
+definition_count: 2
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 2
+expanded_reference_count: 3
+formula_confidence:
+  high: 1
 ---
 
 # Classifying
@@ -137,3 +160,96 @@ Within “The General Goals of Mathematical Research,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Classifying：complete mathematical theory card
+
+> 中文: **Classifying**
+
+## Source and coverage
+
+- **Source location:** I.4 §2
+- **Branch:** foundations
+- **Definition statements:** 2
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 2
+- **Explicit references:** 3
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.75; confidence `medium`
+
+This means that just one positive integer, n , is enough to determine the space completely.
+
+### D2. classification
+
+- **Chinese term:** 分类
+- **Evidence:** PDF p.75; confidence `medium`
+
+In such a situation we say that we have a classification of the mathematical structure in question.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.75 · `high`
+
+$$
+{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4}, . . .
+$$
+
+- **Source transcription:** `{0}, F, F2, F3, F4, . . .`
+- **Context:** this case our “list” will be {0}, F, F2, F3, F4, . . . . In such
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.75 · `medium`
+
+For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n .
+
+
+## Mathematical concept inventory
+
+- **classification — 分类** · PDF p.75
+- **all — 所有** · PDF p.75
+
+## Expanded source cross-references
+
+### R1. Groups (I.3 §2.1)
+
+- **Chinese title:** Groups
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 75
+> If one is trying to understand a new mathematical structure, such as a group [I.3 §2.1] or a manifold [I.3 §6.9], one of the first tasks is to come up with a good supply
+
+### R2. Vector Spaces (I.3 §2.3)
+
+- **Chinese title:** Vector Spaces
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 75
+> single one. For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n . This means that just one positive inte-
+
+### R3. Manifolds and Differential Geometry (I.3 §6.9)
+
+- **Chinese title:** Manifolds and Differential Geometry
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 75
+> If one is trying to understand a new mathematical structure, such as a group [I.3 §2.1] or a manifold [I.3 §6.9], one of the first tasks is to come up with a good supply
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

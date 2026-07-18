@@ -17,7 +17,8 @@ summary_en: Within “Set Theory,” this section develops the topic's definitio
   for “Set Theory and the Foundation of Mathematics.” It is indexed as part of Foundations, Logic & Set Theory and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- metamathematics
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +42,12 @@ keywords:
 - IV.22 §4
 - 集合论
 - Set Theory
+- metamathematics
 source_synopsis_en: ''
 outline: []
 parent: field-set-theory
 parent_article: field-set-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 8a77941744beadb059fc63411510ebe50a0b16d0ae07f8d06ebea44a4ecde75c
@@ -63,7 +65,8 @@ relations:
 - target: section-core-axiom-2-3-relations-a58f68b
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Set Theory and the Foundation of Mathematics to Relations (1 aggregated occurrence).
+  note: The source explicitly points from Set Theory and the Foundation of Mathematics to Relations (I.2 §2.3); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +74,18 @@ relations:
   pdf_pages:
   - 645
   count: 1
+  evidence_en:
+  - rational numbers, which can be defined as equivalence classes [I.2 §2.3] of ordered pairs of integers. The ordered pair
+    (m, n) can be defined as the set
+math_content_version: 0.5.0
+source_catalog_id: section-field-set-theory-4-set-theory-and-the-foundation-of-mathematics-bd4a522
+definition_count: 0
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence:
+  medium: 1
 ---
 
 # Set Theory and the Foundation of Mathematics
@@ -105,3 +120,66 @@ Within “Set Theory,” this section develops the topic's definitions, question
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Set Theory and the Foundation of Mathematics：complete mathematical theory card
+
+> 中文: **Set Theory and the Foundation of Mathematics**
+
+## Source and coverage
+
+- **Source location:** IV.22 §4
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 1
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. definition · PDF p.645 · `medium`
+
+$$
+{m, {m, n}}
+$$
+
+- **Source transcription:** `{m, {m, n}}`
+- **Context:** {m, {m, n}}, integers can be defined as equivalence
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.645 · `medium`
+
+It is important, however, to convince oneself that in principle it can be done.
+
+
+## Mathematical concept inventory
+
+- **metamathematics — metamathematics** · PDF p.645
+
+## Expanded source cross-references
+
+### R1. Relations (I.2 §2.3)
+
+- **Chinese title:** Relations
+- **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 645
+> rational numbers, which can be defined as equivalence classes [I.2 §2.3] of ordered pairs of integers. The ordered pair (m, n) can be defined as the set
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

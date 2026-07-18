@@ -15,7 +15,13 @@ summary_en: Within “Mathematics and Art,” this section introduces the settin
   It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Codex
+- Ambassadors
+- Judith Beheading Holofernes
+- Géométrie Descrip
+- tive
+- De Divina Proportione
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +45,17 @@ keywords:
 - VII.14 §1
 - 数学与艺术
 - Mathematics and Art
+- Codex
+- Ambassadors
+- Judith Beheading Holofernes
+- Géométrie Descrip
+- tive
+- De Divina Proportione
 source_synopsis_en: ''
 outline: []
 parent: application-art
 parent_article: application-art
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 04132744cf67cd846aeca5488e2d7bb2ad696bdab6ae42700ddaa1a2b89dd1cf
@@ -61,7 +73,7 @@ relations:
 - target: section-article-ii-2-geometry-6-the-shift-of-focus-around-1800-1648a1f
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“引言”中显式指向“1800 年前后的重心转移”（聚合 1 次）。
+  note: 原书从“引言”显式引用“The Shift of Focus around 1800（II.2 §6）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -69,6 +81,17 @@ relations:
   pdf_pages:
   - 967
   count: 1
+  evidence_en:
+  - understanding of the fourth dimension and of noneuclidean geometry [II.2 §§6-10]. In doing so, they left behind their
+    earlier training and heritage, which
+math_content_version: 0.5.0
+source_catalog_id: section-application-art-1-introduction-10125b0
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 6
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # 引言
@@ -103,3 +126,62 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：完整数学理论卡
+
+> English: **Introduction**
+
+## 来源与覆盖
+
+- **原书位置:** VII.14 §1
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 1
+- **公式:** 0
+- **概念标记:** 6
+- **显式引用:** 1
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.967-968 · `high`
+
+**中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> 1412-92), who, having made a transcription of Jacopo of Cremona’s Latin translation of Archimedes’ Codex A , wrote out his own mathematical theories of perspective; Hans Holbein’s (1497-1543) Ambassadors (1533), which illustrates how an artist can use a distorted variation on mathematical perspective to fool the eye (anamorphosis); Artemesia Gentileschi’s (1593-1652) deliberate correction of a smattering of blood in her first version of Judith Beheading Holofernes (1612-13) to a parabolic arc of blood in the second version (1620) to match a sketch that her friend, scientist, court mathematician, and amateur painter Galileo Galilei (1564-1642) had made as a study for his as yet unpublished law of projectile…
+
+
+## 数学概念清单
+
+- **Codex — Codex A** · PDF p.967
+- **Ambassadors — Ambassadors** · PDF p.967
+- **Judith Beheading Holofernes — Judith Beheading Holofernes** · PDF p.967
+- **Géométrie Descrip — Géométrie Descrip-** · PDF p.967
+- **tive — tive** · PDF p.967
+- **De Divina Proportione — De Divina Proportione** · PDF p.968
+
+## 展开的原书交叉引用
+
+### R1. The Shift of Focus around 1800 (II.2 §6)
+
+- **对应英文:** The Shift of Focus around 1800
+- **图谱节点:** `section-article-ii-2-geometry-6-the-shift-of-focus-around-1800-1648a1f`
+- **出现次数:** 1
+- **证据 PDF 页:** 967
+> 原文在 PDF 第 967 页显式引用“The Shift of Focus around 1800（II.2 §6）”。
+
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

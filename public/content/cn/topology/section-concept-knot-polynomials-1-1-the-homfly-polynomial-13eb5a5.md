@@ -15,7 +15,10 @@ summary_en: Within “Knot Polynomials,” this section develops the topic's def
   relationships for “The HOMFLY Polynomial.” It is indexed as part of Topology and connected to the source hierarchy and every
   explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- skein 关系
+- positive
+- negative
 key_ideas: []
 questions:
 - 两个空间是否可连续变形为彼此？
@@ -39,11 +42,14 @@ keywords:
 - III.44 §1.1
 - 结多项式
 - Knot Polynomials
+- skein 关系
+- positive
+- negative
 source_synopsis_en: ''
 outline: []
 parent: section-concept-knot-polynomials-1-knots-and-links-c27b132
 parent_article: concept-knot-polynomials
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 276a785a44036a831d40b108da42f5209ba9cd037d44745bd4a252671c8452da
@@ -58,6 +64,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-knot-polynomials-1-1-the-homfly-polynomial-13eb5a5
+definition_count: 1
+theory_statement_count: 2
+formula_count: 3
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence:
+  high: 3
 ---
 
 # HOMFLY 多项式
@@ -91,3 +106,99 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# The HOMFLY Polynomial：完整数学理论卡
+
+> English: **The HOMFLY Polynomial**
+
+## 来源与覆盖
+
+- **原书位置:** III.44 §1.1
+- **数学分支:** topology
+- **定义陈述:** 1
+- **理论陈述:** 2
+- **公式:** 3
+- **概念标记:** 3
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. Definition 1
+
+- **英文术语:** Definition 1
+- **证据位置:** PDF p.248-249; confidence `medium`
+
+**中文结构化表述：** “”的严格含义由下列英文陈述给出。
+
+**原文严谨表述：**
+
+> This means that equation (2) holds whenever three links have identical diagrams except near one crossing where they are as follows L - L 0 L + then this equation holds.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.249 · `high`
+
+$$
+P(unknot) = 1
+$$
+
+- **原始转写:** `P(unknot) = 1`
+- **英文上下文:** ables v and z (allowing both positive and negative powers of v and z). The polynomials are such that and there is a linear skein relation v-1P(L+) -vP(L-) = zP(L0).
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.249 · `high`
+
+$$
+v^{- 1} P(L_{+}) -vP(L_{-}) = zP(L_{0}).
+$$
+
+- **原始转写:** `v-1P(L+) -vP(L-) = zP(L0).`
+- **英文上下文:** P(unknot) = 1 and there is a linear skein relation This means that equation (2) holds whenever three links have identical diagrams except near one crossing
+- **转写说明:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.249 · `high`
+
+$$
+L_{+} L_{-}
+$$
+
+- **原始转写:** `L+L-`
+- **英文上下文:** links have identical diagrams except near one crossing where they are as follows then this equation holds. This turns out to be good notation, although one
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.248-249 · `medium`
+
+**中文导读：** 这是“The HOMFLY Polynomial”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v .
+
+### T2. 定理 · PDF p.248-249 · `high`
+
+**中文导读：** 这是“The HOMFLY Polynomial”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> The theorem that underpins this theory, which is not at all obvious, is that it is possible to assign such polynomials to oriented links in a coherent fashion, uniquely, independent of any choice of a link’s diagram.
+
+
+## 数学概念清单
+
+- **skein 关系 — skein relation** · PDF p.249
+- **positive — positive** · PDF p.249
+- **negative — negative** · PDF p.249
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

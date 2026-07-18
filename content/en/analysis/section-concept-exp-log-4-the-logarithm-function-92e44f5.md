@@ -17,7 +17,8 @@ summary_en: Within “The Exponential and Logarithmic Functions,” this section
   examples, and conceptual relationships for “The Logarithm Function.” It is indexed as part of Analysis and connected to
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- then
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +42,12 @@ keywords:
 - III.25 §4
 - 指数函数与对数函数
 - The Exponential and Logarithmic Functions
+- then
 source_synopsis_en: ''
 outline: []
 parent: concept-exp-log
 parent_article: concept-exp-log
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 2f9f308bb9db8b3178aefb5f576458e210cf13d8b13864229d172b5b558dbc69
@@ -60,6 +62,17 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-exp-log-4-the-logarithm-function-92e44f5
+definition_count: 0
+theory_statement_count: 1
+formula_count: 10
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence:
+  low: 3
+  high: 6
+  medium: 1
 ---
 
 # The Logarithm Function
@@ -92,3 +105,149 @@ Within “The Exponential and Logarithmic Functions,” this section develops th
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Logarithm Function：complete mathematical theory card
+
+> 中文: **The Logarithm Function**
+
+## Source and coverage
+
+- **Source location:** III.25 §4
+- **Branch:** analysis
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 10
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. definition · PDF p.225 · `low`
+
+$$
+\exp(b) (s) + \log(t). Write s = \exp(a) and t =
+$$
+
+- **Source transcription:** `exp(b)(s) + log(t). Write s = exp(a) and t =`
+- **Context:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
+- **Transcription note:** expression appears truncated
+
+### F2. definition · PDF p.225 · `high`
+
+$$
+\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), and(b))
+$$
+
+- **Source transcription:** `log(st)(s) = === a log log a, log +(( b.expexp(t)(a)(a = + b exp b)), and(b))`
+- **Context:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
+- **Transcription note:** clean mathematical typography
+
+### F3. definition · PDF p.225 · `high`
+
+$$
+(1) = 2\pi
+$$
+
+- **Source transcription:** `(1) = 2π`
+- **Context:** what is log(1)? Normally we would like to say 0, but we could, perversely, say that 1 = e2πiand claim that Because of this difficulty, there is no single best way to define the logarithmic function on the entire com-
+- **Transcription note:** clean mathematical typography
+
+### F4. inequality · PDF p.225 · `high`
+
+$$
+\le \theta < 2\pi ,
+$$
+
+- **Source transcription:** `⩽θ < 2π,`
+- **Context:** vention is to write z = reiθwith r > 0 and 0 ⩽θ < 2π,
+- **Transcription note:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.225 · `high`
+
+$$
+t = \exp(u).
+$$
+
+- **Source transcription:** `t = exp(u).`
+- **Context:** exp. That is, if t is a positive real number, then the statement u = log(t) is equivalent to the (ii) Let t be a positive real number. Then t
+- **Transcription note:** clean mathematical typography
+
+### F6. equation-or-identity · PDF p.225 · `low`
+
+$$
+(t) =
+$$
+
+- **Source transcription:** `(t) =`
+- **Context:** dx x . 2x2 + 1 3x3 -· · · .
+- **Transcription note:** expression appears truncated
+
+### F7. definition · PDF p.225 · `high`
+
+$$
+x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot .
+$$
+
+- **Source transcription:** `2x2 + 13x3 -· · · .`
+- **Context:** x . log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
+- **Transcription note:** clean mathematical typography
+
+### F8. definition · PDF p.225 · `high`
+
+$$
+|x| < 1 then \log(1 + x) = x -^{1}
+$$
+
+- **Source transcription:** `|x| < 1 then log(1 + x) = x -1`
+- **Context:** 2x2 + 1 3x3 -· · · . This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
+- **Transcription note:** clean mathematical typography
+
+### F9. definition · PDF p.225 · `medium`
+
+$$
+(1/t).
+$$
+
+- **Source transcription:** `(1/t).`
+- **Context:** log(t) can be defined as -log(1/t).
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F10. equation-or-identity · PDF p.225 · `low`
+
+$$
+(st) =
+$$
+
+- **Source transcription:** `(st) =`
+- **Context:** functional equation for exp, namely log(st) = log(s) +
+- **Transcription note:** expression appears truncated
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.225 · `high`
+
+Remarkably, this difficulty, far from being a blow to mathematics, is an entirely positive phenomenon that lies behind several remarkable theorems in complex analysis, such as Cauchy’s residue theorem, which allows one to evaluate very general path integrals.
+
+
+## Mathematical concept inventory
+
+- **then — then** · PDF p.225
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,10 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
   examples, and conceptual relationships for “Substructures.” It is indexed as part of Foundations, Logic & Set Theory and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- product group
+- subfields
+- closed
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +44,14 @@ keywords:
 - I.3 §3.1
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
+- product group
+- subfields
+- closed
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-3-some-fundamental-mathematical-definitions-3-creating-new-structures-out-of-old-ones-20093e4
 parent_article: overview-fundamental-definitions
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ae597acd796973327d51cdd18711b48b6977f21dfc9f2ec90ead4e21be5f1dcf
@@ -63,7 +69,8 @@ relations:
 - target: result-fundamental-algebra
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Substructures to Fundamental Theorem of Algebra (1 aggregated occurrence).
+  note: The source explicitly points from Substructures to The Fundamental Theorem of Algebra (V.13); 1 occurrence(s) are
+    aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +78,13 @@ relations:
   pdf_pages:
   - 46
   count: 1
+  evidence_en:
+  - to encounter in the set of all positive integers. As for fields, the fundamental theorem of algebra [V.13] tells us that
+    every polynomial equation has a solution
 - target: concept-rings-ideals-modules
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Substructures to Rings, Ideals, and Modules (1 aggregated occurrence).
+  note: The source explicitly points from Substructures to Rings, Ideals, and Modules (III.81); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,10 +92,13 @@ relations:
   pdf_pages:
   - 46
   count: 1
+  evidence_en:
+  - subgroups, vector spaces have subspaces, rings have subrings (and also ideals [III.81]), and so on. If the property defining
+    the substructure Y is a sufficiently
 - target: section-field-dynamics-2-8-the-mandelbrot-set-m-c706f9b
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Substructures to The Mandelbrot Set M (1 aggregated occurrence).
+  note: The source explicitly points from Substructures to The Mandelbrot Set M (IV.14 §2.8); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -93,6 +106,17 @@ relations:
   pdf_pages:
   - 46
   count: 1
+  evidence_en:
+  - interesting set, but it has subsets, such as the mandelbrot set [IV.14 §2.8], to give just one example, that are still
+    far from fully understood.
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-3-some-fundamental-mathematical-definitions-3-1-substructures-69bedc4
+definition_count: 0
+theory_statement_count: 2
+formula_count: 0
+concept_marker_count: 3
+expanded_reference_count: 3
+formula_confidence: {}
 ---
 
 # Substructures
@@ -128,3 +152,77 @@ Within “Some Fundamental Mathematical Definitions,” this section develops th
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Substructures：complete mathematical theory card
+
+> 中文: **Substructures**
+
+## Source and coverage
+
+- **Source location:** I.3 §3.1
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 2
+- **Formulae:** 0
+- **Concept markers:** 3
+- **Explicit references:** 3
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.46 · `medium`
+
+But a moment’s further thought shows that it certainly can: for example, the set of all prime numbers contains fascinating mysteries of a kind that one does not expect to encounter in the set of all positive integers.
+
+### T2. Theorem · PDF p.46 · `high`
+
+As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C .
+
+
+## Mathematical concept inventory
+
+- **product group — product 群** · PDF p.46
+- **subfields — subfields** · PDF p.46
+- **closed — closed** · PDF p.46
+
+## Expanded source cross-references
+
+### R1. Rings, Ideals, and Modules (III.81)
+
+- **Chinese title:** 环、理想与模
+- **Graph node:** `concept-rings-ideals-modules`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 46
+> subgroups, vector spaces have subspaces, rings have subrings (and also ideals [III.81]), and so on. If the property defining the substructure Y is a sufficiently
+
+### R2. The Mandelbrot Set M (IV.14 §2.8)
+
+- **Chinese title:** The Mandelbrot Set M
+- **Graph node:** `section-field-dynamics-2-8-the-mandelbrot-set-m-c706f9b`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 46
+> interesting set, but it has subsets, such as the mandelbrot set [IV.14 §2.8], to give just one example, that are still far from fully understood.
+
+### R3. The Fundamental Theorem of Algebra (V.13)
+
+- **Chinese title:** 代数基本定理
+- **Graph node:** `result-fundamental-algebra`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 46
+> to encounter in the set of all positive integers. As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

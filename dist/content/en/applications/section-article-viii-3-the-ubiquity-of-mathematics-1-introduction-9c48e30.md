@@ -17,7 +17,11 @@ summary_en: Within “The Ubiquity of Mathematics,” this section introduces th
   It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- mental
+- cate-
+- nary
+- the Euler-Lagrange equations
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +45,15 @@ keywords:
 - VIII.3 §1
 - 数学的无处不在
 - The Ubiquity of Mathematics
+- mental
+- cate-
+- nary
+- the Euler-Lagrange equations
 source_synopsis_en: ''
 outline: []
 parent: article-viii-3-the-ubiquity-of-mathematics
 parent_article: method-ubiquity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: bb30f771389cddfe32ba0a842aa17c26b2d8241eec1a76f1fe55a560a6f5bc73
@@ -63,7 +71,8 @@ relations:
 - target: field-general-relativity
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to General Relativity and the Einstein Equations (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to General Relativity and the Einstein Equations (IV.13); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +80,13 @@ relations:
   pdf_pages:
   - 1000
   count: 1
+  evidence_en:
+  - the equivalence of gravitational and accelerational inertia that lies at the heart of general relativity [IV.13]; and
+    when we run a tap fast into a kitchen sink we see
 - target: section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to Partial Differential Equations (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to Partial Differential Equations (I.3 §5.4); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,10 +94,12 @@ relations:
   pdf_pages:
   - 1000
   count: 1
+  evidence_en:
+  - behaved solutions of a certain partial differential equation [I.3 §5.4]. Because mathematics and physics are so interlinked,
 - target: concept-variational-methods
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to Variational Methods (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to Variational Methods (III.94); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -93,6 +107,17 @@ relations:
   pdf_pages:
   - 1000
   count: 1
+  evidence_en:
+  - 'time, the technique used is the calculus of variations [III.94]: the curve is the one that minimizes the potential energy
+    of the chain, and the calculus of vari-'
+math_content_version: 0.5.0
+source_catalog_id: section-article-viii-3-the-ubiquity-of-mathematics-1-introduction-9c48e30
+definition_count: 2
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 4
+expanded_reference_count: 3
+formula_confidence: {}
 ---
 
 # Introduction
@@ -129,3 +154,87 @@ Within “The Ubiquity of Mathematics,” this section introduces the setting, m
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：complete mathematical theory card
+
+> 中文: **Introduction**
+
+## Source and coverage
+
+- **Source location:** VIII.3 §1
+- **Branch:** applications
+- **Definition statements:** 2
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 4
+- **Explicit references:** 3
+
+## Rigorous definitions and definitional statements
+
+### D1. nary
+
+- **Chinese term:** nary
+- **Evidence:** PDF p.1000; confidence `high`
+
+(It is called a catenary .
+
+### D2. the Euler-Lagrange equations
+
+- **Chinese term:** 欧拉-拉格朗日方程
+- **Evidence:** PDF p.1000; confidence `medium`
+
+In general, the differential equations that arise from this technique are called the Euler-Lagrange equations .) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.1000 · `high`
+
+Introduction We live surrounded by mathematics: when we open a door or use a nutcracker, we exploit archimedes’ [VI.3] law of the lever; when a bus goes around the corner, we experience at first hand newton ’s [VI.14] law that a body continues to travel in uniform motion in a straight line unless acted on by an external force; when we use a rapidly accelerating elevator, we can feel for ourselves the equivalence of gravitational and accelerational inertia that lies at the heart of general relativity [IV.13]; and when we run a tap fast into a kitchen sink we see a thin and flat circle of water with a clear boundary, which is the chaotic “hydraulic jump” between two wellbehaved solutions of a certain partial…
+
+
+## Mathematical concept inventory
+
+- **mental — mental** · PDF p.1000
+- **cate- — cate** · PDF p.1000
+- **nary — nary** · PDF p.1000
+- **the Euler-Lagrange equations — 欧拉-拉格朗日方程** · PDF p.1000
+
+## Expanded source cross-references
+
+### R1. Partial Differential Equations (I.3 §5.4)
+
+- **Chinese title:** 偏微分方程
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 1000
+> behaved solutions of a certain partial differential equation [I.3 §5.4]. Because mathematics and physics are so interlinked,
+
+### R2. Variational Methods (III.94)
+
+- **Chinese title:** 变分方法
+- **Graph node:** `concept-variational-methods`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 1000
+> time, the technique used is the calculus of variations [III.94]: the curve is the one that minimizes the potential energy of the chain, and the calculus of vari-
+
+### R3. General Relativity and the Einstein Equations (IV.13)
+
+- **Chinese title:** 广义相对论与爱因斯坦方程
+- **Graph node:** `field-general-relativity`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 1000
+> the equivalence of gravitational and accelerational inertia that lies at the heart of general relativity [IV.13]; and when we run a tap fast into a kitchen sink we see
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

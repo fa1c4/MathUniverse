@@ -15,7 +15,16 @@ summary_en: 'Within “Numerical Analysis,” this section focuses on computatio
   for “Appendix: Some Major Numerical Algorithms.” It is indexed as part of Computation, Algorithms & Numerics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.'
 intuition: ''
-objects: []
+objects:
+- Acta Numerica
+- 数值优化
+- 近似理论与方法
+- Difference Meth
+- Initial-Value 问题的ods
+- 椭圆的有限元法
+- 问题
+- Matrix Computations
+- 求解常微分方程
 key_ideas: []
 questions:
 - 问题是否可计算？
@@ -39,11 +48,20 @@ keywords:
 - IV.21 §8
 - 数值分析
 - Numerical Analysis
+- Acta Numerica
+- 数值优化
+- 近似理论与方法
+- Difference Meth
+- Initial-Value 问题的ods
+- 椭圆的有限元法
+- 问题
+- Matrix Computations
+- 求解常微分方程
 source_synopsis_en: ''
 outline: []
 parent: field-numerical-analysis
 parent_article: field-numerical-analysis
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d866b25add7f6e77dfe3a27c1b9663912747a1fa795ecbe787bf0e40e236d34e
@@ -58,6 +76,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-numerical-analysis-8-appendix-some-major-numerical-algorithms-2cf75b3
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 9
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 附录：若干主要数值算法
@@ -91,3 +117,53 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Appendix: Some Major Numerical Algorithms：完整数学理论卡
+
+> English: **Appendix: Some Major Numerical Algorithms**
+
+## 来源与覆盖
+
+- **原书位置:** IV.21 §8
+- **数学分支:** computation
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 9
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **Acta Numerica — Acta Numerica** · PDF p.638
+- **数值优化 — Numerical Optimization** · PDF p.638
+- **近似理论与方法 — Approximation Theory and Methods** · PDF p.638
+- **Difference Meth — Difference Meth-** · PDF p.638
+- **Initial-Value 问题的ods — ods for Initial-Value Problems** · PDF p.638
+- **椭圆的有限元法 — The Finite Element Method for Elliptic** · PDF p.638
+- **问题 — Problems** · PDF p.638
+- **Matrix Computations — Matrix Computations** · PDF p.638
+- **求解常微分方程 — Solving Ordinary Differential Equations** · PDF p.638
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

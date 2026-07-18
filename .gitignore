@@ -11,3 +11,7 @@ build/book_articles.full.json
 build/*.private.json
 config/title_translations.user.json
 config/content_enrichment.user.json
+build/*_full.json
+build/*.tmp.json
+build/*.noindex.json
+reports/*_noindex.md

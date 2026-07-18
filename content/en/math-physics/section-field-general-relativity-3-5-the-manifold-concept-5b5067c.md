@@ -17,7 +17,8 @@ summary_en: Within “General Relativity and the Einstein Equations,” this sec
   examples, and conceptual relationships for “The Manifold Concept.” It is indexed as part of Mathematical Physics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- the pair ( M
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +42,12 @@ keywords:
 - IV.13 §3.5
 - 广义相对论与爱因斯坦方程
 - General Relativity and the Einstein Equations
+- the pair ( M
 source_synopsis_en: ''
 outline: []
 parent: section-field-general-relativity-3-from-special-to-general-relativity-0eb06e3
 parent_article: field-general-relativity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: a0447f1d4dee049a92c74d5a7f7625d97a1038523b9630882e52139e3567c41b
@@ -63,7 +65,8 @@ relations:
 - target: section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from The Manifold Concept to Manifolds and Differential Geometry (1 aggregated occurrence).
+  note: The source explicitly points from The Manifold Concept to Manifolds and Differential Geometry (I.3 §6.9); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +74,17 @@ relations:
   pdf_pages:
   - 512
   count: 1
+  evidence_en:
+  - mannian or Lorentzian metrics naturally live is a manifold [I.3 §6.9]. Manifolds are the structures obtained by consistently
+    smoothly pasting together local coordi-
+math_content_version: 0.5.0
+source_catalog_id: section-field-general-relativity-3-5-the-manifold-concept-5b5067c
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # The Manifold Concept
@@ -105,3 +119,58 @@ Within “General Relativity and the Einstein Equations,” this section develop
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Manifold Concept：complete mathematical theory card
+
+> 中文: **The Manifold Concept**
+
+## Source and coverage
+
+- **Source location:** IV.13 §3.5
+- **Branch:** math-physics
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. the pair ( M
+
+- **Chinese term:** pair ( M
+- **Evidence:** PDF p.512; confidence `medium`
+
+We call the pair ( M , g ) a Lorentzian manifold .
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **the pair ( M — pair ( M** · PDF p.512
+
+## Expanded source cross-references
+
+### R1. Manifolds and Differential Geometry (I.3 §6.9)
+
+- **Chinese title:** Manifolds and Differential Geometry
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 512
+> mannian or Lorentzian metrics naturally live is a manifold [I.3 §6.9]. Manifolds are the structures obtained by consistently smoothly pasting together local coordi-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

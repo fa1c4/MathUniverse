@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: application-biology
 parent_article: application-biology
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: a56e1c021c8686cc880344fae8e176915dc46029c5818113c26ceda0f3e0057c
@@ -63,7 +63,8 @@ relations:
 - target: application-medical-statistics
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Mathematics in Medicine to Mathematics and Medical Statistics (1 aggregated occurrence).
+  note: The source explicitly points from Mathematics in Medicine to Mathematics and Medical Statistics (VII.11); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +72,16 @@ relations:
   pdf_pages:
   - 870
   count: 1
+  evidence_en:
+  - ics and medicine, see mathematics and medical statistics [VII.11]. Conclusions
+math_content_version: 0.5.0
+source_catalog_id: section-application-biology-10-mathematics-in-medicine-58b8f4a
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Mathematics in Medicine
@@ -105,3 +116,52 @@ Within “Mathematical Biology,” this section develops the topic's definitions
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Mathematics in Medicine：complete mathematical theory card
+
+> 中文: **Mathematics in Medicine**
+
+## Source and coverage
+
+- **Source location:** VII.2 §10
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Mathematics and Medical Statistics (VII.11)
+
+- **Chinese title:** 医学统计
+- **Graph node:** `application-medical-statistics`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 870
+> ics and medicine, see mathematics and medical statistics [VII.11]. Conclusions
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

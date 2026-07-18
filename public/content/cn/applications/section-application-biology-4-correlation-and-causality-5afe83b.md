@@ -15,7 +15,10 @@ summary_en: Within “Mathematical Biology,” this section develops the topic's
   relationships for “Correlation and Causality.” It is indexed as part of Applications & Interdisciplinary Mathematics and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- networks
+- microarrays
+- molecular 动力系统
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +42,14 @@ keywords:
 - VII.2 §4
 - 数学生物学
 - Mathematical Biology
+- networks
+- microarrays
+- molecular 动力系统
 source_synopsis_en: ''
 outline: []
 parent: application-biology
 parent_article: application-biology
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 19dcac9b4983dd9870f10d393309a3456d6b2d1b73ab354ef7eeb39cf7b09845
@@ -58,6 +64,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-biology-4-correlation-and-causality-5afe83b
+definition_count: 1
+theory_statement_count: 0
+formula_count: 2
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
+  medium: 1
 ---
 
 # 相关性与因果性
@@ -91,3 +107,78 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Correlation and Causality：完整数学理论卡
+
+> English: **Correlation and Causality**
+
+## 来源与覆盖
+
+- **原书位置:** VII.2 §4
+- **数学分支:** applications
+- **定义陈述:** 1
+- **理论陈述:** 0
+- **公式:** 2
+- **概念标记:** 3
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. Definition 1
+
+- **英文术语:** Definition 1
+- **证据位置:** PDF p.863-864; confidence `medium`
+
+**中文结构化表述：** “”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> This does not mean that population studies or microarray data are unimportant.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.864 · `high`
+
+$$
+E_{i,j} (x_{i}, x_{j})
+$$
+
+- **原始转写:** `Ei,j(xi, xj)`
+- **英文上下文:** Ei,j(xi, xj), due to their pairwise interaction. This could
+- **转写说明:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.864 · `medium`
+
+$$
+E(x) \equiv
+$$
+
+- **原始转写:** `E(x) ≡`
+- **英文上下文:** cal formulation of quantum effects. The total potential ulation all live near the point Y on the surface, we will discover in our population study that gene A is of motion take the form
+- **转写说明:** fragment, residual prose, or long multi-line expression
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **networks — networks** · PDF p.863
+- **microarrays — microarrays** · PDF p.863
+- **molecular 动力系统 — molecular dynamics** · PDF p.864
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

@@ -15,7 +15,11 @@ summary_en: Within “The Mathematics of Traffic in Networks,” this section de
   and conceptual relationships for “Network Structure.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- 矩阵
+- flow
+- delay
+- much
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +43,15 @@ keywords:
 - VII.4 §2
 - 网络流量数学
 - The Mathematics of Traffic in Networks
+- 矩阵
+- flow
+- delay
+- much
 source_synopsis_en: ''
 outline: []
 parent: application-network-traffic
 parent_article: application-network-traffic
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 90b6e68129e6dace2a636d1f6bf922ad682dbc366da2affc272aa30354a2269b
@@ -58,6 +66,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-network-traffic-2-network-structure-ee5fb68
+definition_count: 0
+theory_statement_count: 0
+formula_count: 7
+concept_marker_count: 4
+expanded_reference_count: 0
+formula_confidence:
+  high: 5
+  low: 2
 ---
 
 # 网络结构
@@ -91,3 +109,119 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Network Structure：完整数学理论卡
+
+> English: **Network Structure**
+
+## 来源与覆盖
+
+- **原书位置:** VII.4 §2
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 7
+- **概念标记:** 4
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.887 · `high`
+
+$$
+D_{j}(y_{j})
+$$
+
+- **原始转写:** `Dj(yj)`
+- **英文上下文:** Let Dj(yj) be the delay along link j when the flow
+- **转写说明:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.887 · `high`
+
+$$
+x = (x_{r} , r \in R)
+$$
+
+- **原始转写:** `x = (xr , r ∈R)`
+- **英文上下文:** x = (xr , r ∈R), and we can think of this sequence
+- **转写说明:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.887 · `low`
+
+$$
+A_{jr} =
+$$
+
+- **原始转写:** `Ajr =`
+- **英文上下文:** link 5. In general, since Ajr = 1 when a route r passes
+- **转写说明:** expression appears truncated
+
+### F4. equation-or-identity · PDF p.887 · `low`
+
+$$
+y_{j} =
+$$
+
+- **原始转写:** `yj =`
+- **英文上下文:** use it, is \sum Ajr xr , j ∈J.
+- **转写说明:** expression appears truncated
+
+### F5. mathematical-expression · PDF p.887 · `high`
+
+$$
+j_{r \in R} \in J.
+$$
+
+- **原始转写:** `r∈Rj ∈J.`
+- **英文上下文:** yj = Ajr xr , Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
+- **转写说明:** clean mathematical typography
+
+### F6. mathematical-expression · PDF p.887 · `high`
+
+$$
+(y_{j}, j \in J)
+$$
+
+- **原始转写:** `(yj, j ∈J)`
+- **英文上下文:** Again, the numbers (yj, j ∈J) can be thought of
+- **转写说明:** clean mathematical typography
+
+### F7. matrix · PDF p.887 · `high`
+
+$$
+y = Ax.
+$$
+
+- **原始转写:** `y = Ax.`
+- **英文上下文:** as forming a vector. The above equations can then be represented succinctly in matrix form as We expect the level of congestion at a link to depend on the total flow through the link, and we expect this
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **矩阵 — matrix** · PDF p.886
+- **flow — flow** · PDF p.887
+- **delay — delay** · PDF p.887
+- **much — much** · PDF p.887
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

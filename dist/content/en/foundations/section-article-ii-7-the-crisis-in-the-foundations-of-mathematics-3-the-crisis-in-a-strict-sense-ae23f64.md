@@ -17,7 +17,12 @@ summary_en: Within “The Crisis in the Foundations of Mathematics,” this sect
   examples, and conceptual relationships for “The Crisis in a Strict Sense.” It is indexed as part of Foundations, Logic &
   Set Theory and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Mathematische Zeitschrift
+- Verhandelingen
+- Das Kontinuum
+- Principia
+- Mathematica
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +46,16 @@ keywords:
 - II.7 §3
 - 数学基础危机
 - The Crisis in the Foundations of Mathematics
+- Mathematische Zeitschrift
+- Verhandelingen
+- Das Kontinuum
+- Principia
+- Mathematica
 source_synopsis_en: ''
 outline: []
 parent: article-ii-7-the-crisis-in-the-foundations-of-mathematics
 parent_article: history-foundations-crisis
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: adae24e1772d07bd542d6e42b1f4a2864d1e47a3ad3894f96910b084e7f9a3ff
@@ -60,6 +70,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-7-the-crisis-in-the-foundations-of-mathematics-3-the-crisis-in-a-strict-sense-ae23f64
+definition_count: 1
+theory_statement_count: 2
+formula_count: 0
+concept_marker_count: 5
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # The Crisis in a Strict Sense
@@ -93,3 +111,62 @@ Within “The Crisis in the Foundations of Mathematics,” this section develops
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Crisis in a Strict Sense：complete mathematical theory card
+
+> 中文: **The Crisis in a Strict Sense**
+
+## Source and coverage
+
+- **Source location:** II.7 §3
+- **Branch:** foundations
+- **Definition statements:** 1
+- **Theory statements:** 2
+- **Formulae:** 0
+- **Concept markers:** 5
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.172; confidence `medium`
+
+The crisis pointed toward a “dissolution” of the old state of analysis, by means of Brouwer’s “revolution.” Weyl’s paper was meant as a propaganda pamphlet to rouse the sleepers, and it certainly did.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Axiom · PDF p.172 · `high`
+
+Set theory and, by implication, classical analysis had been criticized for their reliance on impredicative definitions and for their strong existential assumptions (in particular, the axiom of choice, of which extensive use was made by sierpi´nski [VI.77] in 1918).
+
+### T2. Theory statement · PDF p.172 · `medium`
+
+No one had questioned the traditional ways of reasoning about the natural numbers: classical logic, in particular the use of quantifiers and the principle of the excluded middle, had been used in this context without hesitation.
+
+
+## Mathematical concept inventory
+
+- **Mathematische Zeitschrift — Mathematische Zeitschrift** · PDF p.172
+- **Verhandelingen — Verhandelingen** · PDF p.172
+- **Das Kontinuum — Das Kontinuum** · PDF p.172
+- **Principia — Principia** · PDF p.172
+- **Mathematica — Mathematica** · PDF p.172
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

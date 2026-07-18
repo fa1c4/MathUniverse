@@ -15,7 +15,8 @@ summary_en: Within “Numeracy,” this section develops the topic's definitions
   for “Numeracy and Gender.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Enki与世界 Order
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +40,12 @@ keywords:
 - VIII.4 §5
 - 数感与计算素养
 - Numeracy
+- Enki与世界 Order
 source_synopsis_en: ''
 outline: []
 parent: article-viii-4-numeracy
 parent_article: method-numeracy
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 75a02e7c950d578a5cb0e7bdb6c766f21e13b3f5321180d14e5c1b242900c810
@@ -58,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-viii-4-numeracy-5-numeracy-and-gender-79102b9
+definition_count: 0
+theory_statement_count: 3
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 数感与性别
@@ -91,3 +101,62 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Numeracy and Gender：完整数学理论卡
+
+> English: **Numeracy and Gender**
+
+## 来源与覆盖
+
+- **原书位置:** VIII.4 §5
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 3
+- **公式:** 0
+- **概念标记:** 1
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.1011-1012 · `high`
+
+**中文导读：** 这是“Numeracy and Gender”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> This was not merely a literary trope: law codes promulgated by real-life Babylonian kings often began with prologues claiming that they would uphold fairness in commercial measuring, weighing, and counting, and included provisions for punishing metrological fraud.
+
+### T2. 公式性陈述 · PDF p.1011-1012 · `medium`
+
+**中文导读：** 这是“Numeracy and Gender”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Further, the personal seals of fourteenth-century b.c.e. royal land surveyors were often dedicated to Nin-sumun, the divine mother of the legendary hero Gilgamesh: for them the numerate goddess who bestows numerate justice was no school story but at the very heart of their professional self-identity.
+
+### T3. 理论陈述 · PDF p.1011-1012 · `medium`
+
+**中文导读：** 这是“Numeracy and Gender”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Yet: Every garment knitted to fit a particular body depends on the principle of ratio.
+
+
+## 数学概念清单
+
+- **Enki与世界 Order — Enki and the World Order** · PDF p.1011
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

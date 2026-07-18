@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: concept-duality
 parent_article: concept-duality
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 3a4f9d75a804908e12673d70dcd70fc53d0d3130dc3c3e2f7aa07d28d79cda61
@@ -63,7 +63,8 @@ relations:
 - target: concept-calabi-yau
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Further Examples Discussed in This Book to Calabi–Yau Manifolds (1 aggregated occurrence).
+  note: The source explicitly points from Further Examples Discussed in This Book to Calabi-Yau Manifolds (III.6); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,11 +72,14 @@ relations:
   pdf_pages:
   - 213
   count: 1
+  evidence_en:
+  - '[IV.16] discusses an astonishing (and still largely conjectural) duality between calabi-yau manifolds [III.6] and so-called
+    “mirror manifolds.” Often the mirror'
 - target: concept-differential-forms
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Further Examples Discussed in This Book to Differential Forms and Integration (1
-    aggregated occurrence).
+  note: The source explicitly points from Further Examples Discussed in This Book to Differential Forms and Integration (III.16);
+    1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -83,10 +87,14 @@ relations:
   pdf_pages:
   - 212
   count: 1
+  evidence_en:
+  - 'list: even in this book there are several more. For instance, the article on differential forms [III.16] discusses a
+    pairing, and hence a duality, between k -forms'
 - target: concept-distributions
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Further Examples Discussed in This Book to Distributions (1 aggregated occurrence).
+  note: The source explicitly points from Further Examples Discussed in This Book to Distributions (III.18); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -94,10 +102,13 @@ relations:
   pdf_pages:
   - 213
   count: 1
+  evidence_en:
+  - distributions [III.18] shows how to use duality to give rigorous definitions of function-like objects such as the
 - target: field-mirror-symmetry
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Further Examples Discussed in This Book to Mirror Symmetry (1 aggregated occurrence).
+  note: The source explicitly points from Further Examples Discussed in This Book to Mirror Symmetry (IV.16); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -105,10 +116,14 @@ relations:
   pdf_pages:
   - 213
   count: 1
+  evidence_en:
+  - Dirac delta function. The article on mirror symmetry [IV.16] discusses an astonishing (and still largely conjectural)
+    duality between calabi-yau manifolds [III.6]
 - target: field-representation-theory
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Further Examples Discussed in This Book to Representation Theory (1 aggregated occurrence).
+  note: The source explicitly points from Further Examples Discussed in This Book to Representation Theory (IV.9); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -116,6 +131,17 @@ relations:
   pdf_pages:
   - 213
   count: 1
+  evidence_en:
+  - 'wise be unthinkable. And the article on representation theory [IV.9] discusses the “Langlands dual” of certain (non-Abelian)
+    groups: a proper understanding'
+math_content_version: 0.5.0
+source_catalog_id: section-concept-duality-8-further-examples-discussed-in-this-book-7beae15
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 5
+formula_confidence: {}
 ---
 
 # Further Examples Discussed in This Book
@@ -153,3 +179,84 @@ Within “Duality,” this section organizes representative examples and shows w
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Further Examples Discussed in This Book：complete mathematical theory card
+
+> 中文: **Further Examples Discussed in This Book**
+
+## Source and coverage
+
+- **Source location:** III.19 §8
+- **Branch:** algebra
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 5
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Differential Forms and Integration (III.16)
+
+- **Chinese title:** 微分形式与积分
+- **Graph node:** `concept-differential-forms`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 212
+> list: even in this book there are several more. For instance, the article on differential forms [III.16] discusses a pairing, and hence a duality, between k -forms
+
+### R2. Distributions (III.18)
+
+- **Chinese title:** 广义函数
+- **Graph node:** `concept-distributions`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 213
+> distributions [III.18] shows how to use duality to give rigorous definitions of function-like objects such as the
+
+### R3. Calabi-Yau Manifolds (III.6)
+
+- **Chinese title:** 卡拉比-丘流形
+- **Graph node:** `concept-calabi-yau`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 213
+> [IV.16] discusses an astonishing (and still largely conjectural) duality between calabi-yau manifolds [III.6] and so-called “mirror manifolds.” Often the mirror
+
+### R4. Mirror Symmetry (IV.16)
+
+- **Chinese title:** 镜像对称
+- **Graph node:** `field-mirror-symmetry`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 213
+> Dirac delta function. The article on mirror symmetry [IV.16] discusses an astonishing (and still largely conjectural) duality between calabi-yau manifolds [III.6]
+
+### R5. Representation Theory (IV.9)
+
+- **Chinese title:** 表示论
+- **Graph node:** `field-representation-theory`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 213
+> wise be unthinkable. And the article on representation theory [IV.9] discusses the “Langlands dual” of certain (non-Abelian) groups: a proper understanding
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

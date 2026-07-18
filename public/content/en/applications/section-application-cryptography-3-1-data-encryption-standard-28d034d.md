@@ -17,7 +17,14 @@ summary_en: Within “Mathematics and Cryptography,” this section develops the
   conceptual relationships for “Data Encryption Standard.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Data Encryption Standard
+- Advanced Encryption Stan-
+- dard
+- Feistel cipher
+- Rijndael
+- number of what
+- ECB (for electronic codebook ) mode
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +48,17 @@ keywords:
 - VII.7 §3.1
 - 数学与密码学
 - Mathematics and Cryptography
+- Advanced Encryption Stan-
+- dard
+- Feistel cipher
+- Rijndael
+- number of what
+- ECB (for electronic codebook ) mode
 source_synopsis_en: ''
 outline: []
 parent: section-application-cryptography-3-block-ciphers-and-the-computer-age-a8c282d
 parent_article: application-cryptography
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: febd492c7a8981bffae1456d25738b90ed99cfc50ebc3223b474d15154957c79
@@ -60,6 +73,17 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-cryptography-3-1-data-encryption-standard-28d034d
+definition_count: 4
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 7
+expanded_reference_count: 0
+formula_confidence:
+  high: 2
+  low: 1
+  medium: 1
 ---
 
 # Data Encryption Standard
@@ -93,3 +117,119 @@ Within “Mathematics and Cryptography,” this section develops the topic's def
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Data Encryption Standard：complete mathematical theory card
+
+> 中文: **Data Encryption Standard**
+
+## Source and coverage
+
+- **Source location:** VII.7 §3.1
+- **Branch:** applications
+- **Definition statements:** 4
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 7
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.912; confidence `medium`
+
+A complete encryption by DES consists of 16 such rounds, together with some permutation of the bits of the input and output.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.912; confidence `medium`
+
+Given a round that performs the transformation [L, R] → [R ⊕ F(L), L], one can invert it by means of the transformation [L, R] → [R, L ⊕ F(R)].
+
+### D3. number of what
+
+- **Chinese term:** 什么的数量
+- **Evidence:** PDF p.912; confidence `medium`
+
+A number of what are called “modes of use” of DES have been developed.
+
+### D4. ECB (for electronic codebook ) mode
+
+- **Chinese term:** ECB ( electronic codebook ) mode
+- **Evidence:** PDF p.912; confidence `high`
+
+Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook ) mode.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.912 · `high`
+
+$$
+[L, R] \to [R, L \oplus F(R)].
+$$
+
+- **Source transcription:** `[L, R] →[R, L ⊕F(R)].`
+- **Context:** over F256 and this is multiplied by a fixed polynomial [L, R] →[R ⊕F(L), L], Advanced Encryption Standard
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.912 · `low`
+
+$$
+[R \oplus F(L), L]. (Here R \oplus F(L)
+$$
+
+- **Source transcription:** `[R ⊕F(L), L]. (Here R ⊕F(L)`
+- **Context:** bit sequences to 32-bit sequences. You then replace the ment of F256, the field of order 256. Encryption consists of ten or more rounds (the exact number depending denotes the result of taking the mod-2 sum of R and
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F3. mathematical-expression · PDF p.912 · `medium`
+
+$$
+[L, R]
+$$
+
+- **Source transcription:** `[L, R]`
+- **Context:** bit sequences to 32-bit sequences. You then replace the ment of F256, the field of order 256. Encryption consists of ten or more rounds (the exact number depending denotes the result of taking the mod-2 sum of R and
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F4. mathematical-expression · PDF p.912 · `high`
+
+$$
+[L, R] \to [R \oplus F(L), L],
+$$
+
+- **Source transcription:** `[L, R] →[R ⊕F(L), L],`
+- **Context:** taken to be the coefficients of a degree 3 polynomial over F256 and this is multiplied by a fixed polynomial [L, R] →[R, L ⊕F(R)]. Advanced Encryption Standard
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **Data Encryption Standard — 数据加密标准** · PDF p.912
+- **Advanced Encryption Stan- — Advanced 加密 Stan** · PDF p.912
+- **dard — dard** · PDF p.912
+- **Feistel cipher — Feistel 密码** · PDF p.912
+- **Rijndael — Rijndael** · PDF p.912
+- **number of what — 什么的数量** · PDF p.912
+- **ECB (for electronic codebook ) mode — ECB ( electronic codebook ) mode** · PDF p.912
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

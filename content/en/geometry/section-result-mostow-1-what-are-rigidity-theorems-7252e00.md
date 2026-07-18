@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: result-mostow
 parent_article: result-mostow
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 4b8696fb987e83589f84b50c6069a660b0cb382fe449a54d457df8e527432c4d
@@ -63,7 +63,7 @@ relations:
 - target: field-moduli-spaces-field
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from What Are Rigidity Theorems? to Moduli Spaces (1 aggregated occurrence).
+  note: The source explicitly points from What Are Rigidity Theorems? to Moduli Spaces (IV.8); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +71,17 @@ relations:
   pdf_pages:
   - 734
   count: 1
+  evidence_en:
+  - make this notion clear, let us look at some examples of moduli spaces [IV.8] that might lead us to expect that spaces
+    of a certain type would in general be large.
+math_content_version: 0.5.0
+source_catalog_id: section-result-mostow-1-what-are-rigidity-theorems-7252e00
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # What Are Rigidity Theorems?
@@ -105,3 +116,55 @@ Within “Mostow’s Strong Rigidity Theorem,” this section situates a major r
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# What Are Rigidity Theorems?：complete mathematical theory card
+
+> 中文: **What Are Rigidity Theorems?**
+
+## Source and coverage
+
+- **Source location:** V.23 §1
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.734 · `high`
+
+A typical rigidity theorem is a statement that some class of objects is much smaller than one might expect.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Moduli Spaces (IV.8)
+
+- **Chinese title:** 模空间理论
+- **Graph node:** `field-moduli-spaces-field`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 734
+> make this notion clear, let us look at some examples of moduli spaces [IV.8] that might lead us to expect that spaces of a certain type would in general be large.
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

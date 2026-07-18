@@ -17,7 +17,8 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
   examples, and conceptual relationships for “Basic Concepts of Mathematical Analysis.” It is indexed as part of Analysis
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- analysis
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +42,12 @@ keywords:
 - I.3 §5
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
+- analysis
 source_synopsis_en: ''
 outline: []
 parent: article-i-3-some-fundamental-mathematical-definitions
 parent_article: overview-fundamental-definitions
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 9f00586223a7c3abbede67bdbd378254f24b9adce818b9fe5c7b39199b99f05b
@@ -60,6 +62,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-3-some-fundamental-mathematical-definitions-5-basic-concepts-of-mathematical-analysis-c06d5d0
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Basic Concepts of Mathematical Analysis
@@ -92,3 +102,51 @@ Within “Some Fundamental Mathematical Definitions,” this section develops th
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Basic Concepts of Mathematical Analysis：complete mathematical theory card
+
+> 中文: **Basic Concepts of Mathematical Analysis**
+
+## Source and coverage
+
+- **Source location:** I.3 §5
+- **Branch:** analysis
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. analysis
+
+- **Chinese term:** 分析
+- **Evidence:** PDF p.53; confidence `medium`
+
+Basic Concepts of Mathematical Analysis Mathematics took a huge leap forward in sophistication with the invention of calculus, and the notion that one can specify a mathematical object indirectly by means of better and better approximations.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **analysis — 分析** · PDF p.53
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

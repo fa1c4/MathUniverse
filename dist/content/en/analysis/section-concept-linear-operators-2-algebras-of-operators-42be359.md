@@ -17,7 +17,8 @@ summary_en: Within “Linear Operators and Their Properties,” this section dev
   and conceptual relationships for “Algebras of Operators.” It is indexed as part of Analysis and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- product of T 1 and T 2
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +42,12 @@ keywords:
 - III.50 §2
 - 线性算子及其性质
 - Linear Operators and Their Properties
+- product of T 1 and T 2
 source_synopsis_en: ''
 outline: []
 parent: concept-linear-operators
 parent_article: concept-linear-operators
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: bd03482d8e394454d8b059e71c32f1b505c2b05154c19bb93d5e0d6f0951804b
@@ -63,7 +65,7 @@ relations:
 - target: concept-hilbert-spaces
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Algebras of Operators to Hilbert Spaces (1 aggregated occurrence).
+  note: The source explicitly points from Algebras of Operators to Hilbert Spaces (III.37); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +73,13 @@ relations:
   pdf_pages:
   - 263
   count: 1
+  evidence_en:
+  - 'bra is particularly important when X is a hilbert space [III.37] H : subalgebras of B(H) have a very rich structure,
+    which is discussed in operator algebras [IV.15].'
 - target: field-operator-algebras
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Algebras of Operators to Operator Algebras (1 aggregated occurrence).
+  note: The source explicitly points from Algebras of Operators to Operator Algebras (IV.15); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,6 +87,18 @@ relations:
   pdf_pages:
   - 263
   count: 1
+  evidence_en:
+  - '[III.37] H : subalgebras of B(H) have a very rich structure, which is discussed in operator algebras [IV.15]. Properties
+    of Operators'
+math_content_version: 0.5.0
+source_catalog_id: section-concept-linear-operators-2-algebras-of-operators-42be359
+definition_count: 2
+theory_statement_count: 0
+formula_count: 2
+concept_marker_count: 1
+expanded_reference_count: 2
+formula_confidence:
+  high: 2
 ---
 
 # Algebras of Operators
@@ -116,3 +133,94 @@ Within “Linear Operators and Their Properties,” this section develops the to
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Algebras of Operators：complete mathematical theory card
+
+> 中文: **Algebras of Operators**
+
+## Source and coverage
+
+- **Source location:** III.50 §2
+- **Branch:** analysis
+- **Definition statements:** 2
+- **Theory statements:** 0
+- **Formulae:** 2
+- **Concept markers:** 1
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.262-263; confidence `high`
+
+Roughly speaking, this means that it is a Banach space (the norm of an operator T is defined to be the supremum of ∥ Tx ∥ over all x such that ∥ x ∥ ⩽ 1) in which the elements can be multiplied as well as added.
+
+### D2. product of T 1 and T 2
+
+- **Chinese term:** T 1与T 2的product
+- **Evidence:** PDF p.262-263; confidence `high`
+
+The product of T 1 and T 2 is defined to be the composition T 1 T 2 , and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥ .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.263 · `high`
+
+$$
+∥x∥\le
+$$
+
+- **Source transcription:** `∥x∥⩽`
+- **Context:** all x such that ∥x∥⩽1) in which the elements can be
+- **Transcription note:** clean mathematical typography
+
+### F2. inequality · PDF p.263 · `high`
+
+$$
+∥T_{1}T_{2}∥\le ∥T_{1}∥∥T_{2}∥
+$$
+
+- **Source transcription:** `∥T1T2∥⩽∥T1∥∥T2∥`
+- **Context:** to satisfy the inequality ∥T1T2∥⩽∥T1∥∥T2∥. This alge-
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **product of T 1 and T 2 — T 1与T 2的product** · PDF p.262
+
+## Expanded source cross-references
+
+### R1. Hilbert Spaces (III.37)
+
+- **Chinese title:** 希尔伯特空间
+- **Graph node:** `concept-hilbert-spaces`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 263
+> bra is particularly important when X is a hilbert space [III.37] H : subalgebras of B(H) have a very rich structure, which is discussed in operator algebras [IV.15].
+
+### R2. Operator Algebras (IV.15)
+
+- **Chinese title:** 算子代数
+- **Graph node:** `field-operator-algebras`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 263
+> [III.37] H : subalgebras of B(H) have a very rich structure, which is discussed in operator algebras [IV.15]. Properties of Operators
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

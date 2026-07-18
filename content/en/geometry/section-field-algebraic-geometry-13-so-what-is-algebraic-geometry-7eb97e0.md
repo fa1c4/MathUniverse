@@ -17,7 +17,16 @@ summary_en: Within “Algebraic Geometry,” this section develops the topic's d
   relationships for “So, What Is Algebraic Geometry?.” It is indexed as part of Geometry and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Plane Algebraic Curves
+- A Scrap-
+- book of Complex Curve Theory
+- Complex Algebraic Curves
+- Undergraduate Algebraic Geometry
+- An Invitation
+- to Algebraic Geometry
+- Algebraic Geometry
+- Basic Algebraic Geometry
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -41,11 +50,19 @@ keywords:
 - IV.4 §13
 - 代数几何
 - Algebraic Geometry
+- Plane Algebraic Curves
+- A Scrap-
+- book of Complex Curve Theory
+- Complex Algebraic Curves
+- Undergraduate Algebraic Geometry
+- An Invitation
+- to Algebraic Geometry
+- Basic Algebraic Geometry
 source_synopsis_en: ''
 outline: []
 parent: field-algebraic-geometry
 parent_article: field-algebraic-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 68e7a8c887ea9f43826ec737618865500b6ce9609f704eb62b4ad4ca20913144
@@ -60,6 +77,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-algebraic-geometry-13-so-what-is-algebraic-geometry-7eb97e0
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 9
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # So, What Is Algebraic Geometry?
@@ -93,3 +118,53 @@ Within “Algebraic Geometry,” this section develops the topic's definitions, 
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# So, What Is Algebraic Geometry?：complete mathematical theory card
+
+> 中文: **So, What Is Algebraic Geometry?**
+
+## Source and coverage
+
+- **Source location:** IV.4 §13
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 9
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **Plane Algebraic Curves — Plane 代数曲线** · PDF p.395
+- **A Scrap- — Scrap** · PDF p.395
+- **book of Complex Curve Theory — 复曲线理论的book** · PDF p.395
+- **Complex Algebraic Curves — 复代数曲线** · PDF p.395
+- **Undergraduate Algebraic Geometry — Undergraduate 代数几何** · PDF p.395
+- **An Invitation — Invitation** · PDF p.395
+- **to Algebraic Geometry — 代数几何** · PDF p.395
+- **Algebraic Geometry — 代数几何** · PDF p.395
+- **Basic Algebraic Geometry — 基本代数几何** · PDF p.395
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

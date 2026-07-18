@@ -17,7 +17,18 @@ summary_en: Within “Set Theory,” this section develops the topic's definitio
   for “Cardinal Arithmetic.” It is indexed as part of Foundations, Logic & Set Theory and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- singular
+- supercompact cardinal
+- uncountable
+- countable
+- singular cardinal hypoth-
+- esis
+- If
+- for all
+- finite
+- then
+- upper bound
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +52,22 @@ keywords:
 - IV.22 §7
 - 集合论
 - Set Theory
+- singular
+- supercompact cardinal
+- uncountable
+- countable
+- singular cardinal hypoth-
+- esis
+- If
+- for all
+- finite
+- then
+- upper bound
 source_synopsis_en: ''
 outline: []
 parent: field-set-theory
 parent_article: field-set-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 301ac82ec5a8ff33bb243ff8ed1d8c5f629e7fb280e19ab9bfeaf8cd4d7d93b2
@@ -60,6 +82,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-set-theory-7-cardinal-arithmetic-5020546
+definition_count: 2
+theory_statement_count: 2
+formula_count: 16
+concept_marker_count: 11
+expanded_reference_count: 0
+formula_confidence:
+  high: 15
+  medium: 1
 ---
 
 # Cardinal Arithmetic
@@ -93,3 +125,236 @@ Within “Set Theory,” this section develops the topic's definitions, question
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Cardinal Arithmetic：complete mathematical theory card
+
+> 中文: **Cardinal Arithmetic**
+
+## Source and coverage
+
+- **Source location:** IV.22 §7
+- **Branch:** foundations
+- **Definition statements:** 2
+- **Theory statements:** 2
+- **Formulae:** 16
+- **Concept markers:** 11
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.652-653; confidence `medium`
+
+The GCH, which, as we saw, holds in the constructible universe L , states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ , usually denoted by κ + .
+
+### D2. singular
+
+- **Chinese term:** singular
+- **Evidence:** PDF p.652-653; confidence `medium`
+
+Nonregular cardinals are called singular .
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.653 · `high`
+
+$$
+=^{\kappa} F(\kappa )
+$$
+
+- **Source transcription:** `κ= F(κ)`
+- **Context:** ing extension of L in which 2κ= F(κ), for all regu-
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.653 · `high`
+
+$$
+2k + 1
+$$
+
+- **Source transcription:** `2k + 1`
+- **Context:** n2k + 1
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.653 · `high`
+
+$$
+= \aleph _{7}^{\aleph 0}
+$$
+
+- **Source transcription:** `ℵ0= ℵ7`
+- **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
+- **Transcription note:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.653 · `high`
+
+$$
+= \aleph _{20}^{\aleph 2}
+$$
+
+- **Source transcription:** `ℵ2= ℵ20`
+- **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
+- **Transcription note:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.653 · `high`
+
+$$
+= \aleph _{101}^{\aleph 3} ,
+$$
+
+- **Source transcription:** `ℵ3= ℵ101,`
+- **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
+- **Transcription note:** clean mathematical typography
+
+### F6. equation-or-identity · PDF p.653 · `high`
+
+$$
+= \aleph _{20}^{\aleph 1}
+$$
+
+- **Source transcription:** `ℵ1= ℵ20`
+- **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
+- **Transcription note:** clean mathematical typography
+
+### F7. mathematical-expression · PDF p.653 · `medium`
+
+$$
+A \subseteq [0, 1].
+$$
+
+- **Source transcription:** `A ⊆[0, 1].`
+- **Context:** II Figure 3 A run of the infinite game dinals are required for this to happen. An exact measure of the consistency strength of the failure of SCH
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F8. mathematical-expression · PDF p.653 · `high`
+
+$$
+\aleph _{n}, n \in \mathbb{N}
+$$
+
+- **Source transcription:** `ℵn, n ∈N`
+- **Context:** ℵn, n ∈N, is the first singular cardinal. Determining
+- **Transcription note:** clean mathematical typography
+
+### F9. inequality · PDF p.653 · `high`
+
+$$
+> \kappa ^{\kappa +}
+$$
+
+- **Source transcription:** `κ> κ+`
+- **Context:** which GCH fails everywhere, i.e., 2κ> κ+for all cardi-
+- **Transcription note:** clean mathematical typography
+
+### F10. equation-or-identity · PDF p.653 · `high`
+
+$$
+2^{\alpha} = \alpha ^{+}
+$$
+
+- **Source transcription:** `2α= α+`
+- **Context:** 2α= α+for all α < κ, then 2κ= κ+. That is, if the
+- **Transcription note:** clean mathematical typography
+
+### F11. equation-or-identity · PDF p.653 · `high`
+
+$$
+=^{\kappa} \kappa ^{+}
+$$
+
+- **Source transcription:** `κ= κ+`
+- **Context:** 2α= α+for all α < κ, then 2κ= κ+. That is, if the
+- **Transcription note:** clean mathematical typography
+
+### F12. inequality · PDF p.653 · `high`
+
+$$
+2^{\aleph n} < \aleph _{\omega}
+$$
+
+- **Source transcription:** `2ℵn< ℵω`
+- **Context:** A special case of SCH is the following. If 2ℵn< ℵω for all
+- **Transcription note:** clean mathematical typography
+
+### F13. equation-or-identity · PDF p.653 · `high`
+
+$$
+2^{\aleph \omega} = \aleph _{\omega + 1}
+$$
+
+- **Source transcription:** `2ℵω= ℵω+1`
+- **Context:** finite n, then 2ℵω= ℵω+1. So, in particular, if the GCH
+- **Transcription note:** clean mathematical typography
+
+### F14. inequality · PDF p.653 · `high`
+
+$$
+<^{\aleph \omega} \aleph _{\omega 4}
+$$
+
+- **Source transcription:** `ℵω< ℵω4`
+- **Context:** result that if 2ℵn< ℵω for all n, then 2ℵω< ℵω4. So,
+- **Transcription note:** clean mathematical typography
+
+### F15. inequality · PDF p.653 · `high`
+
+$$
+<^{\aleph n} \aleph _{\omega}
+$$
+
+- **Source transcription:** `ℵn< ℵω`
+- **Context:** result that if 2ℵn< ℵω for all n, then 2ℵω< ℵω4. So,
+- **Transcription note:** clean mathematical typography
+
+### F16. mathematical-expression · PDF p.653 · `high`
+
+$$
+\aleph _{\omega + 1}
+$$
+
+- **Source transcription:** `ℵω+1`
+- **Context:** be greater than the least possible one, namely ℵω+1? In
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.652-653 · `medium`
+
+This shows that the behavior of the exponential function for infinite regular cardinals is totally undetermined in ZFC, and anything possible can be attained by forcing.
+
+### T2. Theory statement · PDF p.652-653 · `medium`
+
+That this is also the case for singular cardinals of countable cofinality is a consequence of the singular cardinal hypothesis (SCH), a general principle weaker than the GCH that completely determines singular cardinal exponentiation, relative to exponentiation for regular cardinals.
+
+
+## Mathematical concept inventory
+
+- **singular — singular** · PDF p.653
+- **supercompact cardinal — supercompact cardinal** · PDF p.653
+- **uncountable — uncountable** · PDF p.653
+- **countable — countable** · PDF p.653
+- **singular cardinal hypoth- — singular cardinal hypoth** · PDF p.653
+- **esis — esis** · PDF p.653
+- **If — If** · PDF p.653
+- **for all — 所有** · PDF p.653
+- **finite — 有限** · PDF p.653
+- **then — then** · PDF p.653
+- **upper bound — upper 约束** · PDF p.653
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

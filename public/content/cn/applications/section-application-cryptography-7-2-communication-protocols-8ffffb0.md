@@ -43,7 +43,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-application-cryptography-7-some-current-research-topics-e02fac0
 parent_article: application-cryptography
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 7a1edafc88e367b278ade09f0dd0423b3f9186db91bce75bde4da46ff154307f
@@ -58,6 +58,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-cryptography-7-2-communication-protocols-8ffffb0
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 通信协议
@@ -91,3 +99,45 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Communication Protocols：完整数学理论卡
+
+> English: **Communication Protocols**
+
+## 来源与覆盖
+
+- **原书位置:** VII.7 §7.2
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 0
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+未检测到独立的斜体定义标记。
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

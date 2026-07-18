@@ -17,7 +17,11 @@ summary_en: Within “Operator Algebras,” this section develops the topic's de
   relationships for “K -Theory.” It is indexed as part of Analysis and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- -theory
+- all
+- Baum-
+- Connes conjecture
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +45,15 @@ keywords:
 - IV.15 §4.4
 - 算子代数
 - Operator Algebras
+- -theory
+- all
+- Baum-
+- Connes conjecture
 source_synopsis_en: ''
 outline: []
 parent: section-field-operator-algebras-4-fredholm-operators-185d738
 parent_article: field-operator-algebras
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 6dbfbeef396cc332463b6b72ea62e6c2c0f4f75abc8f3f0024021aa3d5fec764
@@ -71,7 +79,7 @@ relations:
 - target: field-algebraic-topology
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from K -Theory to Algebraic Topology (1 aggregated occurrence).
+  note: The source explicitly points from K -Theory to Algebraic Topology (IV.6); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -79,6 +87,17 @@ relations:
   pdf_pages:
   - 545
   count: 1
+  evidence_en:
+  - algebraic topology [IV.6], notably K -theory . Remember that, according to the Gelfand-Naimark theorem,
+math_content_version: 0.5.0
+source_catalog_id: section-field-operator-algebras-4-4-k-theory-2b5f379
+definition_count: 2
+theory_statement_count: 4
+formula_count: 1
+concept_marker_count: 4
+expanded_reference_count: 1
+formula_confidence:
+  high: 1
 ---
 
 # K -Theory
@@ -114,3 +133,94 @@ Within “Operator Algebras,” this section develops the topic's definitions, q
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# K -Theory：complete mathematical theory card
+
+> 中文: **K -Theory**
+
+## Source and coverage
+
+- **Source location:** IV.15 §4.4
+- **Branch:** analysis
+- **Definition statements:** 2
+- **Theory statements:** 4
+- **Formulae:** 1
+- **Concept markers:** 4
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. all
+
+- **Chinese term:** 所有
+- **Evidence:** PDF p.544-545; confidence `high`
+
+The group K(A) itself is defined to be the collection of connected components of the space of all such generalized Fredholm operators.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.544-545; confidence `medium`
+
+This follows from the fact that two Fredholm operators are connected by a path of Fredholm operators if and only if they have the same index.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.545 · `high`
+
+$$
+K(A) =\mathbb{Z}
+$$
+
+- **Source transcription:** `K(A) = Z`
+- **Context:** then K(A) = Z. This follows from the fact that two Fred-
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.544-545 · `high`
+
+Remember that, according to the Gelfand-Naimark theorem, the study of (suitable) topological spaces and the study of commutative C ∗ -algebras are one and the same; all the techniques of topology can be transferred, via the Gelfand-Naimark isomorphism, to commutative C ∗ - algebras.
+
+### T2. Theorem · PDF p.544-545 · `high`
+
+(It was at one time thought that the irrational rotation algebras might not contain any nontrivial projections at all: the construction of such projections by Marc Rieffel was an important step in the development of C ∗ -algebra K -theory.) Another beautiful example is George Elliott’s classification theorem for locally finite-dimensional C ∗ -algebras like the CAR algebra; they are completely determined by K -theoretic invariants.
+
+### T3. Conjecture · PDF p.544-545 · `high`
+
+Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture , which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
+
+### T4. Conjecture · PDF p.544-545 · `high`
+
+Most of the progress on the conjecture to date is the result of work of Gennadi Kasparov, who dramatically broadened the original discoveries of Brown, Douglas, and Fillmore to cover not just single essentially normal operators but also noncommuting systems of operators, that is, C ∗ -algebras.
+
+
+## Mathematical concept inventory
+
+- **-theory — 理论** · PDF p.545
+- **all — 所有** · PDF p.545
+- **Baum- — Baum** · PDF p.545
+- **Connes conjecture — Connes 猜想** · PDF p.545
+
+## Expanded source cross-references
+
+### R1. Algebraic Topology (IV.6)
+
+- **Chinese title:** 代数拓扑
+- **Graph node:** `field-algebraic-topology`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 545
+> algebraic topology [IV.6], notably K -theory . Remember that, according to the Gelfand-Naimark theorem,
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

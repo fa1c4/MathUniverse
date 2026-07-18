@@ -17,7 +17,18 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Conclusion.” It is indexed as part of Mathematical Physics and connected to
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Notices of the American
+- Mathematical Society
+- Percolation
+- Probability on
+- Discrete Structures
+- Random
+- Graphs
+- Classical Equilibrium Statistical Me-
+- chanics
+- Lectures on Probability Theory and
+- Statistics. École d’Eté de Probabilités de Saint-Flour XXXII—
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +52,22 @@ keywords:
 - IV.25 §7
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- Notices of the American
+- Mathematical Society
+- Percolation
+- Probability on
+- Discrete Structures
+- Random
+- Graphs
+- Classical Equilibrium Statistical Me-
+- chanics
+- Lectures on Probability Theory and
+- Statistics. École d’Eté de Probabilités de Saint-Flour XXXII—
 source_synopsis_en: ''
 outline: []
 parent: field-critical-phenomena
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c5d57be70e81359cc9a658f681dd3a29ce54705cbb170b1e83748a0858f560c3
@@ -60,6 +82,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-7-conclusion-a07aff7
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 11
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Conclusion
@@ -93,3 +123,58 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Conclusion：complete mathematical theory card
+
+> 中文: **Conclusion**
+
+## Source and coverage
+
+- **Source location:** IV.25 §7
+- **Branch:** math-physics
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 11
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.692-693 · `high`
+
+Universality remains a guiding principle but it is not yet a general theorem.
+
+
+## Mathematical concept inventory
+
+- **Notices of the American — American的Notices** · PDF p.693
+- **Mathematical Society — 数学 Society** · PDF p.693
+- **Percolation — 渗流** · PDF p.693
+- **Probability on — 概率** · PDF p.693
+- **Discrete Structures — 离散结构** · PDF p.693
+- **Random — 随机** · PDF p.693
+- **Graphs — 图** · PDF p.693
+- **Classical Equilibrium Statistical Me- — 经典 Equilibrium Statistical Me** · PDF p.693
+- **chanics — chanics** · PDF p.693
+- **Lectures on Probability Theory and — 概率论与上的Lectures** · PDF p.693
+- **Statistics. École d’Eté de Probabilités de Saint-Flour XXXII— — 统计. École d’Eté de ProbabilitéS de Saint-Flour XXXII—** · PDF p.693
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -16,7 +16,9 @@ summary_en: 'Within “Wavelets and Applications,” this section develops the t
   & Interdisciplinary Mathematics and connected to the source hierarchy and every explicit cross-reference detected in the
   book.'
 intuition: ''
-objects: []
+objects:
+- address
+- 相
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -40,11 +42,13 @@ keywords:
 - VII.3 §6
 - 小波及其应用
 - Wavelets and Applications
+- address
+- 相
 source_synopsis_en: ''
 outline: []
 parent: application-wavelet-applications
 parent_article: application-wavelet-applications
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 7fc7a308872d85fac4806cc6b52ac02ef08f3b10db3f3f2a4ea3f27715d217ff
@@ -59,6 +63,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-wavelet-applications-6-truth-in-advertising-closer-to-true-image-compre-527329d
+definition_count: 0
+theory_statement_count: 0
+formula_count: 5
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 5
 ---
 
 # 广告中的真相：更接近真正的图像压缩
@@ -92,3 +105,97 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Truth in Advertising: Closer to True Image Compression：完整数学理论卡
+
+> English: **Truth in Advertising: Closer to True Image Compression**
+
+## 来源与覆盖
+
+- **原书位置:** VII.3 §6
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 5
+- **概念标记:** 2
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. mathematical-expression · PDF p.881 · `high`
+
+$$
+(j, k_{1}, k_{2})
+$$
+
+- **原始转写:** `(j, k1, k2)`
+- **英文上下文:** given its correct address, i.e., its (j, k1, k2) label, which
+- **转写说明:** clean mathematical typography
+
+### F2. inequality · PDF p.882 · `high`
+
+$$
+|f^_{n}| \le C[1 + |n|]^{- 1}
+$$
+
+- **原始转写:** `|f^n| ⩽C[1 + |n|]-1`
+- **英文上下文:** form |f^n| ⩽C[1 + |n|]-1. If there were no discontinu-
+- **转写说明:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.882 · `high`
+
+$$
+C_{k}[1+|n|]^{- k}
+$$
+
+- **原始转写:** `Ck[1+|n|]-k`
+- **英文上下文:** ity, the decay would be at least as good as Ck[1+|n|]-k
+- **转写说明:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.882 · `high`
+
+$$
+|f(x)| ∼|x -x_{0}|^{- \beta}
+$$
+
+- **原始转写:** `|f(x)| ∼|x -x0|-β`
+- **英文上下文:** |f(x)| ∼|x -x0|-β, then one can change the value of
+- **转写说明:** clean mathematical typography
+
+### F5. transform · PDF p.882 · `high`
+
+$$
+|a_{n}|
+$$
+
+- **原始转写:** `|an|`
+- **英文上下文:** absolute values |an|. Thus, changing phases in Fourier
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **address — address** · PDF p.881
+- **相 — phase** · PDF p.882
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,12 @@ summary_en: Within “Mirror Symmetry,” this section develops applications and
   “Applications to Physics and Mathematics.” It is indexed as part of Mathematical Physics and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- auxiliary
+- differ-
+- ent
+- all
+- Mirror Symmetry
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +46,15 @@ keywords:
 - IV.16 §10
 - 镜像对称
 - Mirror Symmetry
+- auxiliary
+- differ-
+- ent
+- all
 source_synopsis_en: ''
 outline: []
 parent: field-mirror-symmetry
 parent_article: field-mirror-symmetry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: application
 source_sha256: 277b5e42d84ac52b3e69118ecb946a54dcae5b7de409178cda761c92f44630fb
@@ -60,6 +69,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-mirror-symmetry-10-applications-to-physics-and-mathematics-0f9cba8
+definition_count: 1
+theory_statement_count: 3
+formula_count: 0
+concept_marker_count: 5
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Applications to Physics and Mathematics
@@ -93,3 +110,66 @@ Within “Mirror Symmetry,” this section develops applications and explains ho
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Applications to Physics and Mathematics：complete mathematical theory card
+
+> 中文: **Applications to Physics and Mathematics**
+
+## Source and coverage
+
+- **Source location:** IV.16 §10
+- **Branch:** math-physics
+- **Definition statements:** 1
+- **Theory statements:** 3
+- **Formulae:** 0
+- **Concept markers:** 5
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Mirror Symmetry
+
+- **Chinese term:** 镜像对称
+- **Evidence:** PDF p.561-562; confidence `medium`
+
+Beyond physics, the rich texture of mirror symmetry means that there is interesting mathematics to be discovered in the proper formulation of the problem.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.561-562 · `medium`
+
+In principle, one should be able to calculate all nonperturbative and perturbative aspects of a single theory by outsourcing the calculations to equivalent theories and exploiting mirror symmetry.
+
+### T2. Theory statement · PDF p.561-562 · `medium`
+
+Mirror symmetry states that the points should turn into the tori under T-duality, so the hard objects should correspond to the tori themselves!
+
+### T3. Theory statement · PDF p.561-562 · `medium`
+
+It is an appealing proposition, and making it precise mathematics will be difficult—but the gauntlet has been thrown down.
+
+
+## Mathematical concept inventory
+
+- **auxiliary — auxiliary** · PDF p.561
+- **differ- — differ** · PDF p.561
+- **ent — ent** · PDF p.561
+- **all — 所有** · PDF p.561
+- **Mirror Symmetry — 镜像对称** · PDF p.562
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

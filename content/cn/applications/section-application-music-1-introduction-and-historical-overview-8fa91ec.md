@@ -15,7 +15,8 @@ summary_en: Within “Mathematics and Music,” this section introduces the sett
   and Historical Overview.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Harmonie universelle
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +40,12 @@ keywords:
 - VII.13 §1
 - 数学与音乐
 - Mathematics and Music
+- Harmonie universelle
 source_synopsis_en: ''
 outline: []
 parent: application-music
 parent_article: application-music
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 8db78058cc05eb3ce564dac687506352830b5e08974cf90fa057d8feda74c5ae
@@ -61,7 +63,7 @@ relations:
 - target: concept-modular-arithmetic
   type: cross_reference
   label: 书内交叉引用
-  note: 原书在“引言与历史概览”中显式指向“模算术”（聚合 1 次）。
+  note: 原书从“引言与历史概览”显式引用“模算术（III.58）”，聚合 1 次。
   directed: true
   weight: 0.4
   hidden: false
@@ -69,6 +71,17 @@ relations:
   pdf_pages:
   - 959
   count: 1
+  evidence_en:
+  - equal-tempered notes is naturally modeled using modular arithmetic [III.58], and this, together with combinatorial arguments,
+    was used in the music theory of
+math_content_version: 0.5.0
+source_catalog_id: section-application-music-1-introduction-and-historical-overview-8fa91ec
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # 引言与历史概览
@@ -103,3 +116,57 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction and Historical Overview：完整数学理论卡
+
+> English: **Introduction and Historical Overview**
+
+## 来源与覆盖
+
+- **原书位置:** VII.13 §1
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 1
+- **公式:** 0
+- **概念标记:** 1
+- **显式引用:** 1
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+### T1. 理论陈述 · PDF p.958-959 · `medium`
+
+**中文导读：** 这是“Introduction and Historical Overview”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Such exercises, while seemingly of little practical or aesthetic value, at least demonstrated the great musical diversity that was in principle available with only a limited set of resources.
+
+
+## 数学概念清单
+
+- **Harmonie universelle — Harmonie universelle** · PDF p.959
+
+## 展开的原书交叉引用
+
+### R1. 模算术 (III.58)
+
+- **对应英文:** Modular Arithmetic
+- **图谱节点:** `concept-modular-arithmetic`
+- **出现次数:** 1
+- **证据 PDF 页:** 959
+> 原文在 PDF 第 959 页显式引用“模算术（III.58）”。
+
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

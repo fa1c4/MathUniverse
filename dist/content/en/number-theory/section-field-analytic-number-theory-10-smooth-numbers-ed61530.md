@@ -17,7 +17,9 @@ summary_en: Within “Analytic Number Theory,” this section develops the topic
   relationships for “Smooth Numbers.” It is indexed as part of Number Theory and connected to the source hierarchy and every
   explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- smooth
+- integral delay equation
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -41,11 +43,13 @@ keywords:
 - IV.2 §10
 - 解析数论
 - Analytic Number Theory
+- smooth
+- integral delay equation
 source_synopsis_en: ''
 outline: []
 parent: field-analytic-number-theory
 parent_article: field-analytic-number-theory
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 382eaf3bbf2ae2694f6254d6b11380e04593999c02711509935edc431175dd60
@@ -63,7 +67,7 @@ relations:
 - target: section-field-computational-number-theory-3-factoring-composite-numbers-44cf453
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Smooth Numbers to Factoring Composite Numbers (1 aggregated occurrence).
+  note: The source explicitly points from Smooth Numbers to Factoring Composite Numbers (IV.3 §3); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +75,19 @@ relations:
   pdf_pages:
   - 369
   count: 1
+  evidence_en:
+  - consequently been the focus of a lot of recent research. (See computational number theory [IV.3 §3] for an example of
+    the use of smooth numbers.)
+math_content_version: 0.5.0
+source_catalog_id: section-field-analytic-number-theory-10-smooth-numbers-ed61530
+definition_count: 0
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 2
+expanded_reference_count: 1
+formula_confidence:
+  high: 3
+  low: 1
 ---
 
 # Smooth Numbers
@@ -105,3 +122,94 @@ Within “Analytic Number Theory,” this section develops the topic's definitio
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Smooth Numbers：complete mathematical theory card
+
+> 中文: **Smooth Numbers**
+
+## Source and coverage
+
+- **Source location:** IV.2 §10
+- **Branch:** number-theory
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 2
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.369 · `high`
+
+$$
+\rho (u) >
+$$
+
+- **Source transcription:** `ρ(u) >`
+- **Context:** fixed u > 1 there exists some number ρ(u) > 0 such
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.369 · `high`
+
+$$
+x = y^{u}
+$$
+
+- **Source transcription:** `x = yu`
+- **Context:** that if x = yu, then a proportion ρ(u) of the integers
+- **Transcription note:** clean mathematical typography
+
+### F3. definition · PDF p.369 · `low`
+
+$$
+\rho (u) = 1-
+$$
+
+- **Source transcription:** `ρ(u) = 1-`
+- **Context:** have ρ(u) = 1-log u, but for larger u it is best defined
+- **Transcription note:** expression appears truncated
+
+### F4. definition · PDF p.369 · `high`
+
+$$
+\rho (u) =1 \rho (u -t) dt,
+$$
+
+- **Source transcription:** `ρ(u) =1ρ(u -t) dt,`
+- **Context:** have ρ(u) = 1-log u, but for larger u it is best defined as u IV.
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **smooth — smooth** · PDF p.369
+- **integral delay equation — integral delay 方程** · PDF p.369
+
+## Expanded source cross-references
+
+### R1. Factoring Composite Numbers (IV.3 §3)
+
+- **Chinese title:** Factoring Composite Numbers
+- **Graph node:** `section-field-computational-number-theory-3-factoring-composite-numbers-44cf453`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 369
+> consequently been the focus of a lot of recent research. (See computational number theory [IV.3 §3] for an example of the use of smooth numbers.)
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

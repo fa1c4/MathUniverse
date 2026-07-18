@@ -15,7 +15,14 @@ summary_en: Within “The Development of the Idea of Proof,” this section deve
   and conceptual relationships for “Islamic and Renaissance Mathematics.” It is indexed as part of Foundations, Logic & Set
   Theory and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- al-Kit¯ab al-mukhtas. ar f¯ı
+- h. 是¯ab al-jabr wa’l-muq¯abala
+- justification
+- proves
+- Elements
+- Ars
+- Magna
 key_ideas: []
 questions:
 - 哪些命题能够被证明？
@@ -39,11 +46,18 @@ keywords:
 - II.6 §3
 - 证明观念的发展
 - The Development of the Idea of Proof
+- al-Kit¯ab al-mukhtas. ar f¯ı
+- h. 是¯ab al-jabr wa’l-muq¯abala
+- justification
+- proves
+- Elements
+- Ars
+- Magna
 source_synopsis_en: ''
 outline: []
 parent: article-ii-6-the-development-of-the-idea-of-proof
 parent_article: history-proof
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c7b3c6dc9ccad2b7bb2b8b52557f1a2e2de25b2fbb11746729ff657c04862f56
@@ -58,6 +72,17 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-6-the-development-of-the-idea-of-proof-3-islamic-and-renaissance-mathematics-2d10243
+definition_count: 0
+theory_statement_count: 1
+formula_count: 3
+concept_marker_count: 7
+expanded_reference_count: 0
+formula_confidence:
+  low: 1
+  medium: 1
+  high: 1
 ---
 
 # 伊斯兰数学与文艺复兴时期数学
@@ -91,3 +116,87 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Islamic and Renaissance Mathematics：完整数学理论卡
+
+> English: **Islamic and Renaissance Mathematics**
+
+## 来源与覆盖
+
+- **原书位置:** II.6 §3
+- **数学分支:** foundations
+- **定义陈述:** 0
+- **理论陈述:** 1
+- **公式:** 3
+- **概念标记:** 7
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. equation-or-identity · PDF p.156 · `low`
+
+$$
+x^{2} + 10x =
+$$
+
+- **原始转写:** `x2+ 10x =`
+- **英文上下文:** Consider, for instance, the equation x2+ 10x =
+- **转写说明:** expression appears truncated
+
+### F2. mathematical-expression · PDF p.156 · `medium`
+
+$$
+[25]
+$$
+
+- **原始转写:** `[25]`
+- **英文上下文:** itself [25]. Add this amount to 39 and obtain 64. Take
+- **转写说明:** fragment, residual prose, or long multi-line expression
+
+### F3. equation-or-identity · PDF p.156 · `high`
+
+$$
+x + 4 = x^{2}
+$$
+
+- **原始转写:** `x + 4 = x2`
+- **英文上下文:** equal to squares” (e.g., 3x + 4 = x2) are considered
+- **转写说明:** clean mathematical typography
+
+
+## 定理、命题与理论陈述
+
+### T1. 公式性陈述 · PDF p.156-157 · `medium`
+
+**中文导读：** 这是“Islamic and Renaissance Mathematics”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> Still, c a f d b e Figure 4 Al-Khw¯arizm¯ı’s geometric justification of the formula for a quadratic equation. the Greek principle of homogeneity is essentially preserved, as the three quantities usually involved in the problem are all of the same kind, namely, areas.
+
+
+## 数学概念清单
+
+- **al-Kit¯ab al-mukhtas. ar f¯ı — al-Kit¯ab al-mukhtas. ar f¯ı** · PDF p.156
+- **h. 是¯ab al-jabr wa’l-muq¯abala — h. is¯ab al-jabr wa’l-muq¯abala** · PDF p.156
+- **justification — justification** · PDF p.156
+- **proves — proves** · PDF p.156
+- **Elements — Elements** · PDF p.156
+- **Ars — Ars** · PDF p.156
+- **Magna — Magna** · PDF p.157
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

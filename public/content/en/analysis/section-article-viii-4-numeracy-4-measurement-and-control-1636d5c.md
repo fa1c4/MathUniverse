@@ -17,7 +17,15 @@ summary_en: Within “Numeracy,” this section develops the topic's definitions
   for “Measurement and Control.” It is indexed as part of Analysis and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- What
+- how
+- iugera
+- tawantinsuyu
+- suyu
+- ceque
+- huaca
+- huacas
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +49,19 @@ keywords:
 - VIII.4 §4
 - 数感与计算素养
 - Numeracy
+- What
+- how
+- iugera
+- tawantinsuyu
+- suyu
+- ceque
+- huaca
+- huacas
 source_synopsis_en: ''
 outline: []
 parent: article-viii-4-numeracy
 parent_article: method-numeracy
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ac2296680d981e6cdfe4d72dbe264d785007275be8ca77f2a352c1f7da550236
@@ -60,6 +76,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-viii-4-numeracy-4-measurement-and-control-1636d5c
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 8
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Measurement and Control
@@ -93,3 +117,58 @@ Within “Numeracy,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Measurement and Control：complete mathematical theory card
+
+> 中文: **Measurement and Control**
+
+## Source and coverage
+
+- **Source location:** VIII.4 §4
+- **Branch:** analysis
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 8
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.1010-1011; confidence `medium`
+
+Attempts at censuses in the eighteenth century did not fail because people refused to be reduced to numbers in boxes, but because those charged with collecting the data had neither the infrastructural means to do so nor an intellectual outlook that valued quantification.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **What — 什么** · PDF p.1010
+- **how — 如何** · PDF p.1010
+- **iugera — iugera** · PDF p.1010
+- **tawantinsuyu — tawantinsuyu** · PDF p.1011
+- **suyu — suyu** · PDF p.1011
+- **ceque — ceque** · PDF p.1011
+- **huaca — huaca** · PDF p.1011
+- **huacas — huacas** · PDF p.1011
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

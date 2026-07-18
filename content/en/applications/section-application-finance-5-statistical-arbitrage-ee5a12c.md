@@ -17,7 +17,15 @@ summary_en: Within “The Mathematics of Money,” this section develops the top
   relationships for “Statistical Arbitrage.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- La Théorie de la Spéculation
+- Journal of Political Economy
+- Investigations on the Theory of the Brown-
+- ian Movement
+- Journal of
+- Economic Theory
+- Stochastic Processes and Applications
+- Journal of Finance
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +49,19 @@ keywords:
 - VII.9 §5
 - 货币与金融数学
 - The Mathematics of Money
+- La Théorie de la Spéculation
+- Journal of Political Economy
+- Investigations on the Theory of the Brown-
+- ian Movement
+- Journal of
+- Economic Theory
+- Stochastic Processes and Applications
+- Journal of Finance
 source_synopsis_en: ''
 outline: []
 parent: application-finance
 parent_article: application-finance
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d9f7318255c8524404f6438179694c104d1d07c8b8f7d7f070fd5583dd642aca
@@ -60,6 +76,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-finance-5-statistical-arbitrage-ee5a12c
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 8
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Statistical Arbitrage
@@ -93,3 +117,55 @@ Within “The Mathematics of Money,” this section develops the topic's definit
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Statistical Arbitrage：complete mathematical theory card
+
+> 中文: **Statistical Arbitrage**
+
+## Source and coverage
+
+- **Source location:** VII.9 §5
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 8
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.939 · `medium`
+
+It therefore contradicts the principle of market efficiency, which says that all available information is already encoded in the market price.
+
+
+## Mathematical concept inventory
+
+- **La Théorie de la Spéculation — La Théorie de la Spéculation** · PDF p.939
+- **Journal of Political Economy — Political Economy的Journal** · PDF p.939
+- **Investigations on the Theory of the Brown- — Brown的理论上的Investigations** · PDF p.939
+- **ian Movement — ian Movement** · PDF p.939
+- **Journal of — Journal** · PDF p.939
+- **Economic Theory — Economic 理论** · PDF p.939
+- **Stochastic Processes and Applications — 随机过程与应用** · PDF p.939
+- **Journal of Finance — Finance的Journal** · PDF p.939
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

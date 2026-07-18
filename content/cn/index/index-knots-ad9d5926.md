@@ -1,0 +1,167 @@
+---
+id: index-knots-ad9d5926
+lang: cn
+name: 纽结
+name_other: knots
+name_cn: 纽结
+name_en: knots
+kind: index_term
+kind_label: 原书索引词
+branch: algebra
+branch_name: 代数
+summary: 《The Princeton Companion to Mathematics》印刷索引词；原书页码：225-26, 385, 435。
+summary_cn: 原书印刷索引词；页码：225-26, 385, 435。
+summary_en: 'Printed source-index term; pages: 225-26, 385, 435.'
+intuition: ''
+objects: []
+key_ideas: []
+questions: []
+section: Index · 225-26, 385, 435
+book_page: 225
+book_page_end: 435
+pdf_page: 248
+pdf_page_end: 458
+author: null
+level: 1
+value: 1.25
+color: '#f472b6'
+keywords:
+- 纽结
+- knots
+- 225-26, 385, 435
+source_synopsis_en: 'Printed index entry: knots; pages 225-26, 385, 435.'
+outline: []
+parent: null
+parent_article: null
+content_status: printed-index-expanded
+translation_quality: glossary
+source_kind: printed-index
+source_sha256: null
+source_character_count: null
+content_path: cn/index/index-knots-ad9d5926.md
+index_pages:
+- 225
+- 226
+- 385
+- 435
+index_context_count: 1
+relations:
+- target: concept-jordan-normal-form
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 若尔当标准形（III.43）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 248
+  count: 1
+- target: section-concept-knot-polynomials-1-knots-and-links-c27b132
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 Knots and Links（III.44 §1）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 248
+  count: 1
+- target: section-concept-knot-polynomials-1-1-the-homfly-polynomial-13eb5a5
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 The HOMFLY Polynomial（III.44 §1.1）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 249
+  count: 1
+- target: section-concept-knot-polynomials-1-2-homfly-calculations-61ea67c
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 HOMFLY Calculations（III.44 §1.2）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 249
+  count: 1
+- target: section-field-algebraic-topology-1-connectedness-and-intersection-numbers-1143699
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 Connectedness and Intersection Numbers（IV.6 §1）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 408
+  count: 1
+- target: section-field-algebraic-topology-2-homotopy-groups-5b70090
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 同伦群（IV.6 §2）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 408
+  count: 1
+- target: section-field-geometric-group-theory-3-1-why-present-groups-in-terms-of-generators-and-re-04caf9c
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 Why Present Groups in Terms of Generators and Relations?（IV.10 §3.1）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 458
+  count: 1
+- target: section-field-geometric-group-theory-3-2-why-finitely-presented-groups-6c15999
+  type: indexed_at
+  label: 索引定位
+  note: 原书印刷索引词“纽结”定位到 Why Finitely Presented Groups?（IV.10 §3.2）。
+  directed: true
+  weight: 0.32
+  hidden: false
+  layer: source-index
+  pdf_pages:
+  - 458
+  count: 1
+---
+
+# 纽结
+
+> English: **knots**
+
+## 索引位置
+
+- **原书页码:** 225-26, 385, 435
+- **暂定分支:** algebra
+
+## 原文上下文
+
+### PDF p.408 / book p.385
+
+> The properties of intersection is the base point and A and B are two loops that start numbers imply that if the linking number of K with L and end at x, then we can define a new loop by going is nonzero, then the knots K and L are “linked,” in the around A and then going around B.
+
+## 关联知识卡
+
+- **若尔当标准形** (III.43) → `concept-jordan-normal-form` · PDF p.248
+- **Knots and Links** (III.44 §1) → `section-concept-knot-polynomials-1-knots-and-links-c27b132` · PDF p.248
+- **The HOMFLY Polynomial** (III.44 §1.1) → `section-concept-knot-polynomials-1-1-the-homfly-polynomial-13eb5a5` · PDF p.249
+- **HOMFLY Calculations** (III.44 §1.2) → `section-concept-knot-polynomials-1-2-homfly-calculations-61ea67c` · PDF p.249
+- **Connectedness and Intersection Numbers** (IV.6 §1) → `section-field-algebraic-topology-1-connectedness-and-intersection-numbers-1143699` · PDF p.408
+- **同伦群** (IV.6 §2) → `section-field-algebraic-topology-2-homotopy-groups-5b70090` · PDF p.408
+- **Why Present Groups in Terms of Generators and Relations?** (IV.10 §3.1) → `section-field-geometric-group-theory-3-1-why-present-groups-in-terms-of-generators-and-re-04caf9c` · PDF p.458
+- **Why Finitely Presented Groups?** (IV.10 §3.2) → `section-field-geometric-group-theory-3-2-why-finitely-presented-groups-6c15999` · PDF p.458
+
+## 说明
+
+此节点来自原书印刷索引。索引同时包含数学概念、定理、人名、书名和排版变体，因此默认作为可选来源层隐藏。

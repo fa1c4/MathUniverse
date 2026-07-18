@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-article-i-3-some-fundamental-mathematical-definitions-1-the-main-number-systems-0405590
 parent_article: overview-fundamental-definitions
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: b50bb57ac177920369a4d0d8f0cabd7b30ca4d1da8d14189728b30bd0c0eb629
@@ -68,6 +68,14 @@ relations:
   weight: 0.78
   hidden: false
   layer: source-alignment
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-3-some-fundamental-mathematical-definitions-1-2-the-integers-6e7c8e2
+definition_count: 1
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # The Integers
@@ -101,3 +109,54 @@ Within “Some Fundamental Mathematical Definitions,” this section develops th
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Integers：complete mathematical theory card
+
+> 中文: **The Integers**
+
+## Source and coverage
+
+- **Source location:** I.3 §1.2
+- **Branch:** number-theory
+- **Definition statements:** 1
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.40; confidence `medium`
+
+However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Formula / identity · PDF p.40 · `medium`
+
+However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

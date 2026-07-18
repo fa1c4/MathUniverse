@@ -17,7 +17,8 @@ summary_en: Within “Extremal and Probabilistic Combinatorics,” this section 
   and conceptual relationships for “Probabilistic Combinatorics.” It is indexed as part of Combinatorics and connected to
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- probabilistic method
 key_ideas: []
 questions:
 - How many objects are there?
@@ -41,11 +42,12 @@ keywords:
 - IV.19 §3
 - 极值与概率组合
 - Extremal and Probabilistic Combinatorics
+- probabilistic method
 source_synopsis_en: ''
 outline: []
 parent: field-extremal-combinatorics
 parent_article: field-extremal-combinatorics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 412e217cfc7ce9542ec0d8e4854a06ecef9dfe6b1b4133e766ad43cfe01a33d1
@@ -60,6 +62,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-extremal-combinatorics-3-probabilistic-combinatorics-234d8d1
+definition_count: 2
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Probabilistic Combinatorics
@@ -93,3 +103,58 @@ Within “Extremal and Probabilistic Combinatorics,” this section develops the
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Probabilistic Combinatorics：complete mathematical theory card
+
+> 中文: **Probabilistic Combinatorics**
+
+## Source and coverage
+
+- **Source location:** IV.19 §3
+- **Branch:** combinatorics
+- **Definition statements:** 2
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.595; confidence `medium`
+
+The second group consists of applications of the following idea.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.595; confidence `medium`
+
+Even if “large” means “at least 7,” it is very hard to come up with an example of such a graph.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **probabilistic method — 概率方法** · PDF p.595
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

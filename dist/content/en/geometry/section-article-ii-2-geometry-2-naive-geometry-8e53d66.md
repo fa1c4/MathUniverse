@@ -17,7 +17,9 @@ summary_en: Within “Geometry,” this section develops the topic's definitions
   for “Naive Geometry.” It is indexed as part of Geometry and connected to the source hierarchy and every explicit cross-reference
   detected in the book.
 intuition: ''
-objects: []
+objects:
+- Elements
+- theorems
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -41,11 +43,13 @@ keywords:
 - II.2 §2
 - 几何学的发展
 - Geometry
+- Elements
+- theorems
 source_synopsis_en: ''
 outline: []
 parent: article-ii-2-geometry
 parent_article: history-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: f5304d0d2ee484e111f63dccaf670281580ac04d0ac39e6e6960023cbb7e0c57
@@ -60,6 +64,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-2-geometry-2-naive-geometry-8e53d66
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Naive Geometry
@@ -93,3 +105,49 @@ Within “Geometry,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Naive Geometry：complete mathematical theory card
+
+> 中文: **Naive Geometry**
+
+## Source and coverage
+
+- **Source location:** II.2 §2
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.106 · `high`
+
+Geometry is a mathematical subject that is full of theorems —the isosceles triangle theorem, the Pythagorean theorem, and so on—which collectively summarize what we can say about lengths, angles, shapes, and positions.
+
+
+## Mathematical concept inventory
+
+- **Elements — Elements** · PDF p.106
+- **theorems — 定理** · PDF p.106
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,9 @@ summary_en: Within “Mathematics and Chemistry,” this section develops the to
   relationships for “Spectroscopy.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Raman spectrum
+- electronic spectroscopy
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +43,13 @@ keywords:
 - VII.1 §2.5
 - 数学与化学
 - Mathematics and Chemistry
+- Raman spectrum
+- electronic spectroscopy
 source_synopsis_en: ''
 outline: []
 parent: section-application-chemistry-2-structure-64cb47c
 parent_article: application-chemistry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 7681f73130689cd1e35d5ec95bf7179f338d68406e1a8d27cec2f83e4757444d
@@ -63,7 +67,7 @@ relations:
 - target: section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Spectroscopy to Groups (1 aggregated occurrence).
+  note: The source explicitly points from Spectroscopy to Groups (I.3 §2.1); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +75,17 @@ relations:
   pdf_pages:
   - 855
   count: 1
+  evidence_en:
+  - 2003). For any given molecule, the symmetry operations that can be applied to it form a group [I.3 §2.1], and can be represented
+    by matrices. This allows one to
+math_content_version: 0.5.0
+source_catalog_id: section-application-chemistry-2-5-spectroscopy-b06e0ab
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 2
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Spectroscopy
@@ -105,3 +120,59 @@ Within “Mathematics and Chemistry,” this section develops the topic's defini
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Spectroscopy：complete mathematical theory card
+
+> 中文: **Spectroscopy**
+
+## Source and coverage
+
+- **Source location:** VII.1 §2.5
+- **Branch:** applications
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 2
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.855; confidence `medium`
+
+A molecule, which consists of electrically charged nuclei and electrons, may interact with the oscillating electric and magnetic fields of light and absorb enough energy to be promoted from one discrete vibrational energy level to another.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **Raman spectrum — Raman 谱** · PDF p.855
+- **electronic spectroscopy — electronic 光谱学** · PDF p.855
+
+## Expanded source cross-references
+
+### R1. Groups (I.3 §2.1)
+
+- **Chinese title:** Groups
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 855
+> 2003). For any given molecule, the symmetry operations that can be applied to it form a group [I.3 §2.1], and can be represented by matrices. This allows one to
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

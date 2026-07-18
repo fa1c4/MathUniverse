@@ -17,7 +17,10 @@ summary_en: Within “Geometry,” this section develops the topic's definitions
   for “Arab and Islamic Commentators.” It is indexed as part of Geometry and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Elements
+- diverge
+- Euclid Freed of Every Flaw
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -41,11 +44,14 @@ keywords:
 - II.2 §4
 - 几何学的发展
 - Geometry
+- Elements
+- diverge
+- Euclid Freed of Every Flaw
 source_synopsis_en: ''
 outline: []
 parent: article-ii-2-geometry
 parent_article: history-geometry
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: bf3436f2495450235e54ada9f9673dc33e0a3928f0897a608ea60791f0982880
@@ -60,6 +66,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-2-geometry-4-arab-and-islamic-commentators-09cdd41
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Arab and Islamic Commentators
@@ -93,3 +107,50 @@ Within “Geometry,” this section develops the topic's definitions, questions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Arab and Islamic Commentators：complete mathematical theory card
+
+> 中文: **Arab and Islamic Commentators**
+
+## Source and coverage
+
+- **Source location:** II.2 §4
+- **Branch:** geometry
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 3
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.109-110 · `high`
+
+They too took the view that it was not a proper postulate, but one that could be proved as a theorem using the core alone.
+
+
+## Mathematical concept inventory
+
+- **Elements — Elements** · PDF p.109
+- **diverge — diverge** · PDF p.109
+- **Euclid Freed of Every Flaw — Every Flaw的Euclid Freed** · PDF p.110
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -15,7 +15,19 @@ summary_en: Within “Dynamics,” this section develops the topic's definitions
   for “Concluding Remarks.” It is indexed as part of Differential Equations & Dynamics and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- 复结构
+- straightening
+- holomor
+- phic motion
+- surgery
+- Chaos与Frac
+- tals. 数学 Behind 计算机 Graphics
+- 复动力系统. 数学
+- Behind Mandelbrot与Julia 集合
+- 曼德博集合，Theme与Varia
+- tions
+- 一个复变量中的动力系统
 key_ideas: []
 questions:
 - 解是否存在且唯一？
@@ -39,11 +51,23 @@ keywords:
 - IV.14 §3
 - 动力系统
 - Dynamics
+- 复结构
+- straightening
+- holomor
+- phic motion
+- surgery
+- Chaos与Frac
+- tals. 数学 Behind 计算机 Graphics
+- 复动力系统. 数学
+- Behind Mandelbrot与Julia 集合
+- 曼德博集合，Theme与Varia
+- tions
+- 一个复变量中的动力系统
 source_synopsis_en: ''
 outline: []
 parent: field-dynamics
 parent_article: field-dynamics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 0f1894f3126289c09149af7f99e20ead409e63ad464b132d2030d7fbf67f43f9
@@ -58,6 +82,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-dynamics-3-concluding-remarks-c54cf4c
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 12
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 结束语
@@ -91,3 +123,56 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Concluding Remarks：完整数学理论卡
+
+> English: **Concluding Remarks**
+
+## 来源与覆盖
+
+- **原书位置:** IV.14 §3
+- **数学分支:** dynamics-pde
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 12
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **复结构 — complex structure** · PDF p.533
+- **straightening — straightening** · PDF p.533
+- **holomor — holomor-** · PDF p.533
+- **phic motion — phic motion** · PDF p.533
+- **surgery — surgery** · PDF p.533
+- **Chaos与Frac — Chaos and Frac-** · PDF p.533
+- **tals. 数学 Behind 计算机 Graphics — tals. The Mathematics Behind the Computer Graphics** · PDF p.533
+- **复动力系统. 数学 — Complex Dynamical Systems. The Mathematics** · PDF p.533
+- **Behind Mandelbrot与Julia 集合 — Behind the Mandelbrot and Julia Sets** · PDF p.533
+- **曼德博集合，Theme与Varia — The Mandelbrot Set, Theme and Varia-** · PDF p.533
+- **tions — tions** · PDF p.533
+- **一个复变量中的动力系统 — Dynamics in One Complex Variable** · PDF p.533
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

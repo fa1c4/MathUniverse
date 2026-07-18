@@ -17,7 +17,9 @@ summary_en: Within “The Crisis in the Foundations of Mathematics,” this sect
   examples, and conceptual relationships for “Around 1900.” It is indexed as part of Foundations, Logic & Set Theory and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- comprehension principle
+- continuum
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +43,13 @@ keywords:
 - II.7 §2
 - 数学基础危机
 - The Crisis in the Foundations of Mathematics
+- comprehension principle
+- continuum
 source_synopsis_en: ''
 outline: []
 parent: article-ii-7-the-crisis-in-the-foundations-of-mathematics
 parent_article: history-foundations-crisis
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 326fbd4e61ba513747c8efc130ded0aa6105975b08f7ae1265f8c395217f4181
@@ -63,7 +67,7 @@ relations:
 - target: concept-choice-axiom
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Around 1900 to Axiom of Choice (1 aggregated occurrence).
+  note: The source explicitly points from Around 1900 to The Axiom of Choice (III.1); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +75,13 @@ relations:
   pdf_pages:
   - 168
   count: 1
+  evidence_en:
+  - ematics should be in the twentieth century. Those two problems, and the axiom of choice [III.1] employed by Hilbert’s
+    young colleague Zermelo to show that R
 - target: section-field-set-theory-5-the-continuum-hypothesis-b3eca48
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Around 1900 to The Continuum Hypothesis (1 aggregated occurrence).
+  note: The source explicitly points from Around 1900 to The Continuum Hypothesis (IV.22 §5); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,6 +89,18 @@ relations:
   pdf_pages:
   - 168
   count: 1
+  evidence_en:
+  - lems at the Paris International Congress of Mathematics of 1900 with Cantor’s continuum problem [IV.22 §5], a key question
+    in set theory, and with the problem
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-7-the-crisis-in-the-foundations-of-mathematics-2-around-1900-319233f
+definition_count: 0
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 2
+expanded_reference_count: 2
+formula_confidence:
+  high: 1
 ---
 
 # Around 1900
@@ -117,3 +136,75 @@ Within “The Crisis in the Foundations of Mathematics,” this section develops
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Around 1900：complete mathematical theory card
+
+> 中文: **Around 1900**
+
+## Source and coverage
+
+- **Source location:** II.7 §2
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 2
+- **Explicit references:** 2
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.168 · `high`
+
+$$
+R = {x : x \notin x}
+$$
+
+- **Source transcription:** `R = {x : x ∉x}`
+- **Context:** the set R = {x : x ∉x}, but this leads quickly to a
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Axiom · PDF p.168 · `high`
+
+Those two problems, and the axiom of choice [III.1] employed by Hilbert’s young colleague Zermelo to show that R (the continuum ) can be well-ordered, are quintessential examples of the traits (i)-(iv) that were listed above.
+
+
+## Mathematical concept inventory
+
+- **comprehension principle — comprehension 原理** · PDF p.168
+- **continuum — continuum** · PDF p.168
+
+## Expanded source cross-references
+
+### R1. The Axiom of Choice (III.1)
+
+- **Chinese title:** 选择公理
+- **Graph node:** `concept-choice-axiom`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 168
+> ematics should be in the twentieth century. Those two problems, and the axiom of choice [III.1] employed by Hilbert’s young colleague Zermelo to show that R
+
+### R2. The Continuum Hypothesis (IV.22 §5)
+
+- **Chinese title:** The Continuum Hypothesis
+- **Graph node:** `section-field-set-theory-5-the-continuum-hypothesis-b3eca48`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 168
+> lems at the Paris International Congress of Mathematics of 1900 with Cantor’s continuum problem [IV.22 §5], a key question in set theory, and with the problem
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-application-economics-1-two-girls-fd4d6e4
 parent_article: application-economics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 73edc1e6d97f45cb0bf3df5f26a05fed117861e672f3da7dc5e2385d372b6b98
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-economics-1-1-becky-s-world-395133a
+definition_count: 0
+theory_statement_count: 1
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Becky’s World
@@ -93,3 +101,48 @@ Within “Mathematics and Economic Reasoning,” this section develops the topic
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Becky’s World：complete mathematical theory card
+
+> 中文: **Becky’s World**
+
+## Source and coverage
+
+- **Source location:** VII.8 §1.1
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.918-919 · `high`
+
+Becky’s father works in a law firm specializing in small business enterprises.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

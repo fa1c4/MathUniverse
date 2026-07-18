@@ -17,7 +17,9 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Branching Processes.” It is indexed as part of Mathematical Physics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- survival probability
+- follows
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +43,13 @@ keywords:
 - IV.25 §2
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- survival probability
+- follows
 source_synopsis_en: ''
 outline: []
 parent: field-critical-phenomena
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 9dc60efcee25beafc77902bcc1050182081d3f35845c1ce9e671d6028687220b
@@ -60,6 +64,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-2-branching-processes-7211a94
+definition_count: 2
+theory_statement_count: 0
+formula_count: 3
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
+  low: 2
 ---
 
 # Branching Processes
@@ -93,3 +107,90 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Branching Processes：complete mathematical theory card
+
+> 中文: **Branching Processes**
+
+## Source and coverage
+
+- **Source location:** IV.25 §2
+- **Branch:** math-physics
+- **Definition statements:** 2
+- **Theory statements:** 0
+- **Formulae:** 3
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. follows
+
+- **Chinese term:** follows
+- **Evidence:** PDF p.681; confidence `high`
+
+The simplest branching process is defined as follows.
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.681; confidence `medium`
+
+If p = 0, then no offspring are born, and the family tree always consists of the original organism only.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. probability · PDF p.681 · `high`
+
+$$
+p^{10} (1 -p)^{12} .
+$$
+
+- **Source transcription:** `p10(1 -p)12.`
+- **Context:** Branches of Mathematics Figure 1 A possible family tree, denote the survival probability, that is, the probability that the branching process survives forever when
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.681 · `low`
+
+$$
+\theta (0) =
+$$
+
+- **Source transcription:** `θ(0) =`
+- **Context:** between the two extremes θ(0) = 0 and θ(1) = 1?
+- **Transcription note:** expression appears truncated
+
+### F3. equation-or-identity · PDF p.681 · `low`
+
+$$
+\theta (1) =
+$$
+
+- **Source transcription:** `θ(1) =`
+- **Context:** between the two extremes θ(0) = 0 and θ(1) = 1?
+- **Transcription note:** expression appears truncated
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **survival probability — survival 概率** · PDF p.681
+- **follows — follows** · PDF p.681
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

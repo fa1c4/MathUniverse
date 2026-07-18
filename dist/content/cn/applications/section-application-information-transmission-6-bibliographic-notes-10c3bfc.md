@@ -15,7 +15,15 @@ summary_en: Within “Reliable Transmission of Information,” this section deve
   and conceptual relationships for “Bibliographic Notes.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- simple substitution
+- Bell 系统 Technical Journal
+- Concatenated 码
+- IEEE Transactions
+- 信息论
+- Handbook
+- 编码理论
+- Applied 数学的SIAM Journal
 key_ideas: []
 questions:
 - 现实系统如何建模？
@@ -39,11 +47,19 @@ keywords:
 - VII.6 §6
 - 可靠信息传输
 - Reliable Transmission of Information
+- simple substitution
+- Bell 系统 Technical Journal
+- Concatenated 码
+- IEEE Transactions
+- 信息论
+- Handbook
+- 编码理论
+- Applied 数学的SIAM Journal
 source_synopsis_en: ''
 outline: []
 parent: application-information-transmission
 parent_article: application-information-transmission
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: caa3d05f3e24239390268d7e3d8da62c088c6093700d2ef13f9ab36c97db86dc
@@ -58,6 +74,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-information-transmission-6-bibliographic-notes-10c3bfc
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 8
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 文献说明
@@ -91,3 +115,52 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Bibliographic Notes：完整数学理论卡
+
+> English: **Bibliographic Notes**
+
+## 来源与覆盖
+
+- **原书位置:** VII.6 §6
+- **数学分支:** applications
+- **定义陈述:** 0
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 8
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+本条目未检测到显式定义句；请结合下方理论陈述与公式阅读。
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **simple substitution — simple substitution** · PDF p.910
+- **Bell 系统 Technical Journal — Bell System Technical Journal** · PDF p.910
+- **Concatenated 码 — Concatenated Codes** · PDF p.910
+- **IEEE Transactions — IEEE Transactions on** · PDF p.910
+- **信息论 — Information Theory** · PDF p.910
+- **Handbook — Handbook of** · PDF p.910
+- **编码理论 — Coding Theory** · PDF p.910
+- **Applied 数学的SIAM Journal — SIAM Journal of Applied Mathematics** · PDF p.910
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

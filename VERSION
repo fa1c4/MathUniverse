@@ -1,0 +1,4 @@
+# MathUniverse release metadata
+app_version=0.5.0
+schema_version=0.2.0
+corpus_version=pcm-2008-bilingual-r2

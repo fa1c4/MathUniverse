@@ -17,7 +17,10 @@ summary_en: Within “Reliable Transmission of Information,” this section intr
   for “Introduction.” It is indexed as part of Applications & Interdisciplinary Mathematics and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- bits
+- independent
+- -symmetric channel with parameter
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +44,14 @@ keywords:
 - VII.6 §1
 - 可靠信息传输
 - Reliable Transmission of Information
+- bits
+- independent
+- -symmetric channel with parameter
 source_synopsis_en: ''
 outline: []
 parent: application-information-transmission
 parent_article: application-information-transmission
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 5fb9a9fbe9a5898d7b1570897ae980e79e3b53721c1acee240739008c1187647
@@ -60,6 +66,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-application-information-transmission-1-introduction-4b17ac9
+definition_count: 1
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence:
+  medium: 1
 ---
 
 # Introduction
@@ -93,3 +108,64 @@ Within “Reliable Transmission of Information,” this section introduces the s
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：complete mathematical theory card
+
+> 中文: **Introduction**
+
+## Source and coverage
+
+- **Source location:** VII.6 §1
+- **Branch:** applications
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 3
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.901-902; confidence `medium`
+
+If it is not possible for five successive symbols to be in error (or even if it is just very unlikely), then it follows that the resulting scheme is also more reliable than the underlying means of transmission.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.902 · `medium`
+
+$$
+p (or \Sigma -SC(p))
+$$
+
+- **Source transcription:** `p (or Σ-SC(p))`
+- **Context:** the Σ-symmetric channel with parameter p (or Σ-SC(p))
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **bits — bits** · PDF p.902
+- **independent — independent** · PDF p.902
+- **-symmetric channel with parameter — symmetric channel parameter** · PDF p.902
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

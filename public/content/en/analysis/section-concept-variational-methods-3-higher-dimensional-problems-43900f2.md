@@ -17,7 +17,8 @@ summary_en: Within “Variational Methods,” this section develops the topic's 
   relationships for “Higher-Dimensional Problems.” It is indexed as part of Analysis and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- partial
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -41,11 +42,12 @@ keywords:
 - III.94 §3
 - 变分方法
 - Variational Methods
+- partial
 source_synopsis_en: ''
 outline: []
 parent: concept-variational-methods
 parent_article: concept-variational-methods
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: problem
 source_sha256: f7c52ef5fb2dbfdd662a93fb00c1adcbbc9797a5cef85864b60eb39a57f1057d
@@ -60,6 +62,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-concept-variational-methods-3-higher-dimensional-problems-43900f2
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Higher-Dimensional Problems
@@ -93,3 +103,45 @@ Within “Variational Methods,” this section develops the topic's definitions,
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Higher-Dimensional Problems：complete mathematical theory card
+
+> 中文: **Higher-Dimensional Problems**
+
+## Source and coverage
+
+- **Source location:** III.94 §3
+- **Branch:** analysis
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **partial — partial** · PDF p.335
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

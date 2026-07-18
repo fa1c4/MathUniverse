@@ -1,4 +1,4 @@
-# MathUniverse Markdown schema
+# MathUniverse Markdown schema v0.2.0
 
 Every graph node is stored in both languages:
 
@@ -7,9 +7,9 @@ content/cn/<branch>/<id>.md
 content/en/<branch>/<id>.md
 ```
 
-The two files must have the same stable `id`, `kind`, branch, source coordinates, and relation topology. Display strings and prose are localized.
+The two files must share the same stable `id`, `kind`, branch, source coordinates, and relation topology. Display strings and prose are localized. `content/{lang}/manifest.json` is generated and must not be edited by hand.
 
-## Node front matter
+## 1. Core node front matter
 
 ```yaml
 ---
@@ -48,18 +48,29 @@ outline: []
 parent: null
 parent_article: null
 source_kind: null
-content_status: curated-article-synopsis
+content_status: deep-source-theory-card
 translation_quality: curated
 source_sha256: '<sha256>'
 source_character_count: null
 content_path: cn/analysis/concept-fourier-transform.md
 relations: []
+math_content_version: 0.5.0
+source_catalog_id: concept-fourier-transform
+definition_count: 6
+theory_statement_count: 18
+formula_count: 65
+concept_marker_count: 37
+expanded_reference_count: 16
+formula_confidence:
+  high: 52
+  medium: 6
+  low: 7
 ---
 ```
 
-The Markdown body after the front matter is rendered in the node detail panel.
+The Markdown body after front matter is rendered in the node-detail panel.
 
-## Supported node kinds
+## 2. Supported node kinds
 
 ```text
 root
@@ -76,49 +87,117 @@ history
 method
 application
 section
+index_term
 ```
 
-`section` is the optional fine-grained source layer. Its `source_kind` can record the extractor's inferred semantic subtype without changing its visualization layer.
+- `section` is the optional fine-grained numbered source layer.
+- `index_term` is the optional printed-index layer generated under `content/{lang}/index/`.
+- `source_kind` can retain a more specific extractor classification without changing visualization behavior.
 
-## Provenance and status fields
+## 3. Provenance and deep-math fields
 
 | Field | Meaning |
 |---|---|
-| `section` | Source coordinate such as `III.27` or `IV.12 §3.4`; `custom` for user nodes. |
+| `section` | Source coordinate such as `III.27` or `IV.12 §3.4`; `index` for printed-index cards. |
 | `book_page`, `book_page_end` | Printed page range. |
 | `pdf_page`, `pdf_page_end` | One-based PDF page range. |
-| `parent` | Immediate source parent node for nested sections. |
-| `parent_article` | Top-level source article node. |
-| `content_status` | For example `curated-article-synopsis`, `structural-paraphrase`, or `user-authored`. |
-| `translation_quality` | For example `curated`, `reviewed`, or `mixed-draft`. |
-| `source_sha256` | Hash of the private source span used during extraction; source prose need not be distributed. |
-| `source_character_count` | Optional length of that private source span. |
-| `content_path` | Path copied under `/content/` in the static build. |
+| `parent` | Immediate source parent for nested sections. |
+| `parent_article` | Top-level source article. |
+| `content_status` | `deep-source-theory-card`, `structural-paraphrase`, `printed-source-index`, or `user-authored`. |
+| `translation_quality` | `curated`, `reviewed`, `mixed-draft`, or `glossary`. |
+| `source_sha256` | Hash of the source span used during deterministic extraction. |
+| `source_character_count` | Optional source-span length. |
+| `content_path` | Path published under `/content/` in the static build. |
+| `math_content_version` | Version of the deep mathematical extraction layer. |
+| `source_catalog_id` | Stable entry ID in `build/math_content_catalog.json`. |
+| `definition_count` | Number of extracted definitional statements placed in this card. |
+| `theory_statement_count` | Number of extracted theorem/theory/property statements. |
+| `formula_count` | Number of formula placements in this card. Article cards may roll up their child sections. |
+| `concept_marker_count` | Number of distinct italic/definition-marker concepts. |
+| `expanded_reference_count` | Number of grouped explicit source references with evidence. |
+| `formula_confidence` | Counts of `high`, `medium`, and `low` formula transcriptions. |
 
-## Optional private content enrichment
+## 4. Generated deep-theory block
 
-When `config/content_enrichment.user.json` exists, `tools/generate_markdown.py` merges matching records into the generated knowledge cards. A minimal example is:
+`tools/enrich_math_markdown.py` owns the following delimited block:
 
-```json
-{
-  "III.27": {
-    "summary_en": "An original English synopsis.",
-    "summary_cn": "原创中文概述。",
-    "intuition_en": "Frequency-domain intuition.",
-    "intuition_cn": "频域直觉。",
-    "objects_en": ["functions", "distributions"],
-    "objects_cn": ["函数", "分布"],
-    "key_ideas_en": ["frequency decomposition"],
-    "key_ideas_cn": ["频率分解"],
-    "questions_en": ["When is inversion valid?"],
-    "questions_cn": ["何时可以反演？"]
-  }
-}
+```markdown
+<!-- MATH-CONTENT:START -->
+
+# Topic: complete mathematical theory card
+
+## Rigorous definitions and definitional statements
+...
+
+## Formulae and mathematical expressions
+...
+
+## Theoretical statements, results, and properties
+...
+
+## Mathematical concept inventory
+...
+
+## Expanded source cross-references
+...
+
+<!-- MATH-CONTENT:END -->
 ```
 
-Keys may be source coordinates such as `III.27` or stable node IDs. The generator localizes the matching fields into `summary`, `intuition`, `objects`, `key_ideas`, and `questions` while retaining both language-specific variants in front matter. See `config/content_enrichment.example.json` and `tools/enrich_content_ollama.py`.
+Do not manually remove the delimiters. The enrichment tool replaces the whole block idempotently.
 
-## Relation schema
+A formula entry uses Markdown display math and evidence metadata:
+
+```markdown
+### F1. mathematical-expression · PDF p.227 · `high`
+
+$$
+\widehat f(\xi)=\int_{\mathbb R^d}f(x)e^{-2\pi i x\cdot\xi}\,dx
+$$
+
+- **Source transcription:** `f(ξ) ˆ = ∫ ...`
+- **English context:** ...
+- **Transcription note:** reconstructed from PDF font/script geometry
+```
+
+Inline `$...$` and block `$$...$$` are converted by `tools/text_utils.py` into elements with `data-math`. The front end parses the LaTeX with KaTeX and asks it for native MathML output.
+
+The confidence field refers to transcription confidence, not mathematical truth:
+
+- `high`: stable single-line expression or strongly supported layout;
+- `medium`: scripts, line joins, or mixed prose/math need inspection;
+- `low`: likely fragment, stacked/multi-line loss, or residual prose; compare with the cited PDF page.
+
+## 5. Printed-index card
+
+```yaml
+---
+id: index-term-fourier-transform-<hash>
+lang: en
+name: Fourier transform
+name_other: 傅里叶变换
+kind: index_term
+branch: analysis
+section: index
+book_pages: [204, 205, 206, 207]
+pdf_pages: [227, 228, 229, 230]
+content_status: printed-source-index
+translation_quality: glossary
+relations:
+  - target: concept-fourier-transform
+    type: indexed_at
+    label: indexed at
+    note: The printed index locates this term at the target source entry.
+    directed: true
+    weight: 0.28
+    hidden: true
+    layer: source-index
+---
+```
+
+Index cards preserve the source index as a navigational layer. It contains mathematical terms, named results, people, books, and occasional source typography artifacts; it is not by itself a purified mathematical ontology.
+
+## 6. Relation schema
 
 ```yaml
 - target: concept-wavelets
@@ -131,31 +210,34 @@ Keys may be source coordinates such as `III.27` or stable node IDs. The generato
   layer: curated
   pdf_pages: []
   count: null
+  evidence_en: []
 ```
 
 | Field | Meaning |
 |---|---|
 | `target` | Existing target node ID. |
 | `type` | Machine-readable relation type. |
-| `label` | Localized label shown in the UI. |
+| `label` | Localized UI label. |
 | `note` | Explanation shown when the line is selected. |
 | `directed` | Whether source-to-target direction has semantic meaning. |
 | `weight` | Relative force/semantic strength. |
 | `hidden` | Whether the individual relation is hidden by default. |
 | `layer` | Relation provenance layer. |
-| `pdf_pages` | Source PDF pages supporting an extracted reference. |
-| `count` | Number of repeated references after aggregation. |
+| `pdf_pages` | Source PDF pages supporting an extracted relation. |
+| `count` | Number of repeated source references after aggregation. |
+| `evidence_en` | Short source contexts that explain where the link occurred. |
 
-## Relation layers
+## 7. Relation layers
 
 ```text
 curated
 source-structure
 source-alignment
 book-crossref
+source-index
 ```
 
-Common relation types include:
+Common types include:
 
 ```text
 contains, subfield_of, belongs_to, studies,
@@ -163,11 +245,22 @@ prerequisite, supports, generalizes, generalized_by,
 models, represented_by, theorem_about, duality,
 related, contrast, solves, used_by, used_in_proof,
 central_to, classifies, application_of, explains,
-cross_reference
+cross_reference, indexed_at
 ```
 
-Localized labels are defined in `config/relations.json`. Front-end styling and layer groups are defined in `src/main.js`.
+Localized labels live in `config/relations.json`. Front-end layer groups and styling live in `src/main.js`.
 
-## Build contract
+## 8. Optional private content enrichment
 
-`tools/build_graph.py` compiles front matter and body text into `mathGraph.cn.json` and `mathGraph.en.json`. `tools/validate.py` checks bilingual ID and relation parity, source coverage, runtime counts, relation targets, and published content paths.
+When `config/content_enrichment.user.json` exists, `tools/generate_markdown.py` merges matching records into the structural cards before the deterministic deep block is appended. Keys may be source coordinates or stable node IDs. This optional model-assisted layer is separate from the PDF-derived definition/formula catalogue and requires human review.
+
+## 9. Build contract
+
+```powershell
+python tools/generate_markdown.py --clean
+python tools/enrich_math_markdown.py
+python tools/build_graph.py --all
+python tools/validate.py
+```
+
+`build_graph.py` compiles front matter and body HTML into `mathGraph.cn.json` and `mathGraph.en.json`. `validate.py` checks bilingual ID/relation parity, target existence, all 192 articles, all 794 numbered sections, runtime counts, and published content paths.

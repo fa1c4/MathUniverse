@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: application-wavelet-applications
 parent_article: application-wavelet-applications
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 3cc688918c0e791a771b637d1a5969961ff0a1ee7caf2cb09eabff5d36383992
@@ -63,7 +63,7 @@ relations:
 - target: concept-trigonometric-functions
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Introduction to Trigonometric Functions (1 aggregated occurrence).
+  note: The source explicitly points from Introduction to Trigonometric Functions (III.92); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +71,17 @@ relations:
   pdf_pages:
   - 871
   count: 1
+  evidence_en:
+  - expand it in terms of a well-chosen set of “basic” functions, of which trigonometric functions [III.92] are perhaps the
+    best-known example. Wavelets are fami-
+math_content_version: 0.5.0
+source_catalog_id: section-application-wavelet-applications-1-introduction-17c9c96
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Introduction
@@ -105,3 +116,52 @@ Within “Wavelets and Applications,” this section introduces the setting, mot
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Introduction：complete mathematical theory card
+
+> 中文: **Introduction**
+
+## Source and coverage
+
+- **Source location:** VII.3 §1
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Trigonometric Functions (III.92)
+
+- **Chinese title:** 三角函数
+- **Graph node:** `concept-trigonometric-functions`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 871
+> expand it in terms of a well-chosen set of “basic” functions, of which trigonometric functions [III.92] are perhaps the best-known example. Wavelets are fami-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

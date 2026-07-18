@@ -17,7 +17,13 @@ summary_en: Within “Computational Complexity,” this section develops the top
   relationships for “The Bright Side of Hardness.” It is indexed as part of Computation, Algorithms & Numerics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- one-way function
+- If
+- does it follow that
+- one-way functions exist?
+- pseudorandomness
+- cryptography
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -41,11 +47,17 @@ keywords:
 - IV.20 §7
 - 计算复杂性
 - Computational Complexity
+- one-way function
+- If
+- does it follow that
+- one-way functions exist?
+- pseudorandomness
+- cryptography
 source_synopsis_en: ''
 outline: []
 parent: field-computational-complexity
 parent_article: field-computational-complexity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1ede7fabaef2e2470545308aaa0eab9a21970a20906b835a9055526f3f74f647
@@ -60,6 +72,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-computational-complexity-7-the-bright-side-of-hardness-dfa54c5
+definition_count: 0
+theory_statement_count: 0
+formula_count: 4
+concept_marker_count: 6
+expanded_reference_count: 0
+formula_confidence:
+  high: 3
+  medium: 1
 ---
 
 # The Bright Side of Hardness
@@ -93,3 +115,91 @@ Within “Computational Complexity,” this section develops the topic's definit
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Bright Side of Hardness：complete mathematical theory card
+
+> 中文: **The Bright Side of Hardness**
+
+## Source and coverage
+
+- **Source location:** IV.20 §7
+- **Branch:** computation
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 4
+- **Concept markers:** 6
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. equation-or-identity · PDF p.623 · `high`
+
+$$
+y = f(x)
+$$
+
+- **Source transcription:** `y = f(x)`
+- **Context:** is, for at least half the strings x, if you input y = f(x)
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.623 · `high`
+
+$$
+f (x^{′}) = y.
+$$
+
+- **Source transcription:** `f (x′) = y.`
+- **Context:** is, for at least half the strings x, if you input y = f(x) into M, then the output will not be a string x′such that Do one-way functions exist? It is easy to see that if P = NP then the answer is no. The converse is an
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.623 · `high`
+
+$$
+P = NP
+$$
+
+- **Source transcription:** `P = NP`
+- **Context:** P = NP then the answer is no. The converse is an
+- **Transcription note:** clean mathematical typography
+
+### F4. mathematical-expression · PDF p.623 · `medium`
+
+$$
+P \ne NP
+$$
+
+- **Source transcription:** `P ≠NP`
+- **Context:** important open problem: If P ≠NP, does it follow that
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **one-way function — one-way 函数** · PDF p.623
+- **If — If** · PDF p.623
+- **does it follow that — 会 it follow 该** · PDF p.623
+- **one-way functions exist? — one-way 函数 exist?** · PDF p.623
+- **pseudorandomness — 伪随机性** · PDF p.623
+- **cryptography — 密码学** · PDF p.623
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

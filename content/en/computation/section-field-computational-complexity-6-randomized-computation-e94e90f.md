@@ -17,7 +17,10 @@ summary_en: Within “Computational Complexity,” this section focuses on compu
   procedures for “Randomized Computation.” It is indexed as part of Computation, Algorithms & Numerics and connected to the
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- deterministic
+- probabilistic
+- randomized
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -41,11 +44,14 @@ keywords:
 - IV.20 §6
 - 计算复杂性
 - Computational Complexity
+- deterministic
+- probabilistic
+- randomized
 source_synopsis_en: ''
 outline: []
 parent: field-computational-complexity
 parent_article: field-computational-complexity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: d294290d8e8ea465cd27f2ec8b36f6d140ab9aa965e7fd691def10809f437e9d
@@ -60,6 +66,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-computational-complexity-6-randomized-computation-e94e90f
+definition_count: 0
+theory_statement_count: 0
+formula_count: 1
+concept_marker_count: 3
+expanded_reference_count: 0
+formula_confidence:
+  medium: 1
 ---
 
 # Randomized Computation
@@ -93,3 +108,58 @@ Within “Computational Complexity,” this section focuses on computation, algo
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Randomized Computation：complete mathematical theory card
+
+> 中文: **Randomized Computation**
+
+## Source and coverage
+
+- **Source location:** IV.20 §6
+- **Branch:** computation
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 1
+- **Concept markers:** 3
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.618 · `medium`
+
+$$
+BPP \subseteq EXP
+$$
+
+- **Source transcription:** `BPP ⊆EXP`
+- **Context:** seen already. It is easy to see that BPP ⊆EXP; if
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **deterministic — deterministic** · PDF p.618
+- **probabilistic — 概率** · PDF p.618
+- **randomized — randomized** · PDF p.618
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

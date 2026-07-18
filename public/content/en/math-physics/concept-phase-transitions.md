@@ -15,7 +15,11 @@ summary_cn: 系统参数跨过临界值时宏观行为发生非平滑改变的�
 summary_en: Phase Transitions is presented as a central concept associated with Mathematical Physics. The knowledge card records
   its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
-objects: []
+objects:
+- phase transition
+- Plancherel’s
+- identity
+- statistical physics
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -39,12 +43,16 @@ keywords:
 - III.69
 - 数学物理
 - Mathematical Physics
+- phase transition
+- Plancherel’s
+- identity
+- statistical physics
 source_synopsis_en: Phase Transitions is presented as a central concept associated with Mathematical Physics. The knowledge
   card records its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
 parent: null
 parent_article: null
-content_status: curated-article-synopsis
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: null
 source_sha256: 3f580f8eb2c1ae5a0d7bbfa9552a3307ea0d4761422b28a171c5b4774c618c5d
@@ -70,7 +78,8 @@ relations:
 - target: field-critical-phenomena
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Phase Transitions to Probabilistic Models of Critical Phenomena (1 aggregated occurrence).
+  note: The source explicitly points from Phase Transitions to Probabilistic Models of Critical Phenomena (IV.25); 1 occurrence(s)
+    are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -78,6 +87,17 @@ relations:
   pdf_pages:
   - 284
   count: 1
+  evidence_en:
+  - els, see probabilistic models of critical phenomena [IV.25]. III.70
+math_content_version: 0.5.0
+source_catalog_id: concept-phase-transitions
+definition_count: 0
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 4
+expanded_reference_count: 1
+formula_confidence:
+  high: 1
 ---
 
 # Phase Transitions
@@ -111,3 +131,69 @@ Phase Transitions is presented as a central concept associated with Mathematical
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Phase Transitions：complete mathematical theory card
+
+> 中文: **相变**
+
+## Source and coverage
+
+- **Source location:** III.69
+- **Branch:** math-physics
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 4
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.284 · `high`
+
+$$
+f :\mathbb{R} \to \mathbb{C}
+$$
+
+- **Source transcription:** `f : R →C`
+- **Context:** identity, which states the following. If f : R →C is a
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theory statement · PDF p.284 · `medium`
+
+This very familiar phenomenon is actually rather mysterious, because it shows that the properties of the chemical H 2 O do not depend continuously on temperature: the block of ice goes straight from a solid to a liquid, rather than doing so by a process of gradual softening.
+
+
+## Mathematical concept inventory
+
+- **phase transition — 相转变** · PDF p.284
+- **Plancherel’s — Plancherel’s** · PDF p.284
+- **identity — identity** · PDF p.284
+- **statistical physics — statistical 物理** · PDF p.284
+
+## Expanded source cross-references
+
+### R1. Probabilistic Models of Critical Phenomena (IV.25)
+
+- **Chinese title:** 临界现象的概率模型
+- **Graph node:** `field-critical-phenomena`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 284
+> els, see probabilistic models of critical phenomena [IV.25]. III.70
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

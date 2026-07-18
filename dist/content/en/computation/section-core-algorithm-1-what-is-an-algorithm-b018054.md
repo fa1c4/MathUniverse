@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: core-algorithm
 parent_article: history-algorithms
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 98bc732c8b5378261cb5ef4a93144e9b3df4f9ce89ef8847b7e6386bd6310cf1
@@ -60,6 +60,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-core-algorithm-1-what-is-an-algorithm-b018054
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # What Is an Algorithm?
@@ -93,3 +101,51 @@ Within “Algorithms,” this section focuses on computation, algorithms, effici
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# What Is an Algorithm?：complete mathematical theory card
+
+> 中文: **What Is an Algorithm?**
+
+## Source and coverage
+
+- **Source location:** II.4 §1
+- **Branch:** computation
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.129; confidence `medium`
+
+It is not easy to give a precise definition of the word “algorithm.” One can provide approximate synonyms: some other words that (sometimes) mean roughly the same thing are “rule,” “technique,” “procedure,” and “method.” One can also give good examples, such as long multiplication, the method one learns in high school for multiplying two positive integers together.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

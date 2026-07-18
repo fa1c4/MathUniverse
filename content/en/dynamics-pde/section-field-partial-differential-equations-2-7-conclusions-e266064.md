@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-partial-differential-equations-2-general-equations-59a8417
 parent_article: field-partial-differential-equations
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1db8923ab7da1989f8dab541a8a3605027794eaa068db008b40a022bcbc5c60f
@@ -60,6 +60,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-partial-differential-equations-2-7-conclusions-e266064
+definition_count: 0
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 1
 ---
 
 # Conclusions
@@ -93,3 +102,59 @@ Within “Partial Differential Equations,” this section develops the topic's d
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Conclusions：complete mathematical theory card
+
+> 中文: **Conclusions**
+
+## Source and coverage
+
+- **Source location:** IV.12 §2.7
+- **Branch:** dynamics-pde
+- **Definition statements:** 0
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 0
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.496 · `high`
+
+$$
+\mathbb{R}^{1 + d}
+$$
+
+- **Source transcription:** `R1+d`
+- **Context:** example, the solution to the IVP for the heat equation systems are simply too general for the study of more refined questions about the important examples of satisfies
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.495-496 · `high`
+
+In the analytic case, the CK theorem allows us to solve the IVP locally for very general classes of PDEs.
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

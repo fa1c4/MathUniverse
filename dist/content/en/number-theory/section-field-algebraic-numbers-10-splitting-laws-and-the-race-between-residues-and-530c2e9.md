@@ -45,7 +45,7 @@ source_synopsis_en: ''
 outline: []
 parent: field-algebraic-numbers
 parent_article: field-algebraic-numbers
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c1c3984ffca928d22d7dc2b018780a52970ec926c3a0bf1ada3da36a9ed0ce0a
@@ -64,7 +64,7 @@ relations:
   type: cross_reference
   label: book cross-reference
   note: The source explicitly points from Splitting Laws and the Race between Residues and Nonresidues to Primes in Arithmetic
-    Progressions (1 aggregated occurrence).
+    Progressions (IV.2 §4); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -72,6 +72,17 @@ relations:
   pdf_pages:
   - 348
   count: 1
+  evidence_en:
+  - of primes less than x that split to the number that do not tends to 1. (See analytic number theory [IV.2 §4] for a further
+    discussion of Dirichlet’s theorem.)
+math_content_version: 0.5.0
+source_catalog_id: section-field-algebraic-numbers-10-splitting-laws-and-the-race-between-residues-and-530c2e9
+definition_count: 0
+theory_statement_count: 2
+formula_count: 0
+concept_marker_count: 0
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Splitting Laws and the Race between Residues and Nonresidues
@@ -106,3 +117,59 @@ Within “Algebraic Numbers,” this section develops the topic's definitions, q
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Splitting Laws and the Race between Residues and Nonresidues：complete mathematical theory card
+
+> 中文: **Splitting Laws and the Race between Residues and Nonresidues**
+
+## Source and coverage
+
+- **Source location:** IV.1 §10
+- **Branch:** number-theory
+- **Definition statements:** 0
+- **Theory statements:** 2
+- **Formulae:** 0
+- **Concept markers:** 0
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.348 · `high`
+
+between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c, . . . if the integers m and c are relatively prime.
+
+### T2. Theorem · PDF p.348 · `high`
+
+(See analytic number theory [IV.2 §4] for a further discussion of Dirichlet’s theorem.) For fun, one might ask a fussier question: which type of prime less than x is actually in greater abundance, the nonsplit primes or the split ones (see figure 4)?
+
+
+## Mathematical concept inventory
+
+No distinct italic definition marker was detected.
+
+## Expanded source cross-references
+
+### R1. Primes in Arithmetic Progressions (IV.2 §4)
+
+- **Chinese title:** Primes in Arithmetic Progressions
+- **Graph node:** `section-field-analytic-number-theory-4-primes-in-arithmetic-progressions-7c0f611`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 348
+> of primes less than x that split to the number that do not tends to 1. (See analytic number theory [IV.2 §4] for a further discussion of Dirichlet’s theorem.)
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,10 @@ summary_en: Within “What Is Mathematics About?,” this section develops the t
   relationships for “Logic.” It is indexed as part of Foundations, Logic & Set Theory and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- do
+- mathematical
+- model
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -41,11 +44,14 @@ keywords:
 - I.1 §2.6
 - 数学研究什么？
 - What Is Mathematics About?
+- do
+- mathematical
+- model
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-1-what-is-mathematics-about-2-the-main-branches-of-mathematics-7fe5385
 parent_article: overview-what-is-mathematics
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 10ca011efb2ce6d9746164ecad255c645e090090d4365b03eb0cef54e472e26c
@@ -63,7 +69,7 @@ relations:
 - target: concept-categories
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Logic to Categories (1 aggregated occurrence).
+  note: The source explicitly points from Logic to Categories (III.8); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,10 +77,13 @@ relations:
   pdf_pages:
   - 29
   count: 1
+  evidence_en:
+  - with fundamental questions about mathematics itself, notably set theory [IV.22], category theory [III.8], model theory
+    [IV.23], and logic in the narrower sense
 - target: result-godel
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Logic to Gödel's Theorem (1 aggregated occurrence).
+  note: The source explicitly points from Logic to Gödel’s Theorem (V.15); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -82,10 +91,14 @@ relations:
   pdf_pages:
   - 29
   count: 1
+  evidence_en:
+  - of “rules of deduction.” Among the triumphs of set theory are gödel’s incompleteness theorems [V.15] and Paul Cohen’s
+    proof of the independence of the
 - target: result-continuum-independence
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Logic to Independence of the Continuum Hypothesis (1 aggregated occurrence).
+  note: The source explicitly points from Logic to The Independence of the Continuum Hypothesis (V.18); 1 occurrence(s) are
+    aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -93,10 +106,13 @@ relations:
   pdf_pages:
   - 29
   count: 1
+  evidence_en:
+  - and Paul Cohen’s proof of the independence of the continuum hypothesis [V.18]. Gödel’s theorems in particular had a dramatic
+    effect on philosophical per-
 - target: field-logic-model-theory
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Logic to Logic and Model Theory (1 aggregated occurrence).
+  note: The source explicitly points from Logic to Logic and Model Theory (IV.23); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -104,10 +120,13 @@ relations:
   pdf_pages:
   - 29
   count: 1
+  evidence_en:
+  - notably set theory [IV.22], category theory [III.8], model theory [IV.23], and logic in the narrower sense of “rules of
+    deduction.” Among the triumphs of set
 - target: field-set-theory
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Logic to Set Theory (1 aggregated occurrence).
+  note: The source explicitly points from Logic to Set Theory (IV.22); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -115,6 +134,17 @@ relations:
   pdf_pages:
   - 29
   count: 1
+  evidence_en:
+  - with fundamental questions about mathematics itself, notably set theory [IV.22], category theory [III.8], model theory
+    [IV.23], and logic in the narrower sense
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-1-what-is-mathematics-about-2-6-logic-ba21f96
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 3
+expanded_reference_count: 5
+formula_confidence: {}
 ---
 
 # Logic
@@ -152,3 +182,86 @@ Within “What Is Mathematics About?,” this section develops the topic's defin
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Logic：complete mathematical theory card
+
+> 中文: **Logic**
+
+## Source and coverage
+
+- **Source location:** I.1 §2.6
+- **Branch:** foundations
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 3
+- **Explicit references:** 5
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **do — 做** · PDF p.29
+- **mathematical — 数学** · PDF p.29
+- **model — 模型** · PDF p.29
+
+## Expanded source cross-references
+
+### R1. Categories (III.8)
+
+- **Chinese title:** 范畴
+- **Graph node:** `concept-categories`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 29
+> with fundamental questions about mathematics itself, notably set theory [IV.22], category theory [III.8], model theory [IV.23], and logic in the narrower sense
+
+### R2. Set Theory (IV.22)
+
+- **Chinese title:** 集合论
+- **Graph node:** `field-set-theory`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 29
+> with fundamental questions about mathematics itself, notably set theory [IV.22], category theory [III.8], model theory [IV.23], and logic in the narrower sense
+
+### R3. Logic and Model Theory (IV.23)
+
+- **Chinese title:** 逻辑与模型论
+- **Graph node:** `field-logic-model-theory`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 29
+> notably set theory [IV.22], category theory [III.8], model theory [IV.23], and logic in the narrower sense of “rules of deduction.” Among the triumphs of set
+
+### R4. Gödel’s Theorem (V.15)
+
+- **Chinese title:** 哥德尔不完备定理
+- **Graph node:** `result-godel`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 29
+> of “rules of deduction.” Among the triumphs of set theory are gödel’s incompleteness theorems [V.15] and Paul Cohen’s proof of the independence of the
+
+### R5. The Independence of the Continuum Hypothesis (V.18)
+
+- **Chinese title:** 连续统假设的独立性
+- **Graph node:** `result-continuum-independence`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 29
+> and Paul Cohen’s proof of the independence of the continuum hypothesis [V.18]. Gödel’s theorems in particular had a dramatic effect on philosophical per-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

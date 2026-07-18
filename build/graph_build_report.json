@@ -1,12 +1,12 @@
 {
   "en": {
-    "nodes": 1036,
-    "links": 4251,
-    "book_cross_references": 2682
+    "nodes": 3309,
+    "links": 10893,
+    "book_cross_references": 2717
   },
   "cn": {
-    "nodes": 1036,
-    "links": 4251,
-    "book_cross_references": 2682
+    "nodes": 3309,
+    "links": 10893,
+    "book_cross_references": 2717
   }
 }

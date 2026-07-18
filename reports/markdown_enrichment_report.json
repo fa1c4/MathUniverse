@@ -1,0 +1,29 @@
+{
+  "version": "0.5.0",
+  "catalog": "build/math_content_catalog.json",
+  "source_alias_count": 13,
+  "source_aliases": {
+    "article-i-1-what-is-mathematics-about": "overview-what-is-mathematics",
+    "article-i-3-some-fundamental-mathematical-definitions": "overview-fundamental-definitions",
+    "article-i-4-the-general-goals-of-mathematical-research": "overview-research-goals",
+    "article-ii-1-from-numbers-to-number-systems": "history-number-systems",
+    "article-ii-2-geometry": "history-geometry",
+    "article-ii-3-the-development-of-abstract-algebra": "history-abstract-algebra",
+    "article-ii-5-the-development-of-rigor-in-mathematical-analysi": "history-rigor-analysis",
+    "article-ii-6-the-development-of-the-idea-of-proof": "history-proof",
+    "article-ii-7-the-crisis-in-the-foundations-of-mathematics": "history-foundations-crisis",
+    "article-viii-2-why-mathematics-you-might-ask": "method-why-mathematics",
+    "article-viii-3-the-ubiquity-of-mathematics": "method-ubiquity",
+    "article-viii-4-numeracy": "method-numeracy",
+    "article-viii-7-a-chronology-of-mathematical-events": "method-chronology"
+  },
+  "counts": {
+    "enriched_en": 986,
+    "definitions": 3614,
+    "theory": 4532,
+    "formulas": 16361,
+    "enriched_cn": 986,
+    "index_en": 2273,
+    "index_cn": 2273
+  }
+}

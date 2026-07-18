@@ -17,7 +17,12 @@ summary_en: Within “Computational Complexity,” this section focuses on compu
   procedures for “Efficient Computation and P.” It is indexed as part of Computation, Algorithms & Numerics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- efficient
+- terminates in polynomial time
+- subroutines
+- inefficient
+- diagonalization
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -41,11 +46,16 @@ keywords:
 - IV.20 §2.3
 - 计算复杂性
 - Computational Complexity
+- efficient
+- terminates in polynomial time
+- subroutines
+- inefficient
+- diagonalization
 source_synopsis_en: ''
 outline: []
 parent: section-field-computational-complexity-2-efficiency-and-complexity-6dcd541
 parent_article: field-computational-complexity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: f9fd5e5c53de05f9f44c7aed1456aa8de35a6f23905b376af43d27ca0dbe88af
@@ -63,7 +73,7 @@ relations:
 - target: concept-determinants
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Efficient Computation and P to Determinants (1 aggregated occurrence).
+  note: The source explicitly points from Efficient Computation and P to Determinants (III.15); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +81,19 @@ relations:
   pdf_pages:
   - 602
   count: 1
+  evidence_en:
+  - bers in increasing order, computing the determinant [III.15] of a matrix (provided one uses row operations rather than
+    substituting the entries directly into the
+math_content_version: 0.5.0
+source_catalog_id: section-field-computational-complexity-2-3-efficient-computation-and-p-d08781f
+definition_count: 4
+theory_statement_count: 1
+formula_count: 2
+concept_marker_count: 5
+expanded_reference_count: 1
+formula_confidence:
+  high: 1
+  medium: 1
 ---
 
 # Efficient Computation and P
@@ -105,3 +128,107 @@ Within “Computational Complexity,” this section focuses on computation, algo
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Efficient Computation and P：complete mathematical theory card
+
+> 中文: **Efficient Computation and P**
+
+## Source and coverage
+
+- **Source location:** IV.20 §2.3
+- **Branch:** computation
+- **Definition statements:** 4
+- **Theory statements:** 1
+- **Formulae:** 2
+- **Concept markers:** 5
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. terminates in polynomial time
+
+- **Chinese term:** 多项式 time中的terminates
+- **Evidence:** PDF p.602-603; confidence `medium`
+
+If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time .
+
+### D2. Definition 2
+
+- **Chinese term:** Definition 2
+- **Evidence:** PDF p.602-603; confidence `medium`
+
+This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k .
+
+### D3. Definition 3
+
+- **Chinese term:** Definition 3
+- **Evidence:** PDF p.602-603; confidence `medium`
+
+A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M , terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S .
+
+### D4. Definition 4
+
+- **Chinese term:** Definition 4
+- **Evidence:** PDF p.602-603; confidence `medium`
+
+(Roughly speaking, EXP consists of problems that can be solved in exponential time: the polynomial p makes the definition more robust and less dependent on the precise nature of encodings, etc.) If you use trial division to test the primality of a number N with n digits in its binary expansion, then you √ N long-division calculations.
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.602 · `high`
+
+$$
+T_{M} (n) \le cn^{k}
+$$
+
+- **Source transcription:** `TM(n) ⩽cnk`
+- **Context:** inequality TM(n) ⩽cnk. In other words, the time taken
+- **Transcription note:** clean mathematical typography
+
+### F2. mathematical-expression · PDF p.603 · `medium`
+
+$$
+P \ne EXP
+$$
+
+- **Source transcription:** `P ≠EXP`
+- **Context:** called diagonalization) that P ≠EXP; furthermore,
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Formula / identity · PDF p.602-603 · `medium`
+
+Other familiar examples of tasks with efficient algorithms are putting a set of numbers in increasing order, computing the determinant [III.15] of a matrix (provided one uses row operations rather than substituting the entries directly into the formula), solving linear equations by Gaussian elimination, finding the shortest path in a given network, and more.
+
+
+## Mathematical concept inventory
+
+- **efficient — 高效** · PDF p.602
+- **terminates in polynomial time — 多项式 time中的terminates** · PDF p.602
+- **subroutines — subroutines** · PDF p.602
+- **inefficient — inefficient** · PDF p.603
+- **diagonalization — diagonalization** · PDF p.603
+
+## Expanded source cross-references
+
+### R1. Determinants (III.15)
+
+- **Chinese title:** 行列式
+- **Graph node:** `concept-determinants`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 602
+> bers in increasing order, computing the determinant [III.15] of a matrix (provided one uses row operations rather than substituting the entries directly into the
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

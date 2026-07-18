@@ -43,7 +43,7 @@ source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-3-random-graphs-2984feb
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: b45dbdabd461a6c72fb8eea710b7f1b7145445d109a43520314bf07319e69246
@@ -58,6 +58,16 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-3-3-cluster-size-4a79074
+definition_count: 1
+theory_statement_count: 1
+formula_count: 3
+concept_marker_count: 0
+expanded_reference_count: 0
+formula_confidence:
+  high: 2
+  low: 1
 ---
 
 # 簇大小
@@ -91,3 +101,91 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Cluster Size：完整数学理论卡
+
+> English: **Cluster Size**
+
+## 来源与覆盖
+
+- **原书位置:** IV.25 §3.3
+- **数学分支:** math-physics
+- **定义陈述:** 1
+- **理论陈述:** 1
+- **公式:** 3
+- **概念标记:** 0
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. Definition 1
+
+- **英文术语:** Definition 1
+- **证据位置:** PDF p.684; confidence `medium`
+
+**中文结构化表述：** “”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+
+**原文严谨表述：**
+
+> To continue the analogy with branching processes, let P k (p) denote the probability that the cluster containing the arbitrary vertex v consists of at least k vertices.
+
+
+## 完整公式与数学表达式
+
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+
+### F1. inequality · PDF p.684 · `high`
+
+$$
+\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} if \varepsilon < 0,
+$$
+
+- **原始转写:** `χ(p) ∼1cn/|1ε/|3if ε < 0,`
+- **英文上下文:** ⎧ ⎪⎪⎪⎨ if ε = 0, ⎪⎪⎪⎩
+- **转写说明:** clean mathematical typography
+
+### F2. inequality · PDF p.684 · `high`
+
+$$
+if \varepsilon > \varepsilon = 0 0,,
+$$
+
+- **原始转写:** `if ε > ε = 0 0,,`
+- **英文上下文:** cn1/3 χ(p) ∼ √ k (for an appropriate range of k).
+- **转写说明:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.684 · `low`
+
+$$
+k).
+$$
+
+- **原始转写:** `k).`
+- **英文上下文:** if ε > 0, √ Other Thresholds
+- **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+
+## 定理、命题与理论陈述
+
+### T1. 公式性陈述 · PDF p.684 · `medium`
+
+**中文导读：** 这是“Cluster Size”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+
+> If we fix a value of ε , set p = p c ( 1 + ε) , and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0 , cn 1 / 3 χ(p) ∼ if ε = 0 , ⎪⎪⎪⎩ 4 ε 2 n if ε > 0 , where c is a constant.
+
+
+## 数学概念清单
+
+未检测到独立的斜体定义标记。
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

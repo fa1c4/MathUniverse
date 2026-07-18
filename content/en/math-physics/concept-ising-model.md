@@ -15,7 +15,8 @@ summary_cn: 由格点自旋及邻近相互作用构成的统计物理模型，�
 summary_en: Ising Model is presented as a central concept associated with Mathematical Physics. The knowledge card records
   its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
-objects: []
+objects:
+- diagonalizable
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -39,12 +40,13 @@ keywords:
 - III.42
 - 数学物理
 - Mathematical Physics
+- diagonalizable
 source_synopsis_en: Ising Model is presented as a central concept associated with Mathematical Physics. The knowledge card
   records its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
 parent: null
 parent_article: null
-content_status: curated-article-synopsis
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: null
 source_sha256: 645369110c647349116a9683928816f98c3113449cfcc90e019634b376786da1
@@ -70,7 +72,7 @@ relations:
 - target: section-field-critical-phenomena-5-the-ising-model-a7cdf25
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Ising Model to The Ising Model (1 aggregated occurrence).
+  note: The source explicitly points from Ising Model to The Ising Model (IV.25 §5); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -78,6 +80,16 @@ relations:
   pdf_pages:
   - 246
   count: 1
+  evidence_en:
+  - the phase transition associated with it, see probabilistic models of critical phenomena [IV.25 §5].
+math_content_version: 0.5.0
+source_catalog_id: concept-ising-model
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Ising Model
@@ -111,3 +123,52 @@ Ising Model is presented as a central concept associated with Mathematical Physi
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# The Ising Model：complete mathematical theory card
+
+> 中文: **伊辛模型**
+
+## Source and coverage
+
+- **Source location:** III.42
+- **Branch:** math-physics
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **diagonalizable — diagonalizable** · PDF p.246
+
+## Expanded source cross-references
+
+### R1. The Ising Model (IV.25 §5)
+
+- **Chinese title:** The Ising Model
+- **Graph node:** `section-field-critical-phenomena-5-the-ising-model-a7cdf25`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 246
+> the phase transition associated with it, see probabilistic models of critical phenomena [IV.25 §5].
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,11 @@ summary_en: Within “The Development of Abstract Algebra,” this section devel
   and conceptual relationships for “Exploring the Behavior of Polynomials in n Unknowns.” It is indexed as part of Algebra
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- one
+- Disquisitiones
+- invariant
+- Disquisitiones Arithmeticae
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -41,11 +45,15 @@ keywords:
 - II.3 §7
 - 抽象代数的发展
 - The Development of Abstract Algebra
+- one
+- Disquisitiones
+- invariant
+- Disquisitiones Arithmeticae
 source_synopsis_en: ''
 outline: []
 parent: article-ii-3-the-development-of-abstract-algebra
 parent_article: history-abstract-algebra
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c63e92511ae5f82d2d6a214f0bb676c892f9e7e016e00b298cc59e8d3df4708b
@@ -64,8 +72,8 @@ relations:
 - target: concept-determinants
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Exploring the Behavior of Polynomials in n Unknowns to Determinants (1 aggregated
-    occurrence).
+  note: The source explicitly points from Exploring the Behavior of Polynomials in n Unknowns to Determinants (III.15); 1
+    occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -73,11 +81,14 @@ relations:
   pdf_pages:
   - 126
   count: 1
+  evidence_en:
+  - The Development of Abstract Algebra [III.15] and which would ultimately be associated with an n × n square array or matrix
+    [I.3 §4.2] of coeffi-
 - target: section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab
   type: cross_reference
   label: book cross-reference
   note: The source explicitly points from Exploring the Behavior of Polynomials in n Unknowns to Linear Maps and Matrices
-    (1 aggregated occurrence).
+    (I.3 §4.2); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -85,11 +96,14 @@ relations:
   pdf_pages:
   - 126
   count: 1
+  evidence_en:
+  - '[III.15] and which would ultimately be associated with an n × n square array or matrix [I.3 §4.2] of coefficients, was
+    also developed and analyzed independently'
 - target: section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Exploring the Behavior of Polynomials in n Unknowns to Vector Spaces (1 aggregated
-    occurrence).
+  note: The source explicitly points from Exploring the Behavior of Polynomials in n Unknowns to Vector Spaces (I.3 §2.3);
+    1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -97,6 +111,19 @@ relations:
   pdf_pages:
   - 126
   count: 1
+  evidence_en:
+  - area of linear algebra and the theory of vector spaces [I.3 §2.3]. Another theory that arose out of the analysis of lin-
+math_content_version: 0.5.0
+source_catalog_id: section-article-ii-3-the-development-of-abstract-algebra-7-exploring-the-behavior-of-polynomials-in-n-unkno-f4a91c1
+definition_count: 0
+theory_statement_count: 0
+formula_count: 8
+concept_marker_count: 4
+expanded_reference_count: 3
+formula_confidence:
+  high: 5
+  low: 2
+  medium: 1
 ---
 
 # Exploring the Behavior of Polynomials in n Unknowns
@@ -133,3 +160,152 @@ Within “The Development of Abstract Algebra,” this section develops the topi
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Exploring the Behavior of Polynomials in n Unknowns：complete mathematical theory card
+
+> 中文: **Exploring the Behavior of Polynomials in n Unknowns**
+
+## Source and coverage
+
+- **Source location:** II.3 §7
+- **Branch:** algebra
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 8
+- **Concept markers:** 4
+- **Explicit references:** 3
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. transform · PDF p.126 · `high`
+
+$$
+x = \alpha x^{′}+ \beta y^{′}, y = \gamma x^{′}+ \delta y^{′}
+$$
+
+- **Source transcription:** `x = αx′+ βy′, y = γx′+ δy′`
+- **Context:** of binary forms by applying a linear transformation, cients, was also developed and analyzed independently by Gabriel Cramer (1704-52) in the mid eighteenth cenwas the new binary form a′
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.126 · `high`
+
+$$
+=_{1} a_{1}^{1}\alpha (x^{2} +^{′})^{2} 2 +a 2_{3 2}a=\alpha \gamma \frac{′}{2} ax +_{1}^{′}y\beta a_{2}^{′} + +_{3}\gamma 2 a^{2}a\frac{′}{3}, a(y_{2}\beta \delta ^{′ ′}) +^{2},
+$$
+
+- **Source transcription:** `1= a11α(x2 +′)2 2 +a 232a=αγ′2 ax +1′yβ a2′ + +3γ 2 a2a′3, a(y2βδ′′) +2,`
+- **Context:** algebra. the theory of invariants, and this too has its origins in 3= (a2 2-a′
+- **Transcription note:** clean mathematical typography
+
+### F3. mathematical-expression · PDF p.126 · `high`
+
+$$
+a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta , and a^{′}
+$$
+
+- **Source transcription:** `a1αβ + a2(αδ + βγ) + a3γδ, and a′`
+- **Context:** where, explicitly, a′ of a system of n linear equations in n unknowns. From these beginnings, a theory of determinants, indepena3δ2. As Gauss noted, if you multiply the second of
+- **Transcription note:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.126 · `low`
+
+$$
+-_{2}a_{3}^{′} = (a^{2}
+$$
+
+- **Source transcription:** `2-a′3= (a2`
+- **Context:** 2= 3= a1β2 + 2a2βδ + 1a′ 2-a1a3)(αδ -βγ)2. To
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F5. mathematical-expression · PDF p.126 · `low`
+
+$$
+-_{2}a_{1}a_{3})(\alpha \delta -\beta \gamma )^{2}
+$$
+
+- **Source transcription:** `2-a1a3)(αδ -βγ)2`
+- **Context:** 2-a′ 1a′ 2-a1a3 in
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+### F6. mathematical-expression · PDF p.126 · `high`
+
+$$
+-_{2}a_{1}a_{3}
+$$
+
+- **Source transcription:** `2-a1a3`
+- **Context:** 1a′ 2-a1a3)(αδ -βγ)2. To
+- **Transcription note:** clean mathematical typography
+
+### F7. mathematical-expression · PDF p.126 · `medium`
+
+$$
+a_{3}z_{2} + 2 aa_{4 1}xyx^{2} ++ 2 2aa_{2 5}xyxz + + a 2_{3}ay_{6}^{2}yzand a_{1}x^{2} + a_{2}y^{2} +
+$$
+
+- **Source transcription:** `a3z2+ 2 aa41xyx2 ++ 2 2aa25xyxz + + a 23ay62yzand a1x2+ a2y2+`
+- **Context:** ants proper, which aimed to determine all invariants for ratic forms with integer coefficients—expressions of as well as simultaneous invariants for systems of such polynomials.
+- **Transcription note:** fragment, residual prose, or long multi-line expression
+
+### F8. transform · PDF p.126 · `high`
+
+$$
+z = \alpha x_{′′} =x \alpha x_{′}+ \beta ^{′}+_{′′}y \beta y_{′}+^{′} \gamma +_{′′} \gamma zz_{′}^{′} , y = \alpha ^{′}x^{′}+ \beta ^{′}y^{′}+ \gamma ^{′}z^{′}, and
+$$
+
+- **Source transcription:** `z = α x′′ =x αx′+ β′+′′y βy′+′ γ+′′ γzz′′, y = α′x′+ β′y′+ γ′z′, and`
+- **Context:** Although Cayley and (especially) Sylvester pursued In the ternary case, he applied the linear transformaview, invariant theory also had number-theoretic and geometric implications, the former explored by Got-
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **one — 一** · PDF p.125
+- **Disquisitiones — Disquisitiones** · PDF p.126
+- **invariant — 不变量** · PDF p.126
+- **Disquisitiones Arithmeticae — Disquisitiones Arithmeticae** · PDF p.126
+
+## Expanded source cross-references
+
+### R1. Vector Spaces (I.3 §2.3)
+
+- **Chinese title:** Vector Spaces
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 126
+> area of linear algebra and the theory of vector spaces [I.3 §2.3]. Another theory that arose out of the analysis of lin-
+
+### R2. Linear Maps and Matrices (I.3 §4.2)
+
+- **Chinese title:** Linear Maps and Matrices
+- **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 126
+> [III.15] and which would ultimately be associated with an n × n square array or matrix [I.3 §4.2] of coefficients, was also developed and analyzed independently
+
+### R3. Determinants (III.15)
+
+- **Chinese title:** 行列式
+- **Graph node:** `concept-determinants`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 126
+> The Development of Abstract Algebra [III.15] and which would ultimately be associated with an n × n square array or matrix [I.3 §4.2] of coeffi-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

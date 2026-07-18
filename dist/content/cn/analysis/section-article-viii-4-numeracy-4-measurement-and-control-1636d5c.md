@@ -15,7 +15,15 @@ summary_en: Within “Numeracy,” this section develops the topic's definitions
   for “Measurement and Control.” It is indexed as part of Analysis and connected to the source hierarchy and every explicit
   cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- 什么
+- 如何
+- iugera
+- tawantinsuyu
+- suyu
+- ceque
+- huaca
+- huacas
 key_ideas: []
 questions:
 - 极限是否存在？
@@ -39,11 +47,19 @@ keywords:
 - VIII.4 §4
 - 数感与计算素养
 - Numeracy
+- 什么
+- 如何
+- iugera
+- tawantinsuyu
+- suyu
+- ceque
+- huaca
+- huacas
 source_synopsis_en: ''
 outline: []
 parent: article-viii-4-numeracy
 parent_article: method-numeracy
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: ac2296680d981e6cdfe4d72dbe264d785007275be8ca77f2a352c1f7da550236
@@ -58,6 +74,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-article-viii-4-numeracy-4-measurement-and-control-1636d5c
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 8
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # 测量与控制
@@ -91,3 +115,62 @@ relations:
 ## 来源与范围
 
 本知识卡是依据原书文章层级、页码与显式交叉引用制作的原创结构化摘要，不是原书全文或逐段译文。
+
+<!-- MATH-CONTENT:START -->
+
+# Measurement and Control：完整数学理论卡
+
+> English: **Measurement and Control**
+
+## 来源与覆盖
+
+- **原书位置:** VIII.4 §4
+- **数学分支:** analysis
+- **定义陈述:** 1
+- **理论陈述:** 0
+- **公式:** 0
+- **概念标记:** 8
+- **显式引用:** 0
+
+## 严谨定义与定义性陈述
+
+### D1. Definition 1
+
+- **英文术语:** Definition 1
+- **证据位置:** PDF p.1010-1011; confidence `medium`
+
+**中文结构化表述：** “”的严格含义由下列英文陈述给出。
+
+**原文严谨表述：**
+
+> Attempts at censuses in the eighteenth century did not fail because people refused to be reduced to numbers in boxes, but because those charged with collecting the data had neither the infrastructural means to do so nor an intellectual outlook that valued quantification.
+
+
+## 完整公式与数学表达式
+
+本条目未检测到可稳定转写的公式。
+
+## 定理、命题与理论陈述
+
+本条目未检测到显式定理性陈述。
+
+## 数学概念清单
+
+- **什么 — What** · PDF p.1010
+- **如何 — how** · PDF p.1010
+- **iugera — iugera** · PDF p.1010
+- **tawantinsuyu — tawantinsuyu** · PDF p.1011
+- **suyu — suyu** · PDF p.1011
+- **ceque — ceque** · PDF p.1011
+- **huaca — huaca** · PDF p.1011
+- **huacas — huacas** · PDF p.1011
+
+## 展开的原书交叉引用
+
+本条目没有检测到显式方括号交叉引用。
+
+## 审核边界
+
+定义句、理论句和概念标记来自 PDF 文本层；公式由数学字体与几何位置自动转写。所有条目保留 PDF 页码与置信度。复杂矩阵、分式、根式、上下标或跨行公式仍应点击页码回到原 PDF 复核。
+
+<!-- MATH-CONTENT:END -->

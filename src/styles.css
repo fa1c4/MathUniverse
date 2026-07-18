@@ -1183,3 +1183,53 @@ a.primary-btn {
   min-width: 46px;
   font-weight: 750;
 }
+
+/* Native MathML output for deep theory cards. */
+.entry-content .math-display {
+  margin: 12px 0 14px;
+  padding: 12px 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid rgba(103, 232, 249, 0.15);
+  border-radius: 9px;
+  background: rgba(8, 18, 38, 0.72);
+  text-align: center;
+  scrollbar-width: thin;
+}
+
+.entry-content .math-inline {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: -0.16em;
+}
+
+.entry-content .math-display code,
+.entry-content .math-inline code {
+  padding: 0;
+  color: #dbeafe;
+  background: transparent;
+}
+
+.entry-content math {
+  color: #eef6ff;
+  font-size: 1.06em;
+}
+
+.entry-content .math-display math {
+  display: block;
+  margin: 0 auto;
+}
+
+.entry-content .math-error {
+  color: #fca5a5;
+  white-space: pre-wrap;
+}
+
+.entry-content pre {
+  max-width: 100%;
+  overflow: auto;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.8);
+}

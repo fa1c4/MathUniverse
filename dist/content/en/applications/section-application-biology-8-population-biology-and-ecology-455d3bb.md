@@ -17,7 +17,9 @@ summary_en: Within “Mathematical Biology,” this section develops the topic's
   relationships for “Population Biology and Ecology.” It is indexed as part of Applications & Interdisciplinary Mathematics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- SIRS model
+- infectious contact number
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +43,13 @@ keywords:
 - VII.2 §8
 - 数学生物学
 - Mathematical Biology
+- SIRS model
+- infectious contact number
 source_synopsis_en: ''
 outline: []
 parent: application-biology
 parent_article: application-biology
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: c500ed0508ece8d09943ca9168461382cadf2431818cb9a243c1c3e1d54b3762
@@ -63,8 +67,8 @@ relations:
 - target: field-critical-phenomena
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Population Biology and Ecology to Probabilistic Models of Critical Phenomena (1
-    aggregated occurrence).
+  note: The source explicitly points from Population Biology and Ecology to Probabilistic Models of Critical Phenomena (IV.25);
+    1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -72,6 +76,17 @@ relations:
   pdf_pages:
   - 868
   count: 1
+  evidence_en:
+  - global changes in probabilistic models, see probabilistic models of critical phenomena [IV.25]. Suppose that we now widen
+    our gaze to consider
+math_content_version: 0.5.0
+source_catalog_id: section-application-biology-8-population-biology-and-ecology-455d3bb
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 2
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Population Biology and Ecology
@@ -106,3 +121,53 @@ Within “Mathematical Biology,” this section develops the topic's definitions
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Population Biology and Ecology：complete mathematical theory card
+
+> 中文: **Population Biology and Ecology**
+
+## Source and coverage
+
+- **Source location:** VII.2 §8
+- **Branch:** applications
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 2
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **SIRS model — SIRS 模型** · PDF p.868
+- **infectious contact number — infectious contact 数** · PDF p.868
+
+## Expanded source cross-references
+
+### R1. Probabilistic Models of Critical Phenomena (IV.25)
+
+- **Chinese title:** 临界现象的概率模型
+- **Graph node:** `field-critical-phenomena`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 868
+> global changes in probabilistic models, see probabilistic models of critical phenomena [IV.25]. Suppose that we now widen our gaze to consider
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

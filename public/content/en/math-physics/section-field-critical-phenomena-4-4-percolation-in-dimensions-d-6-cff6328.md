@@ -17,7 +17,9 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Percolation in Dimensions d > 6.” It is indexed as part of Mathematical Physics
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- lace expansion
+- hyperscaling
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +43,13 @@ keywords:
 - IV.25 §4.4
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- lace expansion
+- hyperscaling
 source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-4-percolation-6a94afc
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 7c20eedfe815a324c275609dac9088d21864399e8efd961549e7ab1a86f60796
@@ -60,6 +64,15 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-4-4-percolation-in-dimensions-d-6-cff6328
+definition_count: 0
+theory_statement_count: 0
+formula_count: 7
+concept_marker_count: 2
+expanded_reference_count: 0
+formula_confidence:
+  high: 7
 ---
 
 # Percolation in Dimensions d > 6
@@ -93,3 +106,117 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Percolation in Dimensions d > 6：complete mathematical theory card
+
+> 中文: **Percolation in Dimensions d > 6**
+
+## Source and coverage
+
+- **Source location:** IV.25 §4.4
+- **Branch:** math-physics
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 7
+- **Concept markers:** 2
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. inequality · PDF p.687 · `high`
+
+$$
+d > 6.
+$$
+
+- **Source transcription:** `d > 6.`
+- **Context:** the dimension, at least when d > 6.
+- **Transcription note:** clean mathematical typography
+
+### F2. equation-or-identity · PDF p.687 · `high`
+
+$$
+d = 6.
+$$
+
+- **Source transcription:** `d = 6.`
+- **Context:** into the scaling relation dν = γ+2β, the result is d = 6.
+- **Transcription note:** clean mathematical typography
+
+### F3. equation-or-identity · PDF p.687 · `high`
+
+$$
+d\nu = \gamma +2\beta
+$$
+
+- **Source transcription:** `dν = γ+2β`
+- **Context:** into the scaling relation dν = γ+2β, the result is d = 6.
+- **Transcription note:** clean mathematical typography
+
+### F4. equation-or-identity · PDF p.687 · `high`
+
+$$
+\nu =^{1}
+$$
+
+- **Source transcription:** `ν =1`
+- **Context:** been proved that the critical exponents exist, with values β = 1, γ = 1,
+- **Transcription note:** clean mathematical typography
+
+### F5. equation-or-identity · PDF p.687 · `high`
+
+$$
+\beta = 1, \gamma = 1, \delta = 2,
+$$
+
+- **Source transcription:** `β = 1,γ = 1,δ = 2,`
+- **Context:** values ν =1 2, η = 0,
+- **Transcription note:** clean mathematical typography
+
+### F6. equation-or-identity · PDF p.687 · `high`
+
+$$
+\eta = 0,
+$$
+
+- **Source transcription:** `η = 0,`
+- **Context:** δ = 2, 2, for percolation in the spread-out model when d > 6 and L is large enough. The proof makes use of the
+- **Transcription note:** clean mathematical typography
+
+### F7. inequality · PDF p.687 · `high`
+
+$$
+d \ge 19.
+$$
+
+- **Source transcription:** `d ⩾19.`
+- **Context:** obtained, but only in dimensions d ⩾19.
+- **Transcription note:** clean mathematical typography
+
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **lace expansion — lace expansion** · PDF p.687
+- **hyperscaling — hyperscaling** · PDF p.687
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

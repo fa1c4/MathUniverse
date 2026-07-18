@@ -17,7 +17,8 @@ summary_en: Within “Reliable Transmission of Information,” this section deve
   and conceptual relationships for “Impact on Communication and Storage.” It is indexed as part of Applications & Interdisciplinary
   Mathematics and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- Mariner
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -41,11 +42,12 @@ keywords:
 - VII.6 §5
 - 可靠信息传输
 - Reliable Transmission of Information
+- Mariner
 source_synopsis_en: ''
 outline: []
 parent: application-information-transmission
 parent_article: application-information-transmission
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: b9a6b84fbed61f9f7a87993a0d3233b0137ec3289d3319464fca512fb0a9beef
@@ -63,7 +65,7 @@ relations:
 - target: concept-graphs
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Impact on Communication and Storage to Graphs (1 aggregated occurrence).
+  note: The source explicitly points from Impact on Communication and Storage to Graphs (III.34); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +73,17 @@ relations:
   pdf_pages:
   - 909
   count: 1
+  evidence_en:
+  - 'est in codes constructed with the help of insights from graph theory [III.34]. Many of the good properties of turbo codes
+    have been observed only empirically:'
+math_content_version: 0.5.0
+source_catalog_id: section-application-information-transmission-5-impact-on-communication-and-storage-15e3f29
+definition_count: 1
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 1
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Impact on Communication and Storage
@@ -105,3 +118,58 @@ Within “Reliable Transmission of Information,” this section develops the top
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Impact on Communication and Storage：complete mathematical theory card
+
+> 中文: **Impact on Communication and Storage**
+
+## Source and coverage
+
+- **Source location:** VII.6 §5
+- **Branch:** applications
+- **Definition statements:** 1
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 1
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. Definition 1
+
+- **Chinese term:** Definition 1
+- **Evidence:** PDF p.908-909; confidence `medium`
+
+The Influence of Mathematics Finally, it must be stressed that while many of the codes used are based on ones that are studied in the mathematical literature, this should not be taken to mean that they can be deployed immediately without further design.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **Mariner — Mariner** · PDF p.909
+
+## Expanded source cross-references
+
+### R1. Graphs (III.34)
+
+- **Chinese title:** 图
+- **Graph node:** `concept-graphs`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 909
+> est in codes constructed with the help of insights from graph theory [III.34]. Many of the good properties of turbo codes have been observed only empirically:
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

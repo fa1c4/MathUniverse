@@ -390,7 +390,7 @@ def main() -> int:
 
     meta = {
         **existing_meta,
-        "version": "0.4.0",
+        "version": "0.5.0",
         "model": args.model,
         "catalog": catalog_path.relative_to(ROOT).as_posix() if catalog_path.is_relative_to(ROOT) else str(catalog_path),
         "catalog_source_sha256": catalog.get("meta", {}).get("source_sha256"),

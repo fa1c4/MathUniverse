@@ -17,7 +17,17 @@ summary_en: Within “General Relativity and the Einstein Equations,” this sec
   examples, and conceptual relationships for “Space-Time Singularities.” It is indexed as part of Mathematical Physics and
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- incompleteness theorem
+- always
+- Kerr
+- Cauchy horizon
+- weak cosmic censor-
+- ship
+- strong cos-
+- mic censorship
+- naked singularities
+- positive energy theorem
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +51,21 @@ keywords:
 - IV.13 §4.3
 - 广义相对论与爱因斯坦方程
 - General Relativity and the Einstein Equations
+- incompleteness theorem
+- always
+- Kerr
+- Cauchy horizon
+- weak cosmic censor-
+- ship
+- strong cos-
+- mic censorship
+- naked singularities
+- positive energy theorem
 source_synopsis_en: ''
 outline: []
 parent: section-field-general-relativity-4-the-dynamics-of-general-relativity-cc45fb0
 parent_article: field-general-relativity
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 1f1a8d7723a916b6516856447457fcfc3fecc5689974cec6ad874b4a60f8e402
@@ -60,6 +80,14 @@ relations:
   weight: 0.68
   hidden: false
   layer: source-structure
+math_content_version: 0.5.0
+source_catalog_id: section-field-general-relativity-4-3-space-time-singularities-f6b210b
+definition_count: 1
+theory_statement_count: 5
+formula_count: 0
+concept_marker_count: 10
+expanded_reference_count: 0
+formula_confidence: {}
 ---
 
 # Space-Time Singularities
@@ -93,3 +121,79 @@ Within “General Relativity and the Einstein Equations,” this section develop
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Space-Time Singularities：complete mathematical theory card
+
+> 中文: **Space-Time Singularities**
+
+## Source and coverage
+
+- **Source location:** IV.13 §4.3
+- **Branch:** math-physics
+- **Definition statements:** 1
+- **Theory statements:** 5
+- **Formulae:** 0
+- **Concept markers:** 10
+- **Explicit references:** 0
+
+## Rigorous definitions and definitional statements
+
+### D1. always
+
+- **Chinese term:** always
+- **Evidence:** PDF p.514-515; confidence `medium`
+
+This states that solutions to the initial value problem for the Einstein equations coupled to appropriate matter will always contain such incomplete timelike or null geodesics if the initial data hypersurface is noncompact and contains what is known as a closed trapped surface.
+
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+### T1. Theorem · PDF p.514-515 · `high`
+
+That this is not the case was shown by Penrose’s celebrated incompleteness theorem of 1965.
+
+### T2. Theory statement · PDF p.514-515 · `medium`
+
+This states that solutions to the initial value problem for the Einstein equations coupled to appropriate matter will always contain such incomplete timelike or null geodesics if the initial data hypersurface is noncompact and contains what is known as a closed trapped surface.
+
+### T3. Conjecture · PDF p.514-515 · `high`
+
+The theorem of Penrose gives rise to two important conjectures.
+
+### T4. Conjecture · PDF p.514-515 · `high`
+
+The latter conjecture would ensure that the unique solution of the initial value problem is the only classical space-time that can arise from the data.
+
+### T5. Theorem · PDF p.514-515 · `high`
+
+Branches of Mathematics fact is related to the celebrated positive energy theorem of Schoen and Yau.
+
+
+## Mathematical concept inventory
+
+- **incompleteness theorem — incompleteness 定理** · PDF p.515
+- **always — always** · PDF p.515
+- **Kerr — Kerr** · PDF p.515
+- **Cauchy horizon — Cauchy horizon** · PDF p.515
+- **weak cosmic censor- — weak cosmic censor** · PDF p.515
+- **ship — ship** · PDF p.515
+- **strong cos- — strong cos** · PDF p.515
+- **mic censorship — mic censorship** · PDF p.515
+- **naked singularities — naked 奇点** · PDF p.515
+- **positive energy theorem — positive 能量定理** · PDF p.515
+
+## Expanded source cross-references
+
+No explicit bracketed cross-reference was detected in this source interval.
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

@@ -17,7 +17,15 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
   examples, and conceptual relationships for “Groups.” It is indexed as part of Algebra and connected to the source hierarchy
   and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- rigid motion
+- sym-
+- metry
+- composed
+- not
+- Abelian
+- under
+- a group
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -41,11 +49,19 @@ keywords:
 - I.3 §2.1
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
+- rigid motion
+- sym-
+- metry
+- composed
+- not
+- Abelian
+- under
+- a group
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-3-some-fundamental-mathematical-definitions-2-four-important-algebraic-structures-2b63984
 parent_article: overview-fundamental-definitions
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: 17b57499d3413903d9bebf56e9de8baa14e52600e77b141ba7df0a11c152634a
@@ -79,7 +95,7 @@ relations:
 - target: section-core-axiom-2-4-binary-operations-6c87fa7
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Groups to Binary Operations (1 aggregated occurrence).
+  note: The source explicitly points from Groups to Binary Operations (I.2 §2.4); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -87,6 +103,18 @@ relations:
   pdf_pages:
   - 43
   count: 1
+  evidence_en:
+  - tity element , and every symmetry has an inverse [I.2 §2.4]. (For example, the inverse of a reflection is itself, since
+    doing the same reflection twice leaves the
+math_content_version: 0.5.0
+source_catalog_id: section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589
+definition_count: 2
+theory_statement_count: 1
+formula_count: 1
+concept_marker_count: 8
+expanded_reference_count: 1
+formula_confidence:
+  low: 1
 ---
 
 # Groups
@@ -122,3 +150,86 @@ Within “Some Fundamental Mathematical Definitions,” this section develops th
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Groups：complete mathematical theory card
+
+> 中文: **Groups**
+
+## Source and coverage
+
+- **Source location:** I.3 §2.1
+- **Branch:** algebra
+- **Definition statements:** 2
+- **Theory statements:** 1
+- **Formulae:** 1
+- **Concept markers:** 8
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+### D1. a group
+
+- **Chinese term:** 群
+- **Evidence:** PDF p.42-43; confidence `high`
+
+(For example, the inverse of a reflection is itself, since doing the same reflection twice leaves the triangle where it started.) More generally, any set with a binary operation that has these properties is called a group.
+
+### D2. Abelian
+
+- **Chinese term:** Abelian
+- **Evidence:** PDF p.42-43; confidence `high`
+
+However, if it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33].
+
+
+## Formulae and mathematical expressions
+
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+
+### F1. mathematical-expression · PDF p.42 · `low`
+
+$$
+from_{2} f(A) and f(C).)
+$$
+
+- **Source transcription:** `2from f(A) and f(C).)`
+- **Context:** as zero is useful for the algebra of integer addition.) opposite side.
+- **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
+
+
+## Theorems, propositions, and theory statements
+
+### T1. Formula / identity · PDF p.42-43 · `medium`
+
+The operation has the following useful properties: it is associative , the trivial symmetry is an identity element , and every symmetry has an inverse [I.2 §2.4].
+
+
+## Mathematical concept inventory
+
+- **rigid motion — rigid motion** · PDF p.42
+- **sym- — sym** · PDF p.42
+- **metry — metry** · PDF p.42
+- **composed — composed** · PDF p.43
+- **not — 非** · PDF p.43
+- **Abelian — Abelian** · PDF p.43
+- **under — under** · PDF p.43
+- **a group — 群** · PDF p.42
+
+## Expanded source cross-references
+
+### R1. Binary Operations (I.2 §2.4)
+
+- **Chinese title:** Binary Operations
+- **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 43
+> tity element , and every symmetry has an inverse [I.2 §2.4]. (For example, the inverse of a reflection is itself, since doing the same reflection twice leaves the
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->

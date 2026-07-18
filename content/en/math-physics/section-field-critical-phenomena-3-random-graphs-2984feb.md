@@ -17,7 +17,16 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   examples, and conceptual relationships for “Random Graphs.” It is indexed as part of Mathematical Physics and connected
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
-objects: []
+objects:
+- graph
+- ver-
+- tices
+- edges
+- networks
+- nodes
+- sites
+- links
+- bonds
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -41,11 +50,20 @@ keywords:
 - IV.25 §3
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
+- graph
+- ver-
+- tices
+- edges
+- networks
+- nodes
+- sites
+- links
+- bonds
 source_synopsis_en: ''
 outline: []
 parent: field-critical-phenomena
 parent_article: field-critical-phenomena
-content_status: structural-paraphrase
+content_status: deep-source-theory-card
 translation_quality: curated
 source_kind: section
 source_sha256: fa66d8a303c4485d35acd207fcf9bbae64d1e7ca230ce1b5646ed25ee32ebd7f
@@ -63,7 +81,7 @@ relations:
 - target: concept-graphs
   type: cross_reference
   label: book cross-reference
-  note: The source explicitly points from Random Graphs to Graphs (1 aggregated occurrence).
+  note: The source explicitly points from Random Graphs to Graphs (III.34); 1 occurrence(s) are aggregated.
   directed: true
   weight: 0.4
   hidden: false
@@ -71,6 +89,17 @@ relations:
   pdf_pages:
   - 683
   count: 1
+  evidence_en:
+  - many applications is the study of objects known as graphs [III.34]. These are used to model systems such as the Internet,
+    the World Wide Web, and highway net-
+math_content_version: 0.5.0
+source_catalog_id: section-field-critical-phenomena-3-random-graphs-2984feb
+definition_count: 0
+theory_statement_count: 0
+formula_count: 0
+concept_marker_count: 9
+expanded_reference_count: 1
+formula_confidence: {}
 ---
 
 # Random Graphs
@@ -105,3 +134,60 @@ Within “Probabilistic Models of Critical Phenomena,” this section develops t
 ## Provenance and scope
 
 This is an original structural synopsis based on the source hierarchy, page coordinates, and explicit cross-references. It is not a reproduction or paragraph-by-paragraph translation of the book.
+
+<!-- MATH-CONTENT:START -->
+
+# Random Graphs：complete mathematical theory card
+
+> 中文: **Random Graphs**
+
+## Source and coverage
+
+- **Source location:** IV.25 §3
+- **Branch:** math-physics
+- **Definition statements:** 0
+- **Theory statements:** 0
+- **Formulae:** 0
+- **Concept markers:** 9
+- **Explicit references:** 1
+
+## Rigorous definitions and definitional statements
+
+No explicit definition sentence was detected in this source interval; use the theory statements and formulae below.
+
+## Formulae and mathematical expressions
+
+No formula candidate was detected in this source interval.
+
+## Theorems, propositions, and theory statements
+
+No explicit theorem-like statement was detected in this source interval.
+
+## Mathematical concept inventory
+
+- **graph — 图** · PDF p.683
+- **ver- — ver** · PDF p.683
+- **tices — tices** · PDF p.683
+- **edges — edges** · PDF p.683
+- **networks — networks** · PDF p.683
+- **nodes — nodes** · PDF p.683
+- **sites — sites** · PDF p.683
+- **links — links** · PDF p.683
+- **bonds — bonds** · PDF p.683
+
+## Expanded source cross-references
+
+### R1. Graphs (III.34)
+
+- **Chinese title:** 图
+- **Graph node:** `concept-graphs`
+- **Occurrences:** 1
+- **Evidence PDF pages:** 683
+> many applications is the study of objects known as graphs [III.34]. These are used to model systems such as the Internet, the World Wide Web, and highway net-
+
+
+## Verification boundary
+
+Definition sentences, theory statements, and concept markers come from the PDF text layer; formulae are transcribed from math-font and geometric information. Every item retains a PDF page and confidence flag. Complex matrices, fractions, radicals, scripts, and multiline expressions should still be checked against the source PDF.
+
+<!-- MATH-CONTENT:END -->
